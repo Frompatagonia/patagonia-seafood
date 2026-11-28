@@ -18,7 +18,7 @@
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP SALVADOR R - 21:30 | BP MADRE MARGARITA - 22:00 | BP MERCEA C - 23:00. Actualización: 27.NOV.2026 20:30 HS."
+    "resumen": "Buques programados: BP CAPESANTE - 07:00 | BP MELLINO VI - 15:00. Actualización: 28.NOV.2026 06:30 HS."
   },
   {
     "fecha": "2026-11-28",
@@ -26,6 +26,20 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Mauricio Remes Lenicov regresa al Consejo Federal Pesquero como representante de Ambiente",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/mauricio-remes-lenicov-regresa-al-consejo-federal-pesquero-como-representante-de-ambiente/",
+    "resumen": "En 2018 fue suplente de la presidencia del CFP. Biólogo de formación, estuvo al frente de Pesca Continental y dirigió la fiscalización pesquera nacional. Desde ese cargo participó en la implementación del parte electrónico de pesca."
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Los primeros poteros extranjeros ya navegan hacia la milla 201 por el calamar argentino",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/los-primeros-poteros-extranjeros-ya-navegan-hacia-la-milla-201-por-el-calamar-argentino/",
+    "resumen": "El 10 de noviembre, un informe comercial difundido en China ya registraba la partida de pesqueros hacia los caladeros de la nueva temporada. Quince días después, Chile confirmó el tránsito desde el Pacífico y estimó que unos 130 buques pasarán por sus aguas."
   },
   {
     "fecha": "2026-11-27",
@@ -733,20 +747,6 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/la-comision-de-intereses-maritimos-retomo-el-debate-sobre-la-trazabilidad-pesquera/",
     "resumen": "La Comisión de Intereses Marítimos de la Cámara de Diputados retomó este martes 17 de noviembre el debate sobre la trazabilidad pesquera. Los gremios pidieron avanzar con los proyectos de ley y los especialistas expusieron cómo se registra el recorrido del pescado y qué controles hacen falta para verificarlo."
-  },
-  {
-    "fecha": "2026-11-18",
-    "titulo": "El Joseph Duhamel pasó a dominio del Estado tras 16 años varado en Puerto Madryn",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/el-joseph-duhamel-paso-a-dominio-del-estado-tras-16-anos-varado-en-puerto-madryn/",
-    "resumen": "La administración portuaria deberá costear el desguace del antiguo buque factoría. En junio de 2025, Prefectura había ordenado retirar el casco por el riesgo ambiental que representaba al sur del muelle Almirante Storni."
-  },
-  {
-    "fecha": "2026-11-18",
-    "titulo": "Mar del Plata reúne al Consejo Portuario Argentino en la primera jornada de EINAVAL 2026",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/mar-del-plata-reune-al-consejo-portuario-argentino-en-la-primera-jornada-de-einaval-2026/",
-    "resumen": "La recorrida que encabeza Marcos Gutiérrez comienza en SPI Astilleros y continúa por las terminales 2 y 3, donde las delegaciones tienen previsto conocer la operatoria de los muelles y los proyectos de inversión del puerto."
   },
   {
     "fecha": "2026-11-18",
