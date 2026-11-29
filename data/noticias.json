@@ -1,27 +1,27 @@
 [
   {
-    "fecha": "2026-11-28",
+    "fecha": "2026-11-29",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-11-28",
+    "fecha": "2026-11-29",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-11-28",
+    "fecha": "2026-11-29",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP ACRUX - 01:00 | BIP DR. EDUARDO L.HOLMBERG - 03:30 | BP VIRGEN MARIA - 05:30 | BP DESAFIO - 07:00 | BP CAMERIGE - 17:00 | BP ANITA - 18:30 | BP GALEMAR - 19:30 | BP 7 DE DICIEMBRE - 20:00. Actualización: 28.NOV.2026 20:30 HS."
+    "resumen": "Buques programados: BP ACRUX - 01:00 | BIP DR. EDUARDO L.HOLMBERG - 03:30 | BP VIRGEN MARIA - 05:30 | BP DESAFIO - 07:00 | BP CAMERIGE - 17:00 | BP ANITA - 18:30 | BP GALEMAR - 19:30 | BP 7 DE DICIEMBRE - 20:00. Actualización: 28.NOV.2026 23:30 HS."
   },
   {
-    "fecha": "2026-11-28",
+    "fecha": "2026-11-29",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
@@ -40,6 +40,13 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/los-primeros-poteros-extranjeros-ya-navegan-hacia-la-milla-201-por-el-calamar-argentino/",
     "resumen": "El 10 de noviembre, un informe comercial difundido en China ya registraba la partida de pesqueros hacia los caladeros de la nueva temporada. Quince días después, Chile confirmó el tránsito desde el Pacífico y estimó que unos 130 buques pasarán por sus aguas."
+  },
+  {
+    "fecha": "2026-11-28",
+    "titulo": "Contessi botó el Fe en Dios I, el nuevo fresquero de la familia Costagliola",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/contessi-boto-el-fe-en-dios-i-el-nuevo-fresquero-de-la-familia-costagliola/",
+    "resumen": "La botadura número 157 del astillero marplatense reunió a Domingo Costagliola con sus hijos, Carla María y Franco. Más de seis años después de presentar el proyecto, la familia volvió a ver a flote el nombre de su pesquero de madera de 1989."
   },
   {
     "fecha": "2026-11-27",
@@ -740,13 +747,6 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/cultivar-el-mar-la-primera-granja-de-algas-de-argentina-busca-dar-el-salto-productivo/",
     "resumen": "Impulsada por Fundación Por el Mar en Puerto San Julián, la iniciativa busca transformar el cultivo de macroalgas en una nueva alternativa productiva para la Patagonia, con participación de los pescadores artesanales y una expansión prevista hacia Tierra del Fuego en 2027."
-  },
-  {
-    "fecha": "2026-11-18",
-    "titulo": "La Comisión de Intereses Marítimos retomó el debate sobre la trazabilidad pesquera",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/la-comision-de-intereses-maritimos-retomo-el-debate-sobre-la-trazabilidad-pesquera/",
-    "resumen": "La Comisión de Intereses Marítimos de la Cámara de Diputados retomó este martes 17 de noviembre el debate sobre la trazabilidad pesquera. Los gremios pidieron avanzar con los proyectos de ley y los especialistas expusieron cómo se registra el recorrido del pescado y qué controles hacen falta para verificarlo."
   },
   {
     "fecha": "2026-11-18",
