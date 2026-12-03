@@ -1,31 +1,108 @@
 [
   {
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP CANAL DE BEAGLE - 19:30 | BP JOSE LUCIANO - 20:00 | BP TESON - 20:30 | BP BELVEDERE - 20:30 | BP RAFFAELA - 21:00 | BP TOZUDO - 21:30 | BP MARIA GLORIA - 22:00 | BP JUPITER II - 22:30 | BP MARLENE DEL CARMEN - 23:30. Actualización: 02.DIC.2026 18:25HS."
+    "resumen": "Buques programados: BP SAN JORGE MARTIR - 15:00. Actualización: 03.DIC.2026 13:25HS."
   },
   {
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "La reforma que abre el cabotaje a buques extranjeros obtuvo dictamen de mayoría en Diputados",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/la-reforma-que-abre-el-cabotaje-a-buques-extranjeros-obtuvo-dictamen-de-mayoria-en-diputados/",
+    "resumen": "El despacho reunió 65 firmas. La pesca conservaría la reserva de bandera y las plantas podrían contratar buques extranjeros para trasladar su producción entre puertos argentinos. Los gremios objetaron que dos barcos que compiten por la misma carga puedan operar bajo distintas leyes laborales."
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Los estibadores de Puerto Deseado piden más descargas de fresqueros para sostener los jornales",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/los-estibadores-de-puerto-deseado-piden-mas-descargas-de-fresqueros-para-sostener-los-jornales/",
+    "resumen": "Los trabajadores también reclamaron el pago inmediato del fondo provincial de asistencia. Al 24 de noviembre, Deseado acumulaba un 43 % más de desembarques que un año antes. En los últimos siete días relevados, sin embargo, el promedio diario había bajado de 96,5 a 38,9 toneladas."
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Rawson: el SUPA acató la conciliación obligatoria y las empresas retoman sus operaciones",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/rawson-el-supa-acato-la-conciliacion-obligatoria-y-las-empresas-retoman-sus-operaciones/",
+    "resumen": "Tras una audiencia en la Secretaría de Trabajo de Chubut, se alcanzó una solución transitoria al conflicto que mantenía paralizada la actividad de Agropez y Cañadón del Puerto. Fernando Álvarez Castellano destacó la recuperación de las fuentes de trabajo y la intervención del Gobierno provincial."
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Balanzas en el ojo de la tormenta",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/balanzas-en-el-ojo-de-la-tormenta/",
+    "resumen": "En Mar del Plata el Directorio del Consorcio Portuario aprobó el llamado público para renovar dos predios donde se presta el servicio de pesaje de camiones. En uno lo excluyeron y en otro incrementaron el canon un 300%. La administración portuaria instaló una. Operador denunció maniobra delictiva."
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "La Comisión de merluza negra propone mantener la captura en 3.700 toneladas para 2027",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/la-comision-de-merluza-negra-propone-mantener-la-captura-en-3-700-toneladas-para-2027/",
+    "resumen": "Aunque el INIDEP registró una incipiente recuperación de la biomasa y estimó una captura biológicamente aceptable de 4.069 toneladas, la comisión asesora consideró razonable no modificar el límite hasta que el recurso alcance su objetivo de manejo. También pidió reforzar los controles sobre la captura incidental, que viene en aumento."
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Puerto Deseado: estibadores reclamaron el pago de un fondo de asistencia provincial",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/puerto-deseado-estibadores-reclamaron-el-pago-de-un-fondo-de-asistencia-provincial/",
+    "resumen": "Solicitaron cobrar en diciembre subsidios del Fondo de Asistencia a la Emergencia Social del Sector Pesquero y Portuario ante la caída de la actividad. Además, exigieron al Gobierno de Santa Cruz medidas para garantizar el ingreso de buques fresqueros para dar continuidad laboral."
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "US lawmakers introduce BLUE GLOBE Act and Coastal Restoration Act",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNFdVUDJaUWZuMmNBV3NEOGZkVEM0SDhTTXhHRW5MalJBNHRiMFR0UnhoVUJUUWUzd3Fpa1htU1ZNT1pOMTl3bVEtUGsyWDd5d3BmaHNiNkI0MVlvbFRwdGVYSzl0VEs1UzFMaW5DOFZOZ0JFWTcwczN4WEdiVl94eFE5TW9Lc3JZWHdXbWhtaGJUWXJmLWlRNXlNR19yMVBjQkE?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPNFdVUDJaUWZuMmNBV3NEOGZkVEM0SDhTTXhHRW5MalJBNHRiMFR0UnhoVUJUUWUzd3Fpa1htU1ZNT1pOMTl3bVEtUGsyWDd5d3BmaHNiNkI0MVlvbFRwdGVYSzl0VEs1UzFMaW5DOFZOZ0JFWTcwczN4WEdiVl94eFE5TW9Lc3JZWHdXbWhtaGJUWXJmLWlRNXlNR19yMVBjQkE?oc=5\" target=\"_blank\">US lawmakers introduce BLUE GLOBE Act and Coastal Restoration Act</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "USDA purchases USD 2.7 million worth of salmon and shrimp",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOeG5KY0VabkhnaS1CTkFSLWpMSzctZm1oc1UxZ292U1BobVI5WGJaOGo0YmVnZmIzY2pRbGppSWYzQnZNLTdURXI0Sl9VczN4cjJsMXlmSXNROXFfbWxQdWhGYW1YOE5xaGgzb1ZUeWZpVG5pSXFXZ19SVWVSTmQ3cFQ4YllIMmRmaEN1Q2Z3ZXVaQ2U3UFYw?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilwFBVV95cUxOeG5KY0VabkhnaS1CTkFSLWpMSzctZm1oc1UxZ292U1BobVI5WGJaOGo0YmVnZmIzY2pRbGppSWYzQnZNLTdURXI0Sl9VczN4cjJsMXlmSXNROXFfbWxQdWhGYW1YOE5xaGgzb1ZUeWZpVG5pSXFXZ19SVWVSTmQ3cFQ4YllIMmRmaEN1Q2Z3ZXVaQ2U3UFYw?oc=5\" target=\"_blank\">USDA purchases USD 2.7 million worth of salmon and shrimp</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Prices for Atlantic salmon from Norway are up in Week 48",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeW5LZW5ydmw5cnlBZmhyRjRROWdnYVY3N3Jyam4xb2hXU0U1Xy0xTmZIY0c1djlxU2g1azJ3a3BmdTltd3NCdkczYXNhRzJnVk1tc2tuNFNkeGcwV0lmeld3VVE0LTJyNDJfUmQzZHdmZVgzWTRyNkJaZ3VSOEQyczhjdWN0dWRuMy1XdWM5RF84MzAwdmc?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxNeW5LZW5ydmw5cnlBZmhyRjRROWdnYVY3N3Jyam4xb2hXU0U1Xy0xTmZIY0c1djlxU2g1azJ3a3BmdTltd3NCdkczYXNhRzJnVk1tc2tuNFNkeGcwV0lmeld3VVE0LTJyNDJfUmQzZHdmZVgzWTRyNkJaZ3VSOEQyczhjdWN0dWRuMy1XdWM5RF84MzAwdmc?oc=5\" target=\"_blank\">Prices for Atlantic salmon from Norway are up in Week 48</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "Irish fishers mulling over how best to seek compensation from expanding wind energy projects",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcUdtczlRN3J5V2pvYWsyMFE5Tkk4LTFVbUxNVkFrVW1mdE1rYXo0bUFiUjM4aTAxUER6d3dxZk1MWEhQSFNRRWpaVWdDclBSYV8zbTk1SjFiLTF2OVU5NnJRVUtUM0pVeTRUM2xOckl5dGdiRW81Q1JkTl9KOG5id0xNbW8ySDN4czB3TU1CYmVwb2tqU3MwNF8zd21DN3ZtX2FZUWhJSHV1cC1qQ1VyUkZhMXVWVGZzQV9mbHJBaVU3QmtrQXc?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxQcUdtczlRN3J5V2pvYWsyMFE5Tkk4LTFVbUxNVkFrVW1mdE1rYXo0bUFiUjM4aTAxUER6d3dxZk1MWEhQSFNRRWpaVWdDclBSYV8zbTk1SjFiLTF2OVU5NnJRVUtUM0pVeTRUM2xOckl5dGdiRW81Q1JkTl9KOG5id0xNbW8ySDN4czB3TU1CYmVwb2tqU3MwNF8zd21DN3ZtX2FZUWhJSHV1cC1qQ1VyUkZhMXVWVGZzQV9mbHJBaVU3QmtrQXc?oc=5\" target=\"_blank\">Irish fishers mulling over how best to seek compensation from expanding wind energy projects</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-03",
+    "titulo": "ScaleAQ Chile hires new service organization lead; Royal Greenland hires new EVP of Sales",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3JrNTdabzZvWko3a25BYUZveXJUTDQ5VG8xOHZPZHpab2JOcTU4TW80R2RQYWI2SExsVjh6aEFKekptMjdNa0Z6RHdYSEw0Z3JCT2dzNEF2WFg4NklPZTAtZGh5V213bU82b1l4ZzZlNE91MEdrNDd0c2NXQjJjSjluUjMwLWR6WWtnbTcyOEtNMEpLS3I5R1FlLUJYaTBMNGVsMGxtUmhGQ0ZQQldick1CWVdxejM4YWRUR0RSZ00?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR3JrNTdabzZvWko3a25BYUZveXJUTDQ5VG8xOHZPZHpab2JOcTU4TW80R2RQYWI2SExsVjh6aEFKekptMjdNa0Z6RHdYSEw0Z3JCT2dzNEF2WFg4NklPZTAtZGh5V213bU82b1l4ZzZlNE91MEdrNDd0c2NXQjJjSjluUjMwLWR6WWtnbTcyOEtNMEpLS3I5R1FlLUJYaTBMNGVsMGxtUmhGQ0ZQQldick1CWVdxejM4YWRUR0RSZ00?oc=5\" target=\"_blank\">ScaleAQ Chile hires new service organization lead; Royal Greenland hires new EVP of Sales</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-02",
@@ -99,10 +176,10 @@
   },
   {
     "fecha": "2026-12-02",
-    "titulo": "COP31 Climate Conference fails to reach cover decision, fails to include oceanic climate protections",
+    "titulo": "COP31 fails to reach overarching agreement, including no progress on oceanic protections",
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX1BxazNpLWJkUDdWZDI5QVluZXEzTEphQnI1bkt5RDBjT2Jxa1J2QnEzRno5UTVTQ1RFSFBUYnJyOGJGN1Q0V2FHbVpfMXRiYlRHQjVtM2RBTmwzenh6dmVRVGl2Y21Hb2Vrbmw4a21sMHRHdzlyb2tMb09fd1Qta3RfdHhhajVVaC1TeWhZeldLcVl2ckhEclNGNTVUODFnVWxzbDRJLUxhMXZ0RUVpOHlLd1VOU0Ewb05aa093VWtxQmlMQVNPeFNPM1RrU2c?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOX1BxazNpLWJkUDdWZDI5QVluZXEzTEphQnI1bkt5RDBjT2Jxa1J2QnEzRno5UTVTQ1RFSFBUYnJyOGJGN1Q0V2FHbVpfMXRiYlRHQjVtM2RBTmwzenh6dmVRVGl2Y21Hb2Vrbmw4a21sMHRHdzlyb2tMb09fd1Qta3RfdHhhajVVaC1TeWhZeldLcVl2ckhEclNGNTVUODFnVWxzbDRJLUxhMXZ0RUVpOHlLd1VOU0Ewb05aa093VWtxQmlMQVNPeFNPM1RrU2c?oc=5\" target=\"_blank\">COP31 Climate Conference fails to reach cover decision, fails to include oceanic climate protections</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOX1BxazNpLWJkUDdWZDI5QVluZXEzTEphQnI1bkt5RDBjT2Jxa1J2QnEzRno5UTVTQ1RFSFBUYnJyOGJGN1Q0V2FHbVpfMXRiYlRHQjVtM2RBTmwzenh6dmVRVGl2Y21Hb2Vrbmw4a21sMHRHdzlyb2tMb09fd1Qta3RfdHhhajVVaC1TeWhZeldLcVl2ckhEclNGNTVUODFnVWxzbDRJLUxhMXZ0RUVpOHlLd1VOU0Ewb05aa093VWtxQmlMQVNPeFNPM1RrU2c?oc=5\" target=\"_blank\">COP31 fails to reach overarching agreement, including no progress on oceanic protections</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-02",
@@ -117,6 +194,13 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWhqdTd0N2h3R2JpQW1Qdm5yUVVUbVN2ODAxUlg0V2RiUHVRT0U0THJRaTlRYV9HOE1iMXQ2dW03cy05VXdjWVgxWUprYWY1Z01FNzNPb3cxNHBVOHRJLXBZWThiXzFzUjZvS09hYlNQQ2NYZmVwVmJneGtWQ3NWQ2U4WU41VHAtVnFwWWRwVUN1WG5QXzM5UkZIemkzR0pFSVhkemkxU2oxWUdQam9CRVFkNmhoM1FneS04bzVHNWItRTY3MDhFNmFBVHVIY1JK?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWhqdTd0N2h3R2JpQW1Qdm5yUVVUbVN2ODAxUlg0V2RiUHVRT0U0THJRaTlRYV9HOE1iMXQ2dW03cy05VXdjWVgxWUprYWY1Z01FNzNPb3cxNHBVOHRJLXBZWThiXzFzUjZvS09hYlNQQ2NYZmVwVmJneGtWQ3NWQ2U4WU41VHAtVnFwWWRwVUN1WG5QXzM5UkZIemkzR0pFSVhkemkxU2oxWUdQam9CRVFkNmhoM1FneS04bzVHNWItRTY3MDhFNmFBVHVIY1JK?oc=5\" target=\"_blank\">Northern Wind expands use of AI warehouse inventory system Kargo across New Bedford processing sites</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-02",
+    "titulo": "Oregon, Alaska lawmakers welcome release of USD 20 million in overdue fisheries disaster relief",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnhWdVlYTGROTHZTX2ZIWVJMdEgxeGxNRWRoa0MydlliRi1seUZfYXdlcFRUMlhmSTIxS2pvRUhGcEZweW9CX3NhT3BBV3hWUjVUcHVvTXpEbmVyb1JmaWxGMFJXV3FlZWFNZmU1aWtCOWZYSWwxZzhaNW82Z2YzaGhEOURDTHFuNUY5NGZ1Y1ptdXJjbzR4TTVYVG82WFdwYnJRc1Y3WDJMT1l4M1N4cEREN3VvQWtnVENUNmxCUlloQ3FuUWtzRA?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbnhWdVlYTGROTHZTX2ZIWVJMdEgxeGxNRWRoa0MydlliRi1seUZfYXdlcFRUMlhmSTIxS2pvRUhGcEZweW9CX3NhT3BBV3hWUjVUcHVvTXpEbmVyb1JmaWxGMFJXV3FlZWFNZmU1aWtCOWZYSWwxZzhaNW82Z2YzaGhEOURDTHFuNUY5NGZ1Y1ptdXJjbzR4TTVYVG82WFdwYnJRc1Y3WDJMT1l4M1N4cEREN3VvQWtnVENUNmxCUlloQ3FuUWtzRA?oc=5\" target=\"_blank\">Oregon, Alaska lawmakers welcome release of USD 20 million in overdue fisheries disaster relief</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-01",
@@ -588,48 +672,6 @@
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQd3NlQUVYSFl0bnBKZVpyRXFRSGV2YTVmRjk1ZkpNdHdJcGFONFc5Vl9xT2xIRFJqNkVVdWdNbFg4TWhNSHViZHhMUi1oa1U4dXVQOVl3REJielU5ZVRhLTh1eWx1X2VYaEtQN0hiQjdqVFNMUDVRay0zQ3dtMFBoVlJSVGRZMy0wN0lVWWlLVDRKTDB3aUJ5Y1RrYjJlSFBrR0E?oc=5\" target=\"_blank\">New report debunks economic arguments for high seas transshipment</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
-    "fecha": "2026-11-25",
-    "titulo": "Vietnam Shrimp Association calls for curbs on raw shrimp imports amid domestic losses",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPb0pzN0ZVZ0d5MlFkRTV4clQtWktBZG9YQkg1T0NZY19FZXl6b3hyQ1ota0I3S3JXV3dpRkJwRnJQMG1vOXc5bF91T25LNWgxVXdDMTFkY3UwcjVIMWE2dUpSMFBSMHVRakEteUtxQnREX0d2a24teVluSnJNek5ZQ0V5Z3ZxUlNQdVhOLWItVTRIdzM5LUxRMWllR2lpTmpFZWpyUElITVE1TmQxalJUZXJpTWk3aXNzcG8teA?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPb0pzN0ZVZ0d5MlFkRTV4clQtWktBZG9YQkg1T0NZY19FZXl6b3hyQ1ota0I3S3JXV3dpRkJwRnJQMG1vOXc5bF91T25LNWgxVXdDMTFkY3UwcjVIMWE2dUpSMFBSMHVRakEteUtxQnREX0d2a24teVluSnJNek5ZQ0V5Z3ZxUlNQdVhOLWItVTRIdzM5LUxRMWllR2lpTmpFZWpyUElITVE1TmQxalJUZXJpTWk3aXNzcG8teA?oc=5\" target=\"_blank\">Vietnam Shrimp Association calls for curbs on raw shrimp imports amid domestic losses</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-11-25",
-    "titulo": "NEAFC makes progress but still failed to curb root cause of pelagic overfishing",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUlMTExCT3dLYVlXTkpuR1FONm5vR1VhYTQ0XzBEMU9ZN0xrdDZiTkl5aFg5UVY3d2FrQkxSQ2dQc1E5Tjc0WVhOTlZuYV9OdnVfek9nX0F6UmdlUXlUUmNkUlRUelJ6OHltSFNKcTIyNGhqbzIzOVRHMERaZ2JKVjhRS2tCN2UxRzVIYTdjMHNuV21OcDZYT1lXRWJNaWdwSENydkE0WDBaY192VmRrUkZTNnI?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUlMTExCT3dLYVlXTkpuR1FONm5vR1VhYTQ0XzBEMU9ZN0xrdDZiTkl5aFg5UVY3d2FrQkxSQ2dQc1E5Tjc0WVhOTlZuYV9OdnVfek9nX0F6UmdlUXlUUmNkUlRUelJ6OHltSFNKcTIyNGhqbzIzOVRHMERaZ2JKVjhRS2tCN2UxRzVIYTdjMHNuV21OcDZYT1lXRWJNaWdwSENydkE0WDBaY192VmRrUkZTNnI?oc=5\" target=\"_blank\">NEAFC makes progress but still failed to curb root cause of pelagic overfishing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-11-25",
-    "titulo": "ASMI-led survey finds EU CATCH requirements are already a burden for Alaska seafood companies",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc0dRa0tVeS14Z2ltUTZ3MERwUXZGUHpJQ1FUWHBNc2lLYnJMTXlLX3RocVRndUNqTGlpemMxamV2bmxWblc2d0N0d1ZQaXNSelFCRkdZUlp1eE1keVB2STh0SFJNRGJUOVBBYmk3T0JfUFRZQzJNT2F4eWZ6NXFVS0lKQzY0T0d0WXhOUk9EMmtjcTJRcW81SDJqNzFma0VJM0NxeHEtR1llTDhLR0NPM0syMVVBQ3NReElTeDlEazBSeEtnTFZTeGl3S1dHdGFOZEt1bzBlR0RFVG1XNWpNRDlDYkU2VGs?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc0dRa0tVeS14Z2ltUTZ3MERwUXZGUHpJQ1FUWHBNc2lLYnJMTXlLX3RocVRndUNqTGlpemMxamV2bmxWblc2d0N0d1ZQaXNSelFCRkdZUlp1eE1keVB2STh0SFJNRGJUOVBBYmk3T0JfUFRZQzJNT2F4eWZ6NXFVS0lKQzY0T0d0WXhOUk9EMmtjcTJRcW81SDJqNzFma0VJM0NxeHEtR1llTDhLR0NPM0syMVVBQ3NReElTeDlEazBSeEtnTFZTeGl3S1dHdGFOZEt1bzBlR0RFVG1XNWpNRDlDYkU2VGs?oc=5\" target=\"_blank\">ASMI-led survey finds EU CATCH requirements are already a burden for Alaska seafood companies</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-11-25",
-    "titulo": "Alutiiq Grown takes home top prize at 2026 Alaska Symphony of Seafood",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMy02THlSUHlvd3VubE5HZXprSDVLWFFoMnNtZTE1b2Y4OXAtYWJhQktRa0JkZ1ZIZXJhQW8zYnFSdmozc0oyNFVjWFdHVnBsempYQUwxa1dZV1htQmJHR1B5QmhGaEhfWmZYUXRQLUFfS1d5RzFLcHVTdzRKTEdzZk5ONzR3clppQlRXMzJaX09PcnJsX3I2RGdmWFNXNmZwcDlnZjBrVTBIQm55U21hRmpLZ29sdGQtOFVBUkZVZkN2dW5DWG1VNnVXbm8wemh6NXc?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMy02THlSUHlvd3VubE5HZXprSDVLWFFoMnNtZTE1b2Y4OXAtYWJhQktRa0JkZ1ZIZXJhQW8zYnFSdmozc0oyNFVjWFdHVnBsempYQUwxa1dZV1htQmJHR1B5QmhGaEhfWmZYUXRQLUFfS1d5RzFLcHVTdzRKTEdzZk5ONzR3clppQlRXMzJaX09PcnJsX3I2RGdmWFNXNmZwcDlnZjBrVTBIQm55U21hRmpLZ29sdGQtOFVBUkZVZkN2dW5DWG1VNnVXbm8wemh6NXc?oc=5\" target=\"_blank\">Alutiiq Grown takes home top prize at 2026 Alaska Symphony of Seafood</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-11-25",
-    "titulo": "Trump administration proposes new set of tariffs that could hit billions in seafood trade",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkw0OFI4NU5waEE4TGhYWkt0NFdkeXQyamttYnVJWUxLRk5lWHM5c1pHUkdLUmNvTmJxODBjQnUxV05Ud0ZkMVNYbDUwTTFlTHZiRG4wTWU1Y2gwX0JtZWRObE1rc0stOGVVYXVmSjhXOGlwanctaGtYMVljRGoxZVE4V1VSWlgxNG1tenR4ajlXZW9nRnM3bmZfUThIeTY0aXBrUkZxck02aE8tbzl3ZkpibUF5RmhfdTBxTGtTZFdHQQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRkw0OFI4NU5waEE4TGhYWkt0NFdkeXQyamttYnVJWUxLRk5lWHM5c1pHUkdLUmNvTmJxODBjQnUxV05Ud0ZkMVNYbDUwTTFlTHZiRG4wTWU1Y2gwX0JtZWRObE1rc0stOGVVYXVmSjhXOGlwanctaGtYMVljRGoxZVE4V1VSWlgxNG1tenR4ajlXZW9nRnM3bmZfUThIeTY0aXBrUkZxck02aE8tbzl3ZkpibUF5RmhfdTBxTGtTZFdHQQ?oc=5\" target=\"_blank\">Trump administration proposes new set of tariffs that could hit billions in seafood trade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-11-25",
-    "titulo": "Under ambitious growth scenario, Vietnam seafood exports could approach USD 16 billion by 2029, industry body predicts",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaTZDdklrUHV0VTZFWVhESFpWcGxJS0lwNVJ4OEYzTG55Vkd1Y3Etd01ublhxT2JleFNUdG5YaXFDbWhmMWI4WDhSMDZvNFlNWU9McC1RZmNsUHBIa0FGWG9fMEhZRThULUEyS3IwRFRaU0YydVhOSlNoQk9QX1lXSERPRFY5NUdobFYzLW9teXl5alNnV0tZckgwZXkybnp3Z3R3LVk1UzR6dWN5Y1RpTXpfYlNIOG1hU05QTk56RktVeUZnbnp3NWxPZDJNX2pETVBNdDJBNXUzZFFQTWM1R2gtNGdnUQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaTZDdklrUHV0VTZFWVhESFpWcGxJS0lwNVJ4OEYzTG55Vkd1Y3Etd01ublhxT2JleFNUdG5YaXFDbWhmMWI4WDhSMDZvNFlNWU9McC1RZmNsUHBIa0FGWG9fMEhZRThULUEyS3IwRFRaU0YydVhOSlNoQk9QX1lXSERPRFY5NUdobFYzLW9teXl5alNnV0tZckgwZXkybnp3Z3R3LVk1UzR6dWN5Y1RpTXpfYlNIOG1hU05QTk56RktVeUZnbnp3NWxPZDJNX2pETVBNdDJBNXUzZFFQTWM1R2gtNGdnUQ?oc=5\" target=\"_blank\">Under ambitious growth scenario, Vietnam seafood exports could approach USD 16 billion by 2029, industry body predicts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
     "fecha": "2026-11-24",
     "titulo": "El INIDEP abrió un concurso por 1.700 horas de mantenimiento para sus buques de investigación",
     "fuente": "Pescare",
@@ -728,27 +770,6 @@
     "resumen": "La conservera abrió en 1933. Sus 75 trabajadores podrán elegir entre el traslado a otra fábrica del grupo y la indemnización. El martes habrá una audiencia en La Plata para formalizar las condiciones."
   },
   {
-    "fecha": "2026-11-21",
-    "titulo": "EINAVAL 2026 cerró con un llamado a fortalecer la industria naval y defender el trabajo argentino",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/einaval-2026-cerro-con-un-llamado-a-fortalecer-la-industria-naval-y-defender-el-trabajo-argentino/",
-    "resumen": "La novena edición del encuentro reunió a unas 3.000 personas en Mar del Plata. Durante la clausura, empresarios y sindicatos coincidieron en la necesidad de impulsar la producción nacional, sostener el empleo y recuperar capacidades industriales. La próxima edición será en noviembre de 2028."
-  },
-  {
-    "fecha": "2026-11-20",
-    "titulo": "Chubut habilitó la zafra de langostino 2026-2027 desde este sábado",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/chubut-habilito-la-zafra-de-langostino-2026-2027-desde-este-sabado/",
-    "resumen": "La flota de Chubut quedó habilitada a la pesca a partir de las cero horas de mañana, sábado 21 de noviembre. La decisión pone fin a casi veinte días de incertidumbre en el Puerto Rawson por el inicio de una zafra que esperan las tripulaciones y empresas pesqueras, las plantas procesadoras y los compradores del langostino salvaje del Atlántico Sur."
-  },
-  {
-    "fecha": "2026-11-20",
-    "titulo": "China importó en diez meses más camarón ecuatoriano que en todo 2025",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/china-importo-en-diez-meses-mas-camaron-ecuatoriano-que-en-todo-2025/",
-    "resumen": "Ecuador abasteció el 69,3% del camarón que ingresó al mercado chino en octubre. En septiembre, sus exportadores también ampliaron los envíos a la Unión Europea, aunque obtuvieron menos dólares por kilo en el conjunto de sus ventas. La India tomó ventaja en el mercado estadounidense."
-  },
-  {
     "fecha": "2026-11-20",
     "titulo": "Crece el interés por desarrollar la acuicultura en Chubut",
     "fuente": "Revista Puerto",
@@ -831,26 +852,5 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/11/mar-del-plata-llamativa-salida-de-la-representante-del-municipio-en-el-directorio-del-puerto/",
     "resumen": "El intendente Guillermo Montenegro le pidió la renuncia a Florencia Garrido, representante de la Municipalidad del Partido de General Pueyrrredon en el órgano de representantes del Consorcio Portuario Regional. Se adujeron problemas personales pero en realidad hubo presiones de SPI. El sillón que ocupa la Municipalidad del Partido de General Pueyrredon en el Directorio del […]"
-  },
-  {
-    "fecha": "2026-11-18",
-    "titulo": "En un mes se inaugura el SyncroLift del astillero de Comodoro Rivadavia",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/11/en-un-mes-se-inaugura-el-syncrolift-del-astillero-de-comodoro-rivadavia/",
-    "resumen": "La puesta en funcionamiento está prevista para el 18 de diciembre y marcará el regreso de las operaciones de reparación naval en seco después de dos décadas de inactividad. En una primera etapa comenzará a trabajar con dos gradas de las cinco proyectadas. Prevé recibir pesqueros para mantenimiento y reparación que actualmente son llevados al norte."
-  },
-  {
-    "fecha": "2026-11-17",
-    "titulo": "La pesca le respondió a Sturzenegger: “Un ataque innecesario, sin fundamentos”",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/11/la-pesca-le-respondio-a-sturzenegger-un-ataque-innecesario-sin-fundamentos/",
-    "resumen": "Referentes de la pesca y la industria naval le contestaron al ministro, que llamó “casta” al sector, volvió a decir que no paga nada, ató su régimen legal a la dictadura y dejó latente la licitación de cuotas. “Casta es otra cosa, y usted lo sabe”, respondieron y refutaron punto por punto."
-  },
-  {
-    "fecha": "2026-11-17",
-    "titulo": "Mar del Plata descarga 13% menos en el mejor año de los puertos pesqueros",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/11/mar-del-plata-descarga-13-menos-en-el-mejor-ano-de-los-puertos-pesqueros/",
-    "resumen": "La terminal bonaerense redujo las descargas mientras en todos los puertos marítimos el movimiento muestra un crecimiento del 6%, el más alto de los últimos cuatro años, según cifras estadísticas oficiales hasta el 11 de noviembre."
   }
 ]
