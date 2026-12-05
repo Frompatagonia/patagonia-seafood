@@ -18,7 +18,7 @@
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP MARIANELA - 22:00. Actualización: 04.DIC.2026 21:05HS."
+    "resumen": "Buques programados: BP 7 DE DICIEMBRE - 10:00 | BP CENTAURO 2000 - 11:00 | BP ARGENTINO - 13:30 | BP FLORIDABLANCA - 14:30 | BP BEAGLE I - 15:00 | BP CIUDAD FELIZ - 16:00 | BP ESTEFANY - 16:00 | BP JOSE MARCELO - 23:30. Actualización: 05.DIC.2026 10:11HS."
   },
   {
     "fecha": "2026-12-05",
@@ -26,6 +26,41 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "Líquidos de PECOM llegan al Golfo San Jorge y exponen fallas de prevención y contención",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/liquidos-de-pecom-llegan-al-golfo-san-jorge-y-exponen-fallas-de-prevencion-y-contencion/",
+    "resumen": "La llegada de fluidos asociados al incendio industrial en Comodoro Rivadavia al mar frente a Rada Tilly encendió alertas ambientales y abrió interrogantes sobre la eficacia de los protocolos preventivos y la fiscalización previa en el litoral chubutense."
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "El INIDEP inició una nueva campaña de evaluación del variado costero",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/el-inidep-inicio-una-nueva-campana-de-evaluacion-del-variado-costero/",
+    "resumen": "Durante 23 días, investigadores a bordo del buque Dr. Eduardo Holmberg estudiarán la distribución, densidad y características biológicas de especies de interés comercial, entre ellas la corvina rubia y la pescadilla."
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "Condenan a dos responsables de Conarpesa por contaminación ambiental dolosa en el Golfo Nuevo",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/condenan-a-dos-responsables-de-conarpesa-por-contaminacion-ambiental-dolosa-en-el-golfo-nuevo/",
+    "resumen": "La jueza penal Yamila Flores impuso penas de tres años de prisión en ejecución condicional a Nadine Parry, vinculada al área ambiental, y a Yosef Vargas, ligado a la planta de tratamiento de efluentes de Conarpesa, por considerarlos penalmente responsables del delito de contaminación ambiental dolosa en perjuicio del Golfo Nuevo."
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "El SUPA Chubut reclamó reabrir la paritaria de la estiba y advirtió que el conflicto por la cuota mutual sigue abierto",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/el-supa-chubut-reclamo-reabrir-la-paritaria-de-la-estiba-y-advirtio-que-el-conflicto-por-la-cuota-mutual-sigue-abierto/",
+    "resumen": "La disputa gira en torno al alcance de lo acordado en junio ante el gobernador y las objeciones empresarias sobre los aportes sociales."
+  },
+  {
+    "fecha": "2026-12-05",
+    "titulo": "La caída de la abundancia de merluza de cola motiva cambios en su régimen de cuotas",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/la-caida-de-la-abundancia-de-merluza-de-cola-motiva-cambios-en-su-regimen-de-cuotas/",
+    "resumen": "El Consejo Federal Pesquero estableció en un 70% el porcentaje mínimo de explotación exigido a los titulares de cuotas individuales. Además, fijó una captura máxima de 16.000 toneladas para 2027, en un escenario de baja productividad del recurso."
   },
   {
     "fecha": "2026-12-04",
@@ -736,27 +771,6 @@
   },
   {
     "fecha": "2026-11-24",
-    "titulo": "Argentina y Uruguay renovaron la veda de arrastre de fondo en un área de cría de tiburones y rayas",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/argentina-y-uruguay-renovaron-la-veda-de-arrastre-de-fondo-en-un-area-de-cria-de-tiburones-y-rayas/",
-    "resumen": "La veda mantiene los límites de la temporada anterior en el sector de la Zona Común de Pesca comprendido entre los paralelos 36° y 37°Sur hasta el 31 de marzo de 2027 inclusive."
-  },
-  {
-    "fecha": "2026-11-24",
-    "titulo": "Elecciones del SOMU: la Justicia penal investiga quién recibió la orden de suspender la votación",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/elecciones-del-somu-la-justicia-penal-investiga-quien-recibio-la-orden-de-suspender-la-votacion/",
-    "resumen": "Un candidato de la lista Granate denunció en Mar del Plata que la Junta Electoral mantuvo abiertas las urnas pese a conocer el fallo. El gremio sostuvo que la decisión había circulado por Facebook y que la Junta consideró informal esa comunicación."
-  },
-  {
-    "fecha": "2026-11-24",
-    "titulo": "La Federación de Estibadores ingresó como miembro pleno al Consejo Internacional de Estibadores",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/la-federacion-de-estibadores-ingreso-como-miembro-pleno-al-consejo-internacional-de-estibadores/",
-    "resumen": "La entidad representa a unos 20.000 trabajadores portuarios argentinos. En Río de Janeiro, su secretario general, Marcelo Osores, pidió coordinar la acción de los gremios frente a las navieras y negociar la incorporación de tecnología en los convenios colectivos."
-  },
-  {
-    "fecha": "2026-11-24",
     "titulo": "Los principales temas del CFP",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/11/los-principales-temas-del-cfp-2/",
@@ -775,20 +789,6 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/11/el-somu-reclama-medidas-para-reducir-la-siniestralidad-a-bordo-de-pesqueros/",
     "resumen": "Tras un año trágico para los trabajadores marítimos con diferentes accidentes con pérdida de vidas a bordo, la entidad insta a que se profundicen acciones de prevención. También plantean una mayor capacitación para el personal y medidas de controles sobre los barcos."
-  },
-  {
-    "fecha": "2026-11-23",
-    "titulo": "El CFP rechazó el reclamo de la industria naval por los permisos para 18 poteros",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/el-cfp-rechazo-el-reclamo-de-la-industria-naval-por-los-permisos-para-18-poteros/",
-    "resumen": "Los proyectos aprobados prevén incorporar siete buques usados y construir once en astilleros extranjeros. ABIN y FINA pidieron reservar parte de los permisos para buques de construcción nacional."
-  },
-  {
-    "fecha": "2026-11-23",
-    "titulo": "Vieira patagónica 2027: el CFP fijó dos topes que suman 22.481 toneladas en la Unidad B",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/vieira-patagonica-2027-el-cfp-fijo-dos-topes-que-suman-22481-toneladas-en-la-unidad-b/",
-    "resumen": "Los bancos incorporados al oeste tendrán un límite precautorio de 1.000 toneladas, a la espera de una evaluación de su biomasa. En las subáreas B1 y B2 regirá la veda de vieira durante todo el año."
   },
   {
     "fecha": "2026-11-23",
