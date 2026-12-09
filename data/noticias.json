@@ -1,27 +1,27 @@
 [
   {
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP DON RAIMUNDO - 10:00 | BP ERIN BRUCE II - 10:30 | BP HUAFENG 882 - 14:00. Actualización: 08.DIC.2026 11:00HS."
+    "resumen": "Buques programados: BP EL FARO - 02:30 | BP HUAFENG 816 - 02:30 | BP V.MARIA INMACULADA - 03:00 | BP ATLANTIC EXPRESS - 04:00 | BP BELVEDERE - 22:00. Actualización: 08.DIC.2026 21:20HS."
   },
   {
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-09",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
@@ -96,6 +96,27 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc2pSNFVSVGNLb2VMR2RiSDZteXpsWkpmbHVQWDVYN0E2OTRwMFFwVnAxT1ZpLW9fX3RJTVhvR3dmSnR6RmEyX3pva0dNcWRQaDQ2TXhXY3hZWmlMbTdsVzFib2l2Und1Mm9vUFpMQk1OU01DSUtab0tKdmVYMUJxMURvcmxWWjN2MFhWc2J5R3RGTDJPVEhFSGlNYUFuemQ2REZuREJYcnpoZWZEQ0daczVHbW5Oa3pmU3kxeWg2cGtoUWxOQkxYeDYwc2VQdkRobzdQbmxn?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc2pSNFVSVGNLb2VMR2RiSDZteXpsWkpmbHVQWDVYN0E2OTRwMFFwVnAxT1ZpLW9fX3RJTVhvR3dmSnR6RmEyX3pva0dNcWRQaDQ2TXhXY3hZWmlMbTdsVzFib2l2Und1Mm9vUFpMQk1OU01DSUtab0tKdmVYMUJxMURvcmxWWjN2MFhWc2J5R3RGTDJPVEhFSGlNYUFuemQ2REZuREJYcnpoZWZEQ0daczVHbW5Oa3pmU3kxeWg2cGtoUWxOQkxYeDYwc2VQdkRobzdQbmxn?oc=5\" target=\"_blank\">National Seafood Association both welcomes and cautions new school lunch, ultra-processed foods proposals</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titulo": "EU extends fuel relief options for commercial fishing and aquaculture sector for six months",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOWwxeDVoczlHWnIzSkdhUlNsWnlHODhRN2FKaG52T0U3SkVjX1FLMFNrWnB3ME1kYWt6S05IVGF5Q3AzcHJndl9oMGpQTmE1bWtsN05JRzMydm5kT2JkcWlzYk4yZHBtVDE4aXlTQWFYalM5X1VXdm1JV0dDN2pWalVzUmMtZ0RXenU4ZlFBVnFpSG5EYy0tNlNrUWZWb0NRa2szLU5kalowT2tLclgyNUQ5Z0J6bVo0SWJnalUxQTBDYWgw?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOOWwxeDVoczlHWnIzSkdhUlNsWnlHODhRN2FKaG52T0U3SkVjX1FLMFNrWnB3ME1kYWt6S05IVGF5Q3AzcHJndl9oMGpQTmE1bWtsN05JRzMydm5kT2JkcWlzYk4yZHBtVDE4aXlTQWFYalM5X1VXdm1JV0dDN2pWalVzUmMtZ0RXenU4ZlFBVnFpSG5EYy0tNlNrUWZWb0NRa2szLU5kalowT2tLclgyNUQ5Z0J6bVo0SWJnalUxQTBDYWgw?oc=5\" target=\"_blank\">EU extends fuel relief options for commercial fishing and aquaculture sector for six months</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titulo": "Oregon Department of Fish and Wildlife delays Dungeness crab season once more due to high levels of domoic acid",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObUdVWEg1OS1YSFRmUkNiX0xTbFY2akJQTWY3Q2xaeXVDNTFtY1JVYXNRNFBKZlgtRzg5QXoyeEZzeERnMlF3eVhSQ2hhemZSbU12Wk13RW93c2NWRWpvY1o5MnhCTjNYNk42YWRGNGxUc3NxSmdhR2thTHlVdG1KSzVVYUszQ3lXU09rb0FqUlEzNjhxVlNWdklUUFRiQnhFTFQ4bnJLRGFJVVBDcllRWUwzWTltSFVSN3JFQTY0U0tvQVFVTTYyNFFVSjV2VDVvN1d3RzE2QzJSeGIxdWRV?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxObUdVWEg1OS1YSFRmUkNiX0xTbFY2akJQTWY3Q2xaeXVDNTFtY1JVYXNRNFBKZlgtRzg5QXoyeEZzeERnMlF3eVhSQ2hhemZSbU12Wk13RW93c2NWRWpvY1o5MnhCTjNYNk42YWRGNGxUc3NxSmdhR2thTHlVdG1KSzVVYUszQ3lXU09rb0FqUlEzNjhxVlNWdklUUFRiQnhFTFQ4bnJLRGFJVVBDcllRWUwzWTltSFVSN3JFQTY0U0tvQVFVTTYyNFFVSjV2VDVvN1d3RzE2QzJSeGIxdWRV?oc=5\" target=\"_blank\">Oregon Department of Fish and Wildlife delays Dungeness crab season once more due to high levels of domoic acid</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-08",
+    "titulo": "NPFMC recommending bump in Gulf of Alaska pollock quotas; keeps Bering Sea/Aleutian Islands flat",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONEI2Z2xad0FPa2h1ZmxlYzRBRERUT3E4dFhRelBPSkNqcW5NOGliYlVIQ1FkYWxrbVV5NDhNUUJvR2JBMXZCYU5ZZ2ROZnNJTzc4azhWMVRWekxNWTVUSk1GVzZBa04wN0d2ZDJubm8wdGQzMi1YaUs0cW12c29MY1hYd2hKQTZuVm52OG8tanRWM0RUa3J3VUNPa2k3a205alh5REFDNHZiaWtrclVlSEVmZWQzYkh2bmtkUkpBTzRLNl9DTGxUMG1QMTFCNWRyemN4UmVPZ3F5elBBSlhmMkh3MUhpSnVhM2c?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxONEI2Z2xad0FPa2h1ZmxlYzRBRERUT3E4dFhRelBPSkNqcW5NOGliYlVIQ1FkYWxrbVV5NDhNUUJvR2JBMXZCYU5ZZ2ROZnNJTzc4azhWMVRWekxNWTVUSk1GVzZBa04wN0d2ZDJubm8wdGQzMi1YaUs0cW12c29MY1hYd2hKQTZuVm52OG8tanRWM0RUa3J3VUNPa2k3a205alh5REFDNHZiaWtrclVlSEVmZWQzYkh2bmtkUkpBTzRLNl9DTGxUMG1QMTFCNWRyemN4UmVPZ3F5elBBSlhmMkh3MUhpSnVhM2c?oc=5\" target=\"_blank\">NPFMC recommending bump in Gulf of Alaska pollock quotas; keeps Bering Sea/Aleutian Islands flat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-07",
@@ -376,27 +397,6 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qOG54d2xtblc0M0ZfcUUybEFpVmh1bmRXbnN3MFhiQXRxZkc0VjQtbHR0aUZzNG1KcVRtMDVHRk5pOWFZay1HcmE2TGk3T3M2VDlzLThSUjQ2WUxoamZiR19JQmhrZVd0aTdHQUh1LXM?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE5qOG54d2xtblc0M0ZfcUUybEFpVmh1bmRXbnN3MFhiQXRxZkc0VjQtbHR0aUZzNG1KcVRtMDVHRk5pOWFZay1HcmE2TGk3T3M2VDlzLThSUjQ2WUxoamZiR19JQmhrZVd0aTdHQUh1LXM?oc=5\" target=\"_blank\">Mediterranean Octopus Prices - Newlyn</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Witches Prices at Shetland - Auction Price History",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMT2tGMGl6SFBpOGdMVjVReWxYcC1nWkw1NElQUHNoTm1iVDc1U0JyRW9pYXJCR3pjcE01VVBpS2MtWW9hYkdobzNJVTdjTWJtUWoyVlVkOUZHRVdCdlpsbHBneUt4QXh5UFE?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBMT2tGMGl6SFBpOGdMVjVReWxYcC1nWkw1NElQUHNoTm1iVDc1U0JyRW9pYXJCR3pjcE01VVBpS2MtWW9hYkdobzNJVTdjTWJtUWoyVlVkOUZHRVdCdlpsbHBneUt4QXh5UFE?oc=5\" target=\"_blank\">Witches Prices at Shetland - Auction Price History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Crab Prices at Newlyn - Auction Price History",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vSS1Ua3Z1T1dkMEJQX1cxZnN6VXZGUUtnZDFLTVFTdFJOamJqYVZHcWUyaTJXOXMzTTFoSlRiWm9Fbm5SRWxLbWdoX1dsN3I2V3JyaGdwNmVlbmhyajhpb2REa04teVU?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5vSS1Ua3Z1T1dkMEJQX1cxZnN6VXZGUUtnZDFLTVFTdFJOamJqYVZHcWUyaTJXOXMzTTFoSlRiWm9Fbm5SRWxLbWdoX1dsN3I2V3JyaGdwNmVlbmhyajhpb2REa04teVU?oc=5\" target=\"_blank\">Crab Prices at Newlyn - Auction Price History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Grey Mullet Prices - Newlyn, Brixham",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtRlVPTHlLcmxGX1pEeURmamRxc2hmY1BNVXc3SXcxXzgwREhVT1JrMHB1M0hKYlhnM1lwN0lSU184aDYxaUVpQVgtaFh6RnFXbFRVRnRMdWVuQVdmODJ1ZTdKbw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtRlVPTHlLcmxGX1pEeURmamRxc2hmY1BNVXc3SXcxXzgwREhVT1JrMHB1M0hKYlhnM1lwN0lSU184aDYxaUVpQVgtaFh6RnFXbFRVRnRMdWVuQVdmODJ1ZTdKbw?oc=5\" target=\"_blank\">Grey Mullet Prices - Newlyn, Brixham</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-05",
