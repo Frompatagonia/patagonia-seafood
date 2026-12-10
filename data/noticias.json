@@ -1,31 +1,38 @@
 [
   {
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP TABEIRON TRES - 13:00 | BP BELVEDERE - 23:00 | BP NIÑO JESUS DE PRAGA - 22:00. Actualización: 09.DIC.2026 09:58HS."
+    "resumen": "Buques programados: BP EMILIA MARIA - 23:00 | BP TIFON - 23:00 | BP NIÑO JESUS DE PRAGA - 23:30. Actualización: 09.DIC.2026 21:08HS."
   },
   {
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / Zona Común de Pesca durante 2027\"> / Zona Común de Pesca durante 2027\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/BP-Argenova-XIV-autorizado-ZCP-450x285.webp 450w, https://pescare.com.ar/wp-content/uploads/2026/12/BP-Argenova-XIV-autorizado-ZCP-800x507.webp 800w, https://pescare.com.ar/wp-content/uploads/2026/12/BP-Argenova-XIV-autorizado-ZCP-768x487.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/BP-Argenova-XIV-autorizado-ZCP.webp 1200w\" /> / Zona Común de Pesca durante 2027."
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Tierra del Fuego: solicitan explicaciones por la cuotificación de centolla",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/tierra-del-fuego-solicitan-explicaciones-por-la-cuotificacion-de-centolla/",
+    "resumen": "Un proyecto legislativo solicita conocer los fundamentos del voto provincial ante el Consejo Federal Pesquero y el impacto del nuevo régimen sobre los recursos fueguinos. Una sola embarcación recibió una asignación inicial del 75,94% de la captura máxima permisible de la Zona S IV."
   },
   {
     "fecha": "2026-12-09",
@@ -754,13 +761,6 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/gran-bretana-exige-acreditar-el-origen-del-pescado-procesado-que-importa/",
     "resumen": "La medida alcanza a las plantas argentinas que elaboran pescado capturado por la flota nacional. Para 2028, el acuerdo entre el Reino Unido y la Unión Europea prevé reducir los controles sanitarios en el comercio bilateral y aplicar las reglas europeas a los embarques de terceros países."
-  },
-  {
-    "fecha": "2026-11-27",
-    "titulo": "La Prefectura Naval Argentina obtuvo la certificación ISO 9001 para su gestión de la protección portuaria",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/la-prefectura-naval-argentina-obtuvo-la-certificacion-iso-9001-para-su-gestion-de-la-proteccion-portuaria/",
-    "resumen": "El equipo que conduce el prefecto general Luis Alberto Gularte alcanzó, con la asistencia técnica de Inspectoría General, una meta que se había fijado para este año. El aval comprende el trabajo de quienes aprueban los planes de protección de las terminales y verifican su aplicación."
   },
   {
     "fecha": "2026-11-27",
