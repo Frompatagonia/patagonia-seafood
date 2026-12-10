@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-09T09:09:08.014Z",
+  "updated_at": "2026-12-10T02:11:49.946Z",
   "last_checked": "2026-12-09",
   "window_days": 60,
   "title": "Informe Global de Precios",
@@ -152,15 +152,15 @@
     }
   ],
   "exchange": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "source": "Banco Central Europeo",
     "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
     "base": "EUR",
     "rates": {
-      "USD": 1.0846,
-      "BRL": 6.2513,
-      "JPY": 174.25,
-      "CNY": 7.2381
+      "USD": 1.088,
+      "BRL": 6.1893,
+      "JPY": 175.38,
+      "CNY": 7.2617
     }
   },
   "quotes": [
@@ -188,9 +188,9 @@
         "unit": "kg",
         "note": "Merluza congelada agregada. La fuente no informa filete interfoliado ni calibre 60-200 g.",
         "usd": {
-          "avg": 7.48,
-          "min": 7.48,
-          "max": 7.48
+          "avg": 7.51,
+          "min": 7.51,
+          "max": 7.51
         }
       },
       "retail": null
@@ -219,9 +219,9 @@
         "unit": "kg",
         "note": "Merluza congelada agregada. La fuente no informa filete interfoliado ni calibre 60-200 g.",
         "usd": {
-          "avg": 6.95,
-          "min": 5.97,
-          "max": 8.13
+          "avg": 6.97,
+          "min": 5.98,
+          "max": 8.16
         }
       },
       "retail": null
@@ -250,9 +250,9 @@
         "unit": "kg",
         "note": "Merluza congelada agregada. La fuente no informa filete interfoliado ni calibre 60-200 g.",
         "usd": {
-          "avg": 6.9,
-          "min": 5.42,
-          "max": 14.1
+          "avg": 6.92,
+          "min": 5.44,
+          "max": 14.14
         }
       },
       "retail": null
@@ -281,9 +281,9 @@
         "unit": "kg",
         "note": "Merluza entera fresca de 1-2 kg. No es filete interfoliado.",
         "usd": {
-          "avg": 7.38,
-          "min": 7.05,
-          "max": 7.59
+          "avg": 7.4,
+          "min": 7.07,
+          "max": 7.62
         }
       },
       "retail": null
@@ -312,9 +312,9 @@
         "unit": "kg",
         "note": "Calamar congelado agregado. La fuente no confirma especie Illex ni gramaje.",
         "usd": {
-          "avg": 6.92,
-          "min": 6.78,
-          "max": 7.32
+          "avg": 6.94,
+          "min": 6.8,
+          "max": 7.34
         }
       },
       "retail": null
@@ -343,9 +343,9 @@
         "unit": "kg",
         "note": "Calamar congelado agregado. La fuente no confirma especie Illex ni gramaje.",
         "usd": {
-          "avg": 7.02,
-          "min": 6.94,
-          "max": 7.05
+          "avg": 7.04,
+          "min": 6.96,
+          "max": 7.07
         }
       },
       "retail": null
@@ -374,9 +374,9 @@
         "unit": "kg",
         "note": "Calamar congelado agregado. La fuente no confirma especie Illex ni gramaje.",
         "usd": {
-          "avg": 15.62,
-          "min": 10.85,
-          "max": 16.27
+          "avg": 15.67,
+          "min": 10.88,
+          "max": 16.32
         }
       },
       "retail": null
@@ -405,9 +405,9 @@
         "unit": "kg",
         "note": "Calamar entero fresco. La fuente no confirma especie Illex.",
         "usd": {
-          "avg": 18.77,
-          "min": 15.18,
-          "max": 24.95
+          "avg": 18.83,
+          "min": 15.23,
+          "max": 25.02
         }
       },
       "retail": null
@@ -436,9 +436,9 @@
         "unit": "kg",
         "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
         "usd": {
-          "avg": 30.37,
-          "min": 30.37,
-          "max": 30.37
+          "avg": 30.46,
+          "min": 30.46,
+          "max": 30.46
         }
       },
       "retail": null
@@ -467,9 +467,9 @@
         "unit": "kg",
         "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
         "usd": {
-          "avg": 31.49,
-          "min": 27.12,
-          "max": 32.54
+          "avg": 31.58,
+          "min": 27.2,
+          "max": 32.64
         }
       },
       "retail": null
@@ -498,9 +498,9 @@
         "unit": "kg",
         "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
         "usd": {
-          "avg": 24.4,
-          "min": 16.27,
-          "max": 32.54
+          "avg": 24.48,
+          "min": 16.32,
+          "max": 32.64
         }
       },
       "retail": null
@@ -529,9 +529,9 @@
         "unit": "kg",
         "note": "Langoustine (Nephrops norvegicus), no langostino Pleoticus muelleri.",
         "usd": {
-          "avg": 26.93,
-          "min": 20.61,
-          "max": 35.79
+          "avg": 27.02,
+          "min": 20.67,
+          "max": 35.9
         }
       },
       "retail": null
@@ -544,7 +544,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 158,
+      "elapsed_ms": 127,
       "error": null
     },
     {
@@ -553,7 +553,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 656,
+      "elapsed_ms": 493,
       "error": null
     },
     {
@@ -562,7 +562,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 655,
+      "elapsed_ms": 506,
       "error": null
     },
     {
@@ -571,7 +571,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
-      "elapsed_ms": 311,
+      "elapsed_ms": 252,
       "error": null
     },
     {
@@ -580,7 +580,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://ceagesp.gov.br/cotacoes/",
-      "elapsed_ms": 1852,
+      "elapsed_ms": 1697,
       "error": null
     },
     {
@@ -589,7 +589,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://sogemispa.it/bollettini-report-prezzi",
-      "elapsed_ms": 1897,
+      "elapsed_ms": 1580,
       "error": null
     },
     {
@@ -598,7 +598,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.shijou.metro.tokyo.lg.jp/",
-      "elapsed_ms": 1048,
+      "elapsed_ms": 870,
       "error": null
     },
     {
@@ -607,7 +607,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.tridge.com/?from=guard",
-      "elapsed_ms": 1991,
+      "elapsed_ms": 1350,
       "error": null
     }
   ],
