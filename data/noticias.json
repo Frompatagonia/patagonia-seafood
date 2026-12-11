@@ -1,31 +1,31 @@
 [
   {
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP EMILIA MARIA - 23:00 | BP TIFON - 23:00 | BP NIÑO JESUS DE PRAGA - 23:30. Actualización: 09.DIC.2026 21:08HS."
+    "resumen": "Buques programados: BP VIRGEN MARIA - 22:00. Actualización: 10.DIC.2026 18:18HS."
   },
   {
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
-    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / Zona Común de Pesca durante 2027\"> / Zona Común de Pesca durante 2027\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/BP-Argenova-XIV-autorizado-ZCP-450x285.webp 450w, https://pescare.com.ar/wp-content/uploads/2026/12/BP-Argenova-XIV-autorizado-ZCP-800x507.webp 800w, https://pescare.com.ar/wp-content/uploads/2026/12/BP-Argenova-XIV-autorizado-ZCP-768x487.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/BP-Argenova-XIV-autorizado-ZCP.webp 1200w\" /> / Zona Común de Pesca durante 2027."
+    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
   },
   {
     "fecha": "2026-12-10",
@@ -33,6 +33,83 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/tierra-del-fuego-solicitan-explicaciones-por-la-cuotificacion-de-centolla/",
     "resumen": "Un proyecto legislativo solicita conocer los fundamentos del voto provincial ante el Consejo Federal Pesquero y el impacto del nuevo régimen sobre los recursos fueguinos. Una sola embarcación recibió una asignación inicial del 75,94% de la captura máxima permisible de la Zona S IV."
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Harineras: por qué los grandes puertos las necesitan y cómo controlan sus emisiones",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/harineras-por-que-los-grandes-puertos-las-necesitan-y-como-controlan-sus-emisiones/",
+    "resumen": "Con más de 200.000 toneladas anuales de restos de fileteado en Mar del Plata (UNMDP), su rápido procesamiento en harina y aceite —recomendado por la FAO— impulsa la economía circular y el aprovechamiento de nutrientes."
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "SPI Astilleros proyecta un Syncrolift de 10.000 toneladas en Caleta Paula",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/spi-astilleros-proyecta-un-syncrolift-de-10000-toneladas-en-caleta-paula/",
+    "resumen": "La compañía presentó los avances de su programa de expansión durante una recorrida con autoridades provinciales y municipales. La jornada incluyó el seguimiento de los trabajos sobre una monoboya de Termap y el cambio de pabellón del buque de apoyo marítimo Lenga."
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Abadejo: el INIDEP advierte que la flota extranjera lo mantiene “siempre sometido” a sobrepesca",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/abadejo-el-inidep-advierte-que-la-flota-extranjera-lo-mantiene-siempre-sometido-a-sobrepesca/",
+    "resumen": "Con la biomasa reproductiva en el 16% de su nivel virgen, el Instituto recomendó capturar unas 2.400 toneladas en 2027 entre todas las flotas del Atlántico Sudoccidental. Según el informe, las medidas de manejo rigen solo para los buques argentinos, y la pesca en aguas de Malvinas y fuera de la ZEE hace que ese límite sea ampliamente superado."
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Más merluza en los muelles de Mar del Plata",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/mas-merluza-en-los-muelles-de-mar-del-plata/",
+    "resumen": "Las descargas declaradas de hubbsi subieron 17 mil toneladas entre enero y noviembre, según la estadística oficial. Las del efectivo sur crecieron 8% mientras que las del stock norte, 25%. El precio entero se mantiene estable pero bajó el valor de exportación tras la devaluación en Brasil."
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "“Esperamos que el veto implique un cambio de actitud del Gobierno”",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/esperamos-que-el-veto-implique-un-cambio-de-actitud-del-gobierno/",
+    "resumen": "El abogado de la Asociación de Pescadores Artesanales valoró el veto del gobernador de Chubut a los artículos de la nueva ley de pesca deportiva que buscaban derogar la servidumbre de paso y limitar el ingreso a las costas. Pide que se transforme en políticas públicas y adelantó que reclamarán la apertura de Punta Pardelas."
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "AI offering Chilean salmon farmers an opportunity to take developmental leap",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHU2eUkzMGdPWjJRM0ZWY0NRMi1pVFVUSDBtYUh3SkdwWVNKMDU5dG4zTEZPV0U3VDVoNWhNTmdJRnFPYVBudldxYUJ3S1JiU1RBSjR1SzVmWWRJS3k1aEstWWpJenh5czZ6Sk5raE80c3NDRF9wWWU2dENTelA0SDNKNnZhemszZ3hKdVFZQ3lCdEU4V2N6RVJkby1lM2MzTFI3YUlJd3NIQ1JMTWZRSQ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPUHU2eUkzMGdPWjJRM0ZWY0NRMi1pVFVUSDBtYUh3SkdwWVNKMDU5dG4zTEZPV0U3VDVoNWhNTmdJRnFPYVBudldxYUJ3S1JiU1RBSjR1SzVmWWRJS3k1aEstWWpJenh5czZ6Sk5raE80c3NDRF9wWWU2dENTelA0SDNKNnZhemszZ3hKdVFZQ3lCdEU4V2N6RVJkby1lM2MzTFI3YUlJd3NIQ1JMTWZRSQ?oc=5\" target=\"_blank\">AI offering Chilean salmon farmers an opportunity to take developmental leap</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "EU signs new commercial fishing agreement with Mauritius",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFN2R1JOLWxjeFd6dVBLQnVzMnZadzZ1LWNxdklldDNpQzJweDFDbzE3S3o1MWI4WEpUU3NaUHF5dmMtN011Y01kY21laTUwMktWckJweTZyNlhsZ0tkbFNYZFVMaHZwOHlpMWxXMXVkV0EyWlk3QmV0aXowdGxOemNCQWpXcEhtaEZaNDI1bnNoSTBITWc?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOVFN2R1JOLWxjeFd6dVBLQnVzMnZadzZ1LWNxdklldDNpQzJweDFDbzE3S3o1MWI4WEpUU3NaUHF5dmMtN011Y01kY21laTUwMktWckJweTZyNlhsZ0tkbFNYZFVMaHZwOHlpMWxXMXVkV0EyWlk3QmV0aXowdGxOemNCQWpXcEhtaEZaNDI1bnNoSTBITWc?oc=5\" target=\"_blank\">EU signs new commercial fishing agreement with Mauritius</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Norwegian processor Mathias Bjørge declares bankruptcy",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORzEwamFoRVJ5aTRFMmo2MTZCbVloT2JiUmdhMEVnLTNqYjlGd3ZXZHRrc0hZd1Q4cGwwQVJySDBtUzBra1JFMktRVnFKMkY3UUZzM3RTRWtIZ3BrcGp0cXMteEViT2V5LXU0dzFkQmVLc0ZtY2NZRGdEYTVMU3BqSU54RWJOazYtNENBMlptbzFZdFE?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxORzEwamFoRVJ5aTRFMmo2MTZCbVloT2JiUmdhMEVnLTNqYjlGd3ZXZHRrc0hZd1Q4cGwwQVJySDBtUzBra1JFMktRVnFKMkY3UUZzM3RTRWtIZ3BrcGp0cXMteEViT2V5LXU0dzFkQmVLc0ZtY2NZRGdEYTVMU3BqSU54RWJOazYtNENBMlptbzFZdFE?oc=5\" target=\"_blank\">Norwegian processor Mathias Bjørge declares bankruptcy</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Topsail Steamer opens internal DTC service, plans restaurant expansion",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV21jX1FFTG9EUzdWTU11bWJMNXFHSzk5OEs4bXJkQUdaeEhjWU00Y0hJaG1CNHphV29SLW1vWVBSVVBhZHA5U3VtclpDdW0zZy1DN1NCNFI4QnV0ckpXYk9VbjJSMDcxamg3OUxfbnM1NE9OX2FGQzB4UlNvUmZjTHlFbmRYRlZqWUx4Z1UycV9aSkk5elZQaVc3aFRBalJNOVRiNTBEMA?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNV21jX1FFTG9EUzdWTU11bWJMNXFHSzk5OEs4bXJkQUdaeEhjWU00Y0hJaG1CNHphV29SLW1vWVBSVVBhZHA5U3VtclpDdW0zZy1DN1NCNFI4QnV0ckpXYk9VbjJSMDcxamg3OUxfbnM1NE9OX2FGQzB4UlNvUmZjTHlFbmRYRlZqWUx4Z1UycV9aSkk5elZQaVc3aFRBalJNOVRiNTBEMA?oc=5\" target=\"_blank\">Topsail Steamer opens internal DTC service, plans restaurant expansion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Council of the EU takes negotiating position on EMFAF update",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGppOVZISVVxdHRIUGd4X2Z1bkpCWFVHMjFaeE12Z1ljOHlrQWZyR0I2UGJpLURTbEsxRjlpOHJ2ZWxJOVFJSVg2N24xeDJ6bjdxQThKZ3FwbERNMUlDZXRXNzR1REZPYTk2X2Nndm9XTGs2VGJGRWRRZGxELWhlaXR4OHVqdzR3MDNLTzNHRlJhSjJHLXhkLXV6MA?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxNeGppOVZISVVxdHRIUGd4X2Z1bkpCWFVHMjFaeE12Z1ljOHlrQWZyR0I2UGJpLURTbEsxRjlpOHJ2ZWxJOVFJSVg2N24xeDJ6bjdxQThKZ3FwbERNMUlDZXRXNzR1REZPYTk2X2Nndm9XTGs2VGJGRWRRZGxELWhlaXR4OHVqdzR3MDNLTzNHRlJhSjJHLXhkLXV6MA?oc=5\" target=\"_blank\">Council of the EU takes negotiating position on EMFAF update</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-10",
+    "titulo": "Analysis finds reining in Northeast Atlantic mackerel overfishing would net EUR 1 billion more by 2050",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWjJCTV9neW5WbUJlMjZRdWs3aFFHdnptQTluWTEtenowOEdWVXpxVkJTU3JPWEdHNWtDSktUaUxQT2d4NFZ3MkgwSnZ0WFJSdXNrbHNFMjJWUEVTUk9taEgtdUpma0RUWTIxUnhYeHEwMUp0bDdlWU1YNHQ2Yll2bi1JZm1obFFpUldhbEhhRTdXZmZtUldGQzV6TTNXNHI2WGZBaTNxSDkteVpJNS13VlMyZE5Rb2tZV0RlNUdta2NidWwwX3NLNnBjRE1DWEE?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxOWjJCTV9neW5WbUJlMjZRdWs3aFFHdnptQTluWTEtenowOEdWVXpxVkJTU3JPWEdHNWtDSktUaUxQT2d4NFZ3MkgwSnZ0WFJSdXNrbHNFMjJWUEVTUk9taEgtdUpma0RUWTIxUnhYeHEwMUp0bDdlWU1YNHQ2Yll2bi1JZm1obFFpUldhbEhhRTdXZmZtUldGQzV6TTNXNHI2WGZBaTNxSDkteVpJNS13VlMyZE5Rb2tZV0RlNUdta2NidWwwX3NLNnBjRE1DWEE?oc=5\" target=\"_blank\">Analysis finds reining in Northeast Atlantic mackerel overfishing would net EUR 1 billion more by 2050</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-09",
@@ -413,48 +490,6 @@
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPeFJhbzVrb0VjODlDRXJ2czhDNDNrdm95SFllQ2RQMUlmZ0JVWUtFMTNrZW1tUFk0amFWaWlwa1MwZklsRkRoS1c5bWd1TzRhemNOcjlmYmtiYTBSUU5Nc04tZTQ3NllFQzF0dzBSNkdxQTQyRm9oVlFCM2JiblBTMTVBSQ?oc=5\" target=\"_blank\">Mediterranean Octopus Missing Limbs Prices - Newlyn</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
-    "fecha": "2026-12-07",
-    "titulo": "Sea Cucumbers Prices at Newlyn - Auction Price History",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5hdWZWU2ZpSkVUNVJ0TkkxM21nQlVSUl9OWDU5aTQ5emcwb3l3Mm5mYjdvXzFvN1RfaWlFODBnMXFDZXoxT05FTWF6Wkt6ai1fbmd1OGdVOVYxYkVvR3FZa1A3akV5bmdYSHN1NzRJTQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE5hdWZWU2ZpSkVUNVJ0TkkxM21nQlVSUl9OWDU5aTQ5emcwb3l3Mm5mYjdvXzFvN1RfaWlFODBnMXFDZXoxT05FTWF6Wkt6ai1fbmd1OGdVOVYxYkVvR3FZa1A3akV5bmdYSHN1NzRJTQ?oc=5\" target=\"_blank\">Sea Cucumbers Prices at Newlyn - Auction Price History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Ling Prices - Shetland, Peterhead, Newlyn, Brixham",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE85U0IxbGFKZEZzM2dUeGhNWWtLT0xlN2JDSUF0d0ZCeWstM0VqQ3A1bU5GSENKZlUyQzA3NHJzcTNjZ1ZqdFBwY2dlTnBYY0ZzcFhfWmhIXzg2Zw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE85U0IxbGFKZEZzM2dUeGhNWWtLT0xlN2JDSUF0d0ZCeWstM0VqQ3A1bU5GSENKZlUyQzA3NHJzcTNjZ1ZqdFBwY2dlTnBYY0ZzcFhfWmhIXzg2Zw?oc=5\" target=\"_blank\">Ling Prices - Shetland, Peterhead, Newlyn, Brixham</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Pricing & Market Data",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWUQ1S2EzX2tMaDdXYnB1clpOMkc0UEdDanFFMkRyQ3hNd2ZucW4wdWhtSHBzRFdmWjNvdF8tUHNmeFhQTngyRmlB?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiSkFVX3lxTE1wWUQ1S2EzX2tMaDdXYnB1clpOMkc0UEdDanFFMkRyQ3hNd2ZucW4wdWhtSHBzRFdmWjNvdF8tUHNmeFhQTngyRmlB?oc=5\" target=\"_blank\">Pricing & Market Data | SeafoodSource</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Coley (saithe) Prices at Newlyn - Auction Price History",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0NXJwRTFnTE54WnVQaE9YNUNVRU1ZbkRqOWZvZjRZU2NjazV2VW8yYW1vLUZCQ0F6ekFVMXFGRGlUeUwxZVBtX1NjcHA2dW81ZnJXX3ZGNjdKWXh0VDRxMmRFb2o?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFB0NXJwRTFnTE54WnVQaE9YNUNVRU1ZbkRqOWZvZjRZU2NjazV2VW8yYW1vLUZCQ0F6ekFVMXFGRGlUeUwxZVBtX1NjcHA2dW81ZnJXX3ZGNjdKWXh0VDRxMmRFb2o?oc=5\" target=\"_blank\">Coley (saithe) Prices at Newlyn - Auction Price History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Greater Fork Beard Prices - Newlyn",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jcUR6RFpYQmhZOFlfWkZ5MEp3RnJKTEJzZUpQN2g5dlRFb295ck9pUm9wV2VtVjZHYzM3OWJKSHlQbi1XTWN4VmFGejZyOGllU3VDdkt1dEctQW9MdzNpTU1FMTdTVW1OcFcxMA?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1jcUR6RFpYQmhZOFlfWkZ5MEp3RnJKTEJzZUpQN2g5dlRFb295ck9pUm9wV2VtVjZHYzM3OWJKSHlQbi1XTWN4VmFGejZyOGllU3VDdkt1dEctQW9MdzNpTU1FMTdTVW1OcFcxMA?oc=5\" target=\"_blank\">Greater Fork Beard Prices - Newlyn</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Smoothhound Prices at Brixham - Auction Price History",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEYWwtVV8zUVVoN1ZvamQ5aTM0c1NiMWs4cy1zcUk0UUI0dDhVOXR1T3JJNjlUNVBRV2RySkJBUnlhWF90T0xJTEdDWHptTmJuZFJxcEF2YkpjRmZOdkc5SWV3VU9kdXptX2hvZDdR?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTFBEYWwtVV8zUVVoN1ZvamQ5aTM0c1NiMWs4cy1zcUk0UUI0dDhVOXR1T3JJNjlUNVBRV2RySkJBUnlhWF90T0xJTEdDWHptTmJuZFJxcEF2YkpjRmZOdkc5SWV3VU9kdXptX2hvZDdR?oc=5\" target=\"_blank\">Smoothhound Prices at Brixham - Auction Price History</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
     "fecha": "2026-12-05",
     "titulo": "Líquidos de PECOM llegan al Golfo San Jorge y exponen fallas de prevención y contención",
     "fuente": "Pescare",
@@ -750,20 +785,6 @@
   },
   {
     "fecha": "2026-11-27",
-    "titulo": "El buque Yong Li zarpó hacia la Antártida para pescar krill durante cinco años sin volver a China",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/el-buque-yong-li-zarpo-hacia-la-antartida-para-pescar-krill-durante-cinco-anos-sin-volver-a-china/",
-    "resumen": "Con 136 personas a bordo, el buque factoría puede procesar 800 toneladas diarias de krill mientras la red sigue pescando a más de 200 metros de profundidad. El armador prevé hacer los relevos de tripulación en Ciudad del Cabo."
-  },
-  {
-    "fecha": "2026-11-27",
-    "titulo": "Gran Bretaña exige acreditar el origen del pescado procesado que importa",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/gran-bretana-exige-acreditar-el-origen-del-pescado-procesado-que-importa/",
-    "resumen": "La medida alcanza a las plantas argentinas que elaboran pescado capturado por la flota nacional. Para 2028, el acuerdo entre el Reino Unido y la Unión Europea prevé reducir los controles sanitarios en el comercio bilateral y aplicar las reglas europeas a los embarques de terceros países."
-  },
-  {
-    "fecha": "2026-11-27",
     "titulo": "Cuotificación del langostino: “Acá todo el mundo sabe lo que por derecho le toca”",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/11/cuotificacion-del-langostino-aca-todo-el-mundo-sabe-lo-que-por-derecho-le-toca/",
@@ -831,26 +852,5 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/11/apolo-fish-reclamo-obrero-por-demora-en-el-pago-de-indemnizaciones/",
     "resumen": "Son trabajadores que habían sido despedidos de la pesquera hace 18 meses. Denunciaron que los nuevos propietarios no pagan las cuotas del acuerdo de desvinculación, en el que le reconocieron el 50% de la indemnización."
-  },
-  {
-    "fecha": "2026-11-25",
-    "titulo": "Comienza obra que aportará mayor operatividad a la pesca en Puerto Deseado",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/11/comienza-obra-que-aportara-mayor-operatividad-a-la-pesca-en-puerto-deseado/",
-    "resumen": "DyOPSA ejecuta la reconstrucción del Sitio 4 y la zona de transición del Sitio 3. Los trabajos estarían concluidos a fines de 2027. Puerto Deseado experimenta un crecimiento del 42% de los desembarques pesqueros en lo que va del año respecto al anterior."
-  },
-  {
-    "fecha": "2026-11-24",
-    "titulo": "Los principales temas del CFP",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/11/los-principales-temas-del-cfp-2/",
-    "resumen": "En su última reunión, el Consejo Federal Pesquero rechazó el recurso de las cámaras navales contra la convocatoria de poteros, giró al INIDEP el pedido para adelantar la temporada de calamar y fijó la captura máxima de vieira patagónica para 2027."
-  },
-  {
-    "fecha": "2026-11-24",
-    "titulo": "Crisis electoral en el SOMU: el pleno de la Cámara del Trabajo definirá futuro de causas judiciales",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/11/crisis-electoral-en-el-somu-el-pleno-de-la-camara-del-trabajo-definira-futuro-de-causas-judiciales/",
-    "resumen": "Ante un choque de criterios entre dos salas, los jueces de las diez salas de la Cámara Nacional de Apelaciones del Trabajo deberán decidir si unifican el amparo que denuncia exclusión de listas en el interior con el expediente que mantiene frenadas las elecciones nacionales del sindicato marítimo."
   }
 ]
