@@ -1,31 +1,52 @@
 [
   {
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-12",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-12",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-12",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP ANTONIA D - 22:00 | BP JOSE LUCIANO - 23:00. Actualización: 11.DIC.2026 20:45HS."
+    "resumen": "Buques programados: BP CANAL DE BEAGLE - 11:30 | BP EL MARISCO I - 13:00 | BP DON SANTIAGO - 14:30 | BP GURISES - 19:00 | BP SANT´ANTONIO - 21:00. Actualización: 12.DIC.2026 07:55HS."
   },
   {
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-12",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
-    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / Zona Común de Pesca con Uruguay en el contexto de El Niño\"> / Zona Común de Pesca con Uruguay en el contexto de El Niño\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26.webp 1260w\" /> / Zona Común de Pesca con Uruguay en el contexto de El Niño / Zona Común de Pesca con Uruguay en el contexto de El Niño\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26.webp 1260w\" />."
+    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / Zona Común de Pesca con Uruguay en el contexto de El Niño\"> / Zona Común de Pesca con Uruguay en el contexto de El Niño\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26.webp 1260w\" /> / Zona Común de Pesca con Uruguay en el contexto de El Niño."
+  },
+  {
+    "fecha": "2026-12-12",
+    "titulo": "Derrame en el Golfo San Jorge: PECOM completó el retiro de líquidos de su planta",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/derrame-en-el-golfo-san-jorge-pecom-completo-el-retiro-de-liquidos-de-su-planta/",
+    "resumen": "La compañía programó la remediación de los suelos afectados en la desembocadura del arroyo La Mata. Rada Tilly realiza estudios para identificar más de 300 posibles contaminantes y mantiene la recomendación de evitar el ingreso al mar hasta conocer los resultados."
+  },
+  {
+    "fecha": "2026-12-12",
+    "titulo": "Prefectura capacitó a funcionarios de 25 países en el control de la pesca ilegal",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/prefectura-capacito-a-funcionarios-de-25-paises-en-el-control-de-la-pesca-ilegal/",
+    "resumen": "La primera edición del programa internacional reunió a 115 representantes de administraciones marítimas de distintos continentes. La formación se dictó en inglés y forma parte de una propuesta argentina presentada ante la Organización Marítima Internacional."
+  },
+  {
+    "fecha": "2026-12-12",
+    "titulo": "Santa Cruz cederá el BP Liliana y extiende por cinco años la explotación de la ex Barilari",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/santa-cruz-cedera-el-bp-liliana-y-extiende-por-cinco-anos-la-explotacion-de-la-ex-barilari/",
+    "resumen": "El buque de propiedad provincial será entregado en comodato a la Fundación Flota Amarilla Solidaria y tendrá su base operativa en Caleta Olivia. La renovación del convenio con la Cooperativa Sur Caleta dará continuidad a una planta pesquera que nuclea a más de 200 trabajadores."
   },
   {
     "fecha": "2026-12-11",
@@ -103,6 +124,13 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYzRZNm9qNVQ4eHNfVl9MZDdSX3Bsc3BUT1J0UjlHdDhERWU1Tm1VeG1Hcm5tbFBIaGlyZzBMUkc1UkpYalJmVlRkT29MYWdqZVA0Rk1pVUFVYzh2TlE4VUNNMGhpQUc5NjJ0bHpYcDVmRjFTTWYtNmtXTUh4WF9CTHg3ZWVXbDByUFhXTkl6UzYwUW9fbk9uRWF2QUxpZ0l2dmF4OUwzTHdoYWNXa1JGY1gwMUd0eGlJQVFVUzJ5VzBwZVN6cUR2MHRNY1VnMkdFb1ZuNnJnMUxEbmliaGloaER0SFE2UU5qUDVvNjVMMDNfdw?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYzRZNm9qNVQ4eHNfVl9MZDdSX3Bsc3BUT1J0UjlHdDhERWU1Tm1VeG1Hcm5tbFBIaGlyZzBMUkc1UkpYalJmVlRkT29MYWdqZVA0Rk1pVUFVYzh2TlE4VUNNMGhpQUc5NjJ0bHpYcDVmRjFTTWYtNmtXTUh4WF9CTHg3ZWVXbDByUFhXTkl6UzYwUW9fbk9uRWF2QUxpZ0l2dmF4OUwzTHdoYWNXa1JGY1gwMUd0eGlJQVFVUzJ5VzBwZVN6cUR2MHRNY1VnMkdFb1ZuNnJnMUxEbmliaGloaER0SFE2UU5qUDVvNjVMMDNfdw?oc=5\" target=\"_blank\">Khyber Aquaculture taps new team leader for the processing unit; National Seafood Association hires new slate of board members</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-11",
+    "titulo": "University study outlines serious threat European green crabs pose to New England marine ecosystems",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ21HZ29aMDdKZldXeTA4eXZNbUY2THVrc1R0VWxCQjhHamdoVWpVVjFCMkNIR1J6V19kZFlySllCNkZBY0ZJR2s3X0lUcDE3dUFiUjFzb2dMbVFfRnRDd1pQR2dHRWc3UlphbzRTdlRRRkJLbEpHMDBSOFZ1NklWRzdodl9nZWtJSVVXWmtkNVJFZTNWVWQ3dV9KbHVPM2xIM2E2NzljNU1acGNrSnZxaU45ZDcyWkhUbzFQTHJLT2FRbEFmbVRKT2lVSm44S2lv?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ21HZ29aMDdKZldXeTA4eXZNbUY2THVrc1R0VWxCQjhHamdoVWpVVjFCMkNIR1J6V19kZFlySllCNkZBY0ZJR2s3X0lUcDE3dUFiUjFzb2dMbVFfRnRDd1pQR2dHRWc3UlphbzRTdlRRRkJLbEpHMDBSOFZ1NklWRzdodl9nZWtJSVVXWmtkNVJFZTNWVWQ3dV9KbHVPM2xIM2E2NzljNU1acGNrSnZxaU45ZDcyWkhUbzFQTHJLT2FRbEFmbVRKT2lVSm44S2lv?oc=5\" target=\"_blank\">University study outlines serious threat European green crabs pose to New England marine ecosystems</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-10",
@@ -532,13 +560,6 @@
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE53UFRLdHdfX3VOVUh4bk9kdnFpZjVNVjExSkxfRFVCUVhscHNlbHhsRzhQUWQ0Y0R2VXJvbVg1UGdTd2s2T1dlMlBCT0NOYy1NSmZKY3ZRV2VKajdtZkxUazVFWGtsTzRBWFhQSmtn?oc=5\" target=\"_blank\">Gooseneck Barnacles prices</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
-    "fecha": "2026-12-07",
-    "titulo": "Seaweed Prices - U.S. Import Prices & Trade",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxdFFHS2RoczJFQ3JqTi1Ydm84a21kcFhmWDlFZmlrbnc2Q0k5dGc3bEY4TDFjTWotbmpIbk1oWEJiOV9vVUNIbm1xVy1kQ015M25wQUtEY0pvVEl4TXc?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxdFFHS2RoczJFQ3JqTi1Ydm84a21kcFhmWDlFZmlrbnc2Q0k5dGc3bEY4TDFjTWotbmpIbk1oWEJiOV9vVUNIbm1xVy1kQ015M25wQUtEY0pvVEl4TXc?oc=5\" target=\"_blank\">Seaweed Prices - U.S. Import Prices & Trade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
     "fecha": "2026-12-05",
     "titulo": "Líquidos de PECOM llegan al Golfo San Jorge y exponen fallas de prevención y contención",
     "fuente": "Pescare",
@@ -768,27 +789,6 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/parques-nacionales-reglamento-la-investigacion-cientifica-en-las-areas-marinas-protegidas/",
     "resumen": "Con la Resolución 495/2026, la APN fijó los requisitos para autorizar proyectos y campañas científicas en el Sistema Nacional de AMP. La información que surja de esos trabajos podrá aportar a los planes de manejo pesquero de Namuncurá-Banco Burdwood y Yaganes, cuyo diseño y aprobación no define esta norma."
-  },
-  {
-    "fecha": "2026-11-30",
-    "titulo": "Para el INDEC, la zafra tardía de langostino 2025 amplificó la caída pesquera de septiembre 2026",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/para-el-indec-la-zafra-tardia-de-langostino-2025-amplifico-la-caida-pesquera-de-septiembre-2026/",
-    "resumen": "La pesca cayó 48,6% interanual en septiembre. Al comparar los cuatro meses que abarcan los picos de ambas campañas de langostino, de junio a septiembre, la actividad pesquera de 2026 superó en 40,0% la de 2025."
-  },
-  {
-    "fecha": "2026-11-30",
-    "titulo": "El Consorcio Portuario aprobó cinco llamados públicos para la explotación de predios",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/el-consorcio-portuario-aprobo-cinco-llamados-publicos-para-la-explotacion-de-predios/",
-    "resumen": "Los llamados públicos comprenden más de 4.500 metros cuadrados de superficie portuaria. Ante la escasez de espacios disponibles, el Consorcio estableció recargos de entre el 35% y el 300% sobre los aranceles base."
-  },
-  {
-    "fecha": "2026-11-30",
-    "titulo": "Nación prorrogó la intervención del Puerto de Ushuaia hasta que se cumpla el plan de obras",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/nacion-prorrogo-la-intervencion-del-puerto-de-ushuaia-hasta-que-se-cumpla-el-plan-de-obras/",
-    "resumen": "El cronograma prevé trabajos hasta 2028. Tierra del Fuego incorporó la prórroga a su demanda ante la Corte Suprema de Justicia de la Nación y reclama recuperar la administración de la terminal."
   },
   {
     "fecha": "2026-11-30",
