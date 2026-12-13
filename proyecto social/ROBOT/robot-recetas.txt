@@ -1,0 +1,166 @@
+PROYECTO SOCIAL - ROBOT DE RECETAS - VERSION COMPLETA Y DEPURADA
+
+OBJETIVO: Hacer publicidad de nuestros productos.
+Todas las recetas, videos y publicaciones son para vender nuestros productos: gambas, langostinos, calamar, merluza, corvina, mejillones.
+
+1. FRECUENCIA
+- Cada 48 horas, solo, sin que nadie lo pida.
+
+2. QUE HACE SOLO
+- Busca una receta nueva en internet, en cualquier idioma, en inglés o en cualquier idioma, con productos de mar.
+- Si esa receta ya se publicó antes, la salta, no la repite.
+- La IA arma la receta tipo chef, bien pensada, bien armada, no a ojo.
+  Con buena precisión, con pesada por gramos, con buenos condimentos, con tiempos, con temperaturas, con pasos bien armados.
+  Ejemplo: 500g gambas, 100ml aceite, 4 dientes de ajo 20g, 10g perejil, 5g ají molido, sal a gusto, 1 limón 50g.
+  Con pasos: calentar aceite, dorar ajo, agregar gambas, dejar que se doren despacito 3 minutos, agregar perejil y ají, servir bien calentito.
+- Después adapta esa receta a nuestros productos, siempre a nuestros productos, nunca usa productos de otros.
+  ADAPTACIÓN A NUESTROS PRODUCTOS:
+    - Cualquier pescado blanco del mundo: bacalao, cod, hake, sea bass, sole, lenguado, abadejo, corvina de otro lado, cualquier pescado blanco que esté dando vuelta en el mundo, lo reemplaza por merluza nuestra o corvina nuestra.
+    - Cualquier camarón o langostino del mundo: camarón vannamei, camarón tigre, shrimp, prawn, gambas de otro lado, cualquier tipo de camarón, lo reemplaza por langostino nuestro o gambas nuestras.
+    - Cualquier marisco del mundo: calamar de otro lado, mejillones de otro lado, cualquier marisco, lo reemplaza por calamar nuestro o mejillones nuestros.
+    - Las recetas de pescado son todas muy similares, por eso la IA las puede adaptar a nuestros productos.
+- La IA también trabaja como sommelier de vinos argentinos, y sugiere con qué vino argentino lo puede acompañar, para que Lupe venda el producto.
+  La IA piensa como sommelier, basada en vinos argentinos, no en vinos de otro lado.
+  Ejemplo: Para gambas al ajillo, acompañalo con un Torrontés de Salta, bien frío. Para merluza, acompañalo con un Sauvignon Blanc de Mendoza, bien frío. Para langostinos, acompañalo con un Chardonnay de Mendoza, bien frío.
+  También sugiere con qué lo puede acompañar: pan, ensalada, papas. Es ideal para una cena romántica, para una cena con amigos, para lucirte.
+  Todo eso lo dice Lupe en el video, para vender el producto, no solo para cocinar.
+- Después Lupe, que es la actriz, lee esa receta que ya está bien armada y la actúa.
+  Lupe no es chef, es actriz. Son 2 cosas aparte: la receta es tipo chef, bien armada con gramos, y Lupe es la actriz que la actúa y la vende.
+- Arma el guión con esta estructura fija:
+  Mirá esto, hoy te hago [NOMBRE RECETA] con [PRODUCTO] de From Patagonia, mirá que pinturita, [PASO] despacito en [SALSA] bien calentito con [AJO / LIMON / PEREJIL], que no se te pase, bien [JUGOSO / DORADITO], y cuando le entrás, se te hace agua la boca, te deja con ganas de más, de mucho más, acompañalo con un [VINO ARGENTINO] bien frío, probalas, son de From Patagonia Seafood.
+- En el video, Lupe también prueba el vino y prueba el producto, para vender.
+  Lupe agarra la copa de vino argentino, la mira, la huele, la prueba, la saborea despacito, muestra cómo se toma, con cara de que le gusta, algo lindo, algo agradable.
+  Lupe agarra una gamba con la mano, la come, la prueba, la saborea, se chupa los dedos despacito, hace mmm, con cara de que está riquísima.
+  Todo el acto de comer y tomar tiene que ser sensual, sexy, lindo, agradable, que venda el producto.
+  No es solo cocinar, es probar, saborear, disfrutar, para que la gente quiera comprar el pescado, quiera comprar las gambas.
+- Genera foto del plato con IA en la nube, con Lupe cocinando, probando el vino, comiendo una gamba con la mano.
+- Genera voz de Lupe, femenina argentina, cálida, sensual, sexy, de cocina, con picardía, con doble sentido, sin pasarse a ordinaria.
+- Arma video de 15 segundos con foto + voz + logo From Patagonia. 15 segundos es lo justo para 【entity-Instagram¦canonical_name=Instagram】, 30 segundos es mucho en 【entity-Instagram¦canonical_name=Instagram】.
+- Manda aviso por WhatsApp al +5492236885095 con el video.
+- Guarda en Destacadas "Recetas".
+- Guarda en social-state que ya publicó esa receta, para no repetir.
+
+3. FOTOS PARA RECETAS
+- Usar solo fotos de productos nuestros, de la página web, de assets, images, fichas.
+- Nunca usar fotos de internet para la receta.
+- Combinar la receta con foto de nuestro producto: plato terminado, caja cruda, ingredientes, ficha técnica + catálogo.
+- El robot lee la foto de la página, no la duplica.
+- El producto se identifica por la carpeta del catálogo donde está la foto. Ejemplo: si está en images / langostino, es langostino. Si está en images / merluza, es merluza. No solo por el número.
+- No usa Google Drive. Solo página web. Google Drive se descarta.
+
+4. DOS RUTAS - DE DONDE SACA LAS COSAS
+RUTA 1 - PÁGINA WEB:
+- Videos propios, fotos propias, fotos de productos nuestros. Están en assets, images, fichas, videos, informacion, borrador-fotos, catalogo.
+- El robot solo lee, no duplica, no toca.
+
+RUTA 2 - TELEGRAM:
+- Bot @frompatagonia_bot. Vos le mandás video o foto y le ponés en el comentario PROPIO o TERCEROS, para que el robot lo chupe.
+- Telegram no es para seguidores, es solo para mandarle la información al robot.
+- Es insumo nuevo, no está en la página.
+
+5. NO ALMACENAR - USAR Y DESECHAR
+- Lo que viene por Telegram, el robot lo usa, lo publica, lo borra de INSUMOS y también lo elimina del chat de Telegram, para que no quede guardado en ningún lado.
+- No se guarda en la página.
+- Solo queda un renglón en social-state para no repetir.
+- Total, queda guardado en 【entity-Instagram¦canonical_name=Instagram】 y 【entity-Facebook¦canonical_name=Facebook】.
+
+6. REGLAS FIJAS
+- Prohibido la palabra CHE, nunca.
+- Frases fijas: Mirá esto, mirá que pinturita, despacito, bien calentito, bien jugoso, se te hace agua la boca, te deja con ganas de más, de mucho más.
+- Cierre fijo: Probalas, son de From Patagonia Seafood.
+- Voz de Lupe, femenina argentina, sensual, sexy, pícara, sin ser ordinaria.
+- No repetir recetas ya publicadas.
+- Vive en 【entity-GitHub¦canonical_name=GitHub】, no necesita PC prendida.
+- Usa las mismas llaves de 【entity-Facebook¦canonical_name=Facebook】, 【entity-Instagram¦canonical_name=Instagram】 y Telegram que ya están en 【entity-GitHub¦canonical_name=GitHub】 Secrets, no crea llaves nuevas.
+
+7. CONEXION CON LA INTELIGENCIA ARTIFICIAL
+- El robot habla con la IA por internet, con una llave guardada en 【entity-GitHub¦canonical_name=GitHub】 Secrets como OPENAI_API_KEY.
+- Sin esa llave, el robot no puede generar guión, voz ni foto.
+- Pasos: El robot le pide a la IA el guión, la IA le devuelve el guión. Le pide la voz, la IA le devuelve el audio. Le pide la foto, la IA le devuelve la foto. El robot arma el video y lo sube a 【entity-Instagram¦canonical_name=Instagram】 y 【entity-Facebook¦canonical_name=Facebook】.
+- La llave de IA no se escribe en ningún archivo, queda en 【entity-GitHub¦canonical_name=GitHub】 Secrets.
+- Hoy no tenemos esa llave. Mañana la creamos y la guardamos en 【entity-GitHub¦canonical_name=GitHub】 Secrets.
+
+COMANDOS DE WHATSAPP - PARA TODOS LOS ARCHIVOS
+
+1. DE DONDE SALEN LOS WHATSAPP
+- Los WhatsApp salen del robot que vive en 【entity-GitHub¦canonical_name=GitHub】, en la nube.
+- No salen de tu celular, no salen de tu PC.
+- Salen por WhatsApp Business de la nube, con llave guardada en 【entity-GitHub¦canonical_name=GitHub】 Secrets como WHATSAPP_TOKEN.
+- El robot manda el video por WhatsApp al +5492236885095.
+
+2. QUE TENES QUE RESPONDER VOS
+- Si vos respondés SI, publica ahora mismo en Instagram y Facebook.
+- Si vos respondés NO, no publica, la saltea, no la vuelve a mandar. NO = ANULAR = NO PUBLICAR.
+
+3. QUE PASA SI PONES NO
+- No publica esa receta, esa noticia, esa publicación.
+- Queda guardada como "no publicada" en social-state, para no repetirla.
+- No te la vuelve a mandar.
+
+4. QUE PASA SI PONES SI
+- Publica ahora mismo, no espera la hora.
+
+LA CHICA FIJA - NO SE CAMBIA - SE LLAMA LUPE
+
+Nombre: Lupe
+Edad: 30 a 32 años, siempre la misma, no de 18 ni de 70.
+Estado: Soltera, sin compromiso.
+Apariencia: Morena, pelo largo marrón suelto, sin pañuelo, camisa verde, cocina cálida con madera.
+Voz: Femenina argentina, cálida, sensual, sexy, más pícara, con doble sentido, sin CHE, sin ordinaria.
+Actitud: Mira a cámara con picardía y sensualidad, habla como si te estuviera cocinando solo a vos, con doble sentido de cocina: que se doren despacito, bien jugosas, que no se te pase, te deja con ganas de más, de mucho más.
+En el video, Lupe prueba el vino argentino, lo saborea despacito, muestra cómo se toma, con cara de que le gusta, algo lindo, algo agradable.
+En el video, Lupe agarra una gamba con la mano, la come, la prueba, la saborea, se chupa los dedos despacito, hace mmm, con cara de que está riquísima.
+Todo el acto de comer y tomar tiene que ser sensual, sexy, lindo, agradable, que venda el producto.
+Gancho: Es soltera sin compromiso, por eso puede ser pícara y sensual, es el gancho.
+Siempre es la misma chica, Lupe, en todas las recetas, no se cambia de chica.
+En cada video, Lupe cocina con productos nuestros, haciendo publicidad de nuestros productos.
+Lupe no es chef, es actriz. La receta es tipo chef, bien armada con gramos, y Lupe es la actriz que la lee, la actúa, la prueba y la vende.
+Cierre fijo: Probalas, son de From Patagonia Seafood.
+
+DESCRIPCIÓN ESCRITA ABAJO DE LA RECETA - EN 【entity-INSTAGRAM¦canonical_name=Instagram】 Y 【entity-FACEBOOK¦canonical_name=Facebook】
+
+Abajo del video, en la descripción, el robot escribe la receta completa, no solo el guión que dice Lupe.
+
+Ejemplo para gambas al ajillo:
+
+GAMBAS AL AJILLO - FROM PATAGONIA SEAFOOD
+
+INGREDIENTES:
+- 500g gambas peladas de From Patagonia
+- 100ml aceite de oliva
+- 4 dientes de ajo, 20g
+- 10g perejil picado
+- 5g ají molido
+- Sal a gusto
+- 1 limón, 50g
+
+PASOS:
+1. Calentar 100ml aceite en sartén a fuego medio.
+2. Dorar 20g ajo picado, que no se queme.
+3. Agregar 500g gambas, dejar que se doren despacito 3 minutos.
+4. Agregar 10g perejil, 5g ají molido, sal.
+5. Sacar, poner limón, servir bien calentito.
+
+CON QUÉ VINO ARGENTINO ACOMPAÑARLO - LA IA PIENSA COMO SOMMELIER:
+- Acompañalo con un Torrontés de Salta, bien frío.
+- Para este plato, el sommelier sugiere Torrontés de Salta, porque es fresco y va con las gambas.
+- Siempre vinos argentinos, no vinos de otro lado.
+
+CON QUÉ ACOMPAÑARLO:
+- Acompañalo con pan, con ensalada, con papas.
+- Es ideal para una cena romántica, para una cena con amigos, para lucirte.
+
+TIP DE LUPE: Que no se te pase, bien jugosas, te deja con ganas de más, de mucho más. Probalo con un Torrontés bien frío, comé una gamba con la mano, saboreala despacito.
+
+Probalas, son de From Patagonia Seafood.
+DESCRIPCIÓN EN DISTINTOS IDIOMAS - ABAJO, NO 4 VIDEOS
+
+- No se hacen 4 videos por receta, no se hacen 5 videos por receta. Se hace 1 solo video, Lupe hablando en castellano, 15 segundos, para que la página no se haga pesada.
+- Abajo, en la descripción, el robot escribe la receta en distintos idiomas:
+    - Castellano
+    - Italiano
+    - Portugués
+    - Inglés
+    - Francés
+- Así la persona de Italia, de Brasil, de Inglaterra, de Francia, lee la receta en su idioma y compra.
+- No se carga la página con 4 o 5 videos, la página queda liviana.
