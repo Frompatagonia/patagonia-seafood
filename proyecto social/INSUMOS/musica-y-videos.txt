@@ -1,0 +1,88 @@
+PROYECTO SOCIAL - MUSICA Y VIDEOS - VERSION COMPLETA Y DEPURADA
+
+OBJETIVO: Hacer publicidad de nuestros productos.
+La música y los videos son para vender nuestros productos, no solo para que se vean lindos.
+
+1. VIDEOS PROPIOS = PROPIO
+- Si el video es nuestro, de nuestra flota, de nuestro producto, de nuestro proceso.
+- Se deja el audio original, no se toca.
+- No se pone frase poética.
+- No se pone música agregada.
+- No se cambia nada.
+- Ejemplo: Video de nuestra flota descargando, se deja el audio original del mar, del barco, de la gente.
+- Videos de 15 segundos para 【entity-Instagram¦canonical_name=Instagram】. 15 segundos es lo justo para 【entity-Instagram¦canonical_name=Instagram】, 30 segundos es mucho en 【entity-Instagram¦canonical_name=Instagram】.
+
+2. VIDEOS DE TERCEROS = TERCEROS
+- Si el video es de un colega, de otro barco, de otra persona.
+- Se saca todo el audio original, todo, no queda nada del audio original.
+- Se pone ruido de mar con viento o tormenta, bajito, de fondo.
+- Se pone música instrumental épica, estilo película, con gancho, sin derechos, bajita, que no tape el ruido del mar.
+- Se pone 1 frase poética, solo 1, de la lista de 20 frases.
+  Ejemplo: Colegas sufriendo el viento del sur, como nosotros, para que vos tengas el mejor pescado.
+- Se pone crédito siempre:
+  Video: @nombre_del_barco
+- Nunca se hace pasar como nuestro si es de terceros.
+- Se pone abajo: Video de terceros, no es nuestro, lo compartimos con respeto.
+- Videos de 15 segundos para 【entity-Instagram¦canonical_name=Instagram】.
+
+3. RECETAS CON LUPE
+- Voz de Lupe, femenina argentina, cálida, sensual, sexy, más pícara, con doble sentido, sin CHE, sin ordinaria.
+- Música bajita detrás de la voz, para que se escuche bien a Lupe, no que la tape.
+- Lupe prueba el vino argentino, lo saborea despacito, muestra cómo se toma.
+- Lupe agarra una gamba con la mano, la come, la prueba, la saborea, se chupa los dedos despacito, hace mmm.
+- Todo el acto de comer y tomar tiene que ser sensual, sexy, lindo, agradable, que venda el producto.
+- Videos de 15 segundos para 【entity-Instagram¦canonical_name=Instagram】.
+
+4. NOTICIAS
+- Si la noticia trae audio de fondo, se deja, no se toca.
+- Si la noticia NO trae audio de fondo, se pone música funcional, moderna, bajita, tipo noticiero.
+- Nunca música épica en noticias.
+- Nunca música sensual en noticias.
+- Noticias no llevan a Lupe, no llevan sensual, no llevan sexy. Noticias son serias.
+- Videos de 15 segundos para 【entity-Instagram¦canonical_name=Instagram】.
+
+5. FRASES POÉTICAS PARA TERCEROS - LISTA DE 20
+- Solo para videos de terceros, nunca para propios, nunca para recetas, nunca para noticias.
+- Solo 1 frase por video, no 2, no 3.
+- Ejemplos:
+    1. Colegas sufriendo el viento del sur, como nosotros.
+    2. El mar no perdona, pero nos da el mejor pescado.
+    3. Mientras vos dormís, ellos están en el mar por vos.
+    4. Viento, mar y trabajo, para que vos tengas el mejor pescado.
+    5. De la Patagonia a tu mesa, con esfuerzo y con orgullo.
+- Las otras 15 frases las dejamos como estaban en la lista original, no se cambian.
+
+6. NO ALMACENAR - USAR Y DESECHAR
+- Lo que viene por Telegram, el robot lo usa, lo publica, lo borra de INSUMOS y también lo elimina del chat de Telegram, para que no quede guardado en ningún lado.
+- No se guarda en la página.
+- Solo queda un renglón en social-state para no repetir.
+- Total, queda guardado en 【entity-Instagram¦canonical_name=Instagram】 y 【entity-Facebook¦canonical_name=Facebook】.
+
+7. REGLAS FIJAS
+- PROPIO: Audio original, sin frase poética, sin música agregada.
+- TERCEROS: Sin audio original, con ruido de mar + música épica instrumental, con 1 frase poética, con crédito Video: @nombre_del_barco.
+- RECETAS: Voz de Lupe, música bajita detrás, Lupe prueba vino y gamba.
+- NOTICIAS: Audio original si hay, si no hay, música funcional de noticiero, nunca épica, nunca sensual.
+- Videos de 15 segundos para 【entity-Instagram¦canonical_name=Instagram】.
+- Vive en GitHub, no necesita PC prendida.
+- Usa las mismas llaves de 【entity-Facebook¦canonical_name=Facebook】, 【entity-Instagram¦canonical_name=Instagram】 y Telegram que ya están en GitHub Secrets, no crea llaves nuevas.
+
+COMANDOS DE WHATSAPP - PARA TODOS LOS ARCHIVOS
+
+1. DE DONDE SALEN LOS WHATSAPP
+- Los WhatsApp salen del robot que vive en GitHub, en la nube.
+- No salen de tu celular, no salen de tu PC.
+- Salen por WhatsApp Business de la nube, con llave guardada en GitHub Secrets como WHATSAPP_TOKEN.
+- El robot manda el video por WhatsApp al +5492236885095.
+
+2. QUE TENES QUE RESPONDER VOS
+- Si vos respondés SI, publica ahora mismo en 【entity-Instagram¦canonical_name=Instagram】 y 【entity-Facebook¦canonical_name=Facebook】.
+- Si vos respondés NO, no publica, la saltea, no la vuelve a mandar. NO = ANULAR = NO PUBLICAR.
+
+3. QUE PASA SI PONES NO
+- No publica esa receta, esa noticia, esa publicación.
+- Queda guardada como "no publicada" en social-state, para no repetirla.
+- No te la vuelve a mandar.
+
+4. QUE PASA SI PONES SI
+- Publica ahora mismo, no espera la hora.

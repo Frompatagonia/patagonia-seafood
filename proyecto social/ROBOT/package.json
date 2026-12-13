@@ -1,0 +1,27 @@
+{
+  "name": "proyecto-social-robot-recetas",
+  "version": "1.0.0",
+  "description": "Robot de recetas del PROYECTO SOCIAL - From Patagonia Seafood. Genera guión (GPT), foto (DALL-E 3), voz (TTS), video (FFmpeg) y envía borrador por WhatsApp para aprobación.",
+  "type": "module",
+  "main": "robot-recetas.js",
+  "scripts": {
+    "start": "node robot-recetas.js",
+    "receta:gambas": "node robot-recetas.js gambas-al-ajillo",
+    "receta:langostinos": "node robot-recetas.js langostinos-al-ajillo",
+    "receta:pasta": "node robot-recetas.js pasta-con-merluza",
+    "wa:respuesta:si": "node -e \"import { guardarRespuestaWhatsApp } from './lib/whatsapp.js'; guardarRespuestaWhatsApp('SI')\"",
+    "wa:respuesta:no": "node -e \"import { guardarRespuestaWhatsApp } from './lib/whatsapp.js'; guardarRespuestaWhatsApp('NO')\""
+  },
+  "dependencies": {
+    "openai": "^4.56.0",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "notas": [
+    "FFmpeg debe estar instalado en el sistema donde corre el robot (comandos ffmpeg y ffprobe).",
+    "Las claves van en variables de entorno / GitHub Secrets, NUNCA en el código: OPENAI_API_KEY, WHATSAPP_TOKEN, WHATSAPP_PHONE_NUMBER_ID, FACEBOOK_ACCESS_TOKEN, INSTAGRAM_ACCESS_TOKEN",
+    "La foto de referencia de Lupe debe guardarse en proyecto social/INSUMOS/lupe-referencia.jpg"
+  ]
+}
