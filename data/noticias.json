@@ -1,31 +1,80 @@
 [
   {
-    "fecha": "2026-12-13",
+    "fecha": "2026-12-14",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-13",
+    "fecha": "2026-12-14",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-12-13",
+    "fecha": "2026-12-14",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP ANTONINO - 21:00. Actualización: 13.DIC.2026 20:50HS."
+    "resumen": "Buques programados: BP RAFFAELA - 15:00 | BP MARIANELA - 21:00. Actualización: 14.DIC.2026 07:50HS."
   },
   {
-    "fecha": "2026-12-13",
+    "fecha": "2026-12-14",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
-    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / Zona Común de Pesca con Uruguay en el contexto de El Niño\"> / Zona Común de Pesca con Uruguay en el contexto de El Niño\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/Puente-Angelescu-11DIC26.webp 1260w\" /> / Zona Común de Pesca con Uruguay en el contexto de El Niño."
+    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
+    "fecha": "2026-12-14",
+    "titulo": "Chubut sancionó la ley para ampliar el procesamiento pesquero y generar empleo en tierra",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/chubut-sanciono-la-ley-para-ampliar-el-procesamiento-pesquero-y-generar-empleo-en-tierra/",
+    "resumen": "La provincia busca recuperar la actividad de las plantas durante la contratemporada del langostino. La iniciativa incorpora prácticas con asignación económica, prioridad de contratación para los egresados y un criterio de preferencia en la distribución de la reserva social de merluza común."
+  },
+  {
+    "fecha": "2026-12-14",
+    "titulo": "Prefectura registró 221 pesqueros extranjeros a la altura del paralelo 46° Sur",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/prefectura-registro-221-pesqueros-extranjeros-a-la-altura-del-paralelo-46-sur/",
+    "resumen": "El 95,26% de la flota pesquera extranjera identificada en aguas adyacentes a la Zona Económica Exclusiva Argentina se concentra en ese sector del Atlántico Sudoccidental. Los registros históricos de la autoridad marítima sitúan entre febrero y abril el período de mayor presencia de embarcaciones."
+  },
+  {
+    "fecha": "2026-12-14",
+    "titulo": "Sancionaron la ley de inserción laboral para la industria pesquera de Chubut",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/sancionaron-la-ley-de-insercion-laboral-para-la-industria-pesquera-de-chubut/",
+    "resumen": "Se aprobó con el voto positivo de todos los diputados a excepción de la izquierda que se abstuvo. Contó con respaldo sindical. Fija un programa de capacitación cuyos listados manejará el STIA. Se crearán empresas para ofrecer servicios a las pesqueras."
+  },
+  {
+    "fecha": "2026-12-14",
+    "titulo": "Ley de formación pesquera: “No queremos generar mano de obra barata”",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/ley-de-formacion-pesquera-no-queremos-generar-mano-de-obra-barata/",
+    "resumen": "La Legislatura del Chubut sancionó el régimen de formación e inserción laboral con la sola abstención del diputado Juan Aquino, que advirtió que la norma no garantiza la contratación de los capacitados y puede derivar en precarización. El diputado Sergio González defendió el proyecto y respondió a las objeciones jurídicas planteadas desde el STIA de Santa Cruz."
+  },
+  {
+    "fecha": "2026-12-14",
+    "titulo": "Maletín de telemedicina para mejorar la atención sanitaria a bordo de la flota pesquera",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/maletin-de-telemedicina-para-mejorar-la-atencion-sanitaria-a-bordo-de-la-flota-pesquera/",
+    "resumen": "Lo diseñó y construyó la empresa marplatense “OnDoctor365”, especialista en prestaciones médicas remotas. Cuenta con equipamiento para evaluar siete registros diferentes y se conecta vía wifi con un profesional de la salud."
+  },
+  {
+    "fecha": "2026-12-14",
+    "titulo": "Clausuraron una planta clandestina en Rawson",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/clausuraron-una-planta-clandestina-en-rawson/",
+    "resumen": "Funcionaba a pocos metros de la zona portuaria y fue cerrada preventivamente tras una inspección que detectó graves deficiencias sanitarias, presencia de plagas y falta de documentación. El procedimiento vuelve a exponer el circuito informal de langostino que se mueve alrededor de la zafra provincial."
+  },
+  {
+    "fecha": "2026-12-14",
+    "titulo": "Coalition of nonprofits seeks to block Kroger-Giant Eagle merger",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWS1pYkVLNWNSRGtmTDhHSnU2VGN6QVV4LXN3N2t2VGVwMXE5UV9uUXZlN3FxNFVrVzcyc2w4S19na3IxcTFvM1JsTXNma09fOTJ1bzhoMTY3YkZ2cVZXUnQ0X19NV3prTFNRbnRjYXBvNGRWNU5vU04ycFNxUUxNakdFbldCSV9VOGtUSkVsdWxVM0ZXXzRTWFhR?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQWS1pYkVLNWNSRGtmTDhHSnU2VGN6QVV4LXN3N2t2VGVwMXE5UV9uUXZlN3FxNFVrVzcyc2w4S19na3IxcTFvM1JsTXNma09fOTJ1bzhoMTY3YkZ2cVZXUnQ0X19NV3prTFNRbnRjYXBvNGRWNU5vU04ycFNxUUxNakdFbldCSV9VOGtUSkVsdWxVM0ZXXzRTWFhR?oc=5\" target=\"_blank\">Coalition of nonprofits seeks to block Kroger-Giant Eagle merger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-13",
@@ -567,13 +616,6 @@
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoUW95SUhhRFNjRmVfQTYzVzlSY2twZ2c0blNGWkFvd1hfVUdtV0VtYjBJdnZjX0VKbnltY2NFdlc4eDRxdzBkVlVoR0VOb2M5dDl1QXRFUWktU0dD?oc=5\" target=\"_blank\">Salmon Prices - U.S. Import Prices & Trade</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
-    "fecha": "2026-12-07",
-    "titulo": "Gooseneck Barnacles prices",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53UFRLdHdfX3VOVUh4bk9kdnFpZjVNVjExSkxfRFVCUVhscHNlbHhsRzhQUWQ0Y0R2VXJvbVg1UGdTd2s2T1dlMlBCT0NOYy1NSmZKY3ZRV2VKajdtZkxUazVFWGtsTzRBWFhQSmtn?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE53UFRLdHdfX3VOVUh4bk9kdnFpZjVNVjExSkxfRFVCUVhscHNlbHhsRzhQUWQ0Y0R2VXJvbVg1UGdTd2s2T1dlMlBCT0NOYy1NSmZKY3ZRV2VKajdtZkxUazVFWGtsTzRBWFhQSmtn?oc=5\" target=\"_blank\">Gooseneck Barnacles prices</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
     "fecha": "2026-12-05",
     "titulo": "Líquidos de PECOM llegan al Golfo San Jorge y exponen fallas de prevención y contención",
     "fuente": "Pescare",
@@ -757,20 +799,6 @@
   },
   {
     "fecha": "2026-12-01",
-    "titulo": "Las exportaciones pesqueras argentinas superaron los US$2.000 millones hasta octubre y podrían cerrar el 2026 con un nuevo récord",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/las-exportaciones-pesqueras-argentinas-superaron-los-us2-000-millones-hasta-octubre-y-podrian-cerrar-el-2026-con-un-nuevo-record/",
-    "resumen": "El langostino aportó la mitad del valor exportado. Con dos meses por contabilizar, las ventas externas identificadas quedaron a US$146,1 millones del máximo anual registrado en 2018. El 2026 marcará un nuevo récord."
-  },
-  {
-    "fecha": "2026-12-01",
-    "titulo": "Vietnam exportó tilapia por USD 122 millones y Brasil concentró casi la mitad de esas ventas",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/vietnam-exporto-tilapia-por-usd-122-millones-y-brasil-concentro-casi-la-mitad-de-esas-ventas/",
-    "resumen": "Entre enero y octubre de 2026, el valor exportado creció un 60% interanual. En octubre, los despachos al mercado brasileño casi duplicaron los de septiembre."
-  },
-  {
-    "fecha": "2026-12-01",
     "titulo": "Crecen los desembarques pesqueros en la Patagonia",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/crecen-los-desembarques-pesqueros-en-la-patagonia/",
@@ -824,33 +852,5 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/11/harineras-consorcio-comprara-equipamiento-para-mejorar-controles/",
     "resumen": "En Mar del Plata la administración portuaria licitará equipamiento para que el Ministerio de Ambiente pueda auditar las emisiones gaseosas de las dos harineras que funcionan en la jurisdicción. Coomarpes y Agustiner fuente de malos olores."
-  },
-  {
-    "fecha": "2026-11-27",
-    "titulo": "Prórroga para las certificaciones del personal embarcado en buques pesqueros",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/11/prorroga-para-las-certificaciones-del-personal-embarcado-en-buques-pesqueros/",
-    "resumen": "Ante las dificultades para adecuarse al nuevo régimen, la autoridad extendió hasta el 1 de abril de 2027 la vigencia de determinados títulos que vencieron. La medida alcanza a las principales titulaciones de cubierta del sector e incorpora nuevas exigencias de capacitación y certificación."
-  },
-  {
-    "fecha": "2026-11-26",
-    "titulo": "Temporada de Rawson:“Todavía falta que el pescado ingrese”",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/11/temporada-de-rawsontodavia-falta-que-el-pescado-ingrese/",
-    "resumen": "La flota comenzó a operar marcada por las dificultades climáticas, la búsqueda del recurso y la incertidumbre comercial. Juan Daniel Jurado, capitán del buque Madre María, analizó el inicio de la actividad, los precios y el impacto de la pesca en la economía de Chubut."
-  },
-  {
-    "fecha": "2026-11-26",
-    "titulo": "El Senado Nacional dio media sanción al Tratado de Alta Mar",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/11/el-senado-nacional-dio-media-sancion-al-tratado-de-alta-mar/",
-    "resumen": "El Tratado BBNJ es el primer acuerdo internacional jurídicamente vinculante dedicado específicamente a la conservación y el uso sostenible de la biodiversidad de los océanos. La Cámara Alta lo aprobó por unanimidad y fue girado a la Cámara de Diputados."
-  },
-  {
-    "fecha": "2026-11-26",
-    "titulo": "Asesor ruso agredió a capitán del buque “Talismán”",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/11/asesor-ruso-agredio-a-capitan-del-buque-talisman/",
-    "resumen": "El hecho ocurrió el lunes pasado en el muelle de Puerto Deseado y fue denunciado ante la Prefectura Naval. Julio Cesar Depetris expuso que Dimitri Stepanenko, de nacionalidad rusa, le pegó una trompada en el rostro. Oficiales de máquinas habían demorado zarpada de la flota que pesca centolla por la reiteración de conductas inapropiadas."
   }
 ]
