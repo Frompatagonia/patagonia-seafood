@@ -1,0 +1,99 @@
+PROYECTO SOCIAL - ROBOT DE PUBLICACIONES - VERSION COMPLETA Y DEPURADA
+
+OBJETIVO: Hacer publicidad de nuestros productos.
+Todas las publicaciones son para vender nuestros productos: gambas, langostinos, calamar, merluza, corvina, mejillones.
+
+1. CUANTO PUBLICA
+- 1 Reel por día, 1 Historia por día. Siempre 1 publicación por día. Sin SI, no se publica nada.
+
+2. HORARIOS LO SOCIAL - NO CAMBIAN
+- 08:00 hs - WhatsApp con borradores (1 viral, 1 noticia si hay, 1 producto si hay). Vos elegís 1 con SI.
+- 13:00 hs - Publicación independiente en Instagram (Reel).
+- 15:00 hs - Publicación independiente en 【entity-Facebook¦canonical_name=Facebook】, el mismo video del Reel.
+- 19:00 hs - Historia en Instagram que comparte ese mismo Reel (no es video nuevo).
+
+3. HISTORIAS
+- 1 Historia por día.
+- Se guarda en Destacadas: RECETAS, NOTICIAS, BARCOS, PRODUCTOS, NOSOTROS.
+- La Historia de las 19 hs comparte el mismo Reel de las 13 hs.
+
+4. FEEDS
+- Lunes: Receta con Lupe, con carrusel de 4 fotos, con receta escrita abajo, con vino argentino.
+- Miércoles: Producto nuestro, con foto de nuestro producto, con precio, con forma de comprar.
+- Viernes: Colega / Barco / Noticia, con crédito Video: @nombre_del_barco, nunca como nuestro si es de terceros.
+
+5. DOS RUTAS - DE DONDE SACA LAS COSAS
+RUTA 1 - PÁGINA WEB:
+- Videos propios, fotos propias, fotos de productos nuestros. Están en assets, images, fichas, videos, informacion, borrador-fotos, catalogo.
+- El robot solo lee, no duplica, no toca.
+- El producto se identifica por la carpeta del catálogo donde está la foto. Ejemplo: si está en images / langostino, es langostino. Si está en images / merluza, es merluza. No solo por el número.
+- No usa Google Drive. Solo página web. Google Drive se descarta.
+
+RUTA 2 - TELEGRAM:
+- Bot @frompatagonia_bot. Vos le mandás video o foto y le ponés en el comentario PROPIO o TERCEROS, para que el robot lo chupe.
+- Telegram no es para seguidores, es solo para mandarle la información al robot.
+- Es insumo nuevo, no está en la página.
+
+6. NO ALMACENAR - USAR Y DESECHAR
+- Lo que viene por Telegram, el robot lo usa, lo publica, lo borra de INSUMOS y también lo elimina del chat de Telegram, para que no quede guardado en ningún lado.
+- No se guarda en la página.
+- Solo queda un renglón en social-state para no repetir.
+- Total, queda guardado en 【entity-Instagram¦canonical_name=Instagram】 y 【entity-Facebook¦canonical_name=Facebook】.
+
+7. REGLAS FIJAS
+- Si ya se publicó, no se repite.
+- Instagram maneja todas las publicaciones: recetas, viral adaptado, noticias, productos, historias, destacadas, feed y reels. No solo receta ni solo viral.
+- Instagram y Facebook NO replican. Cada uno publica de forma independiente. Mismo video, mismo SI tuyo, pero texto, descripción y hashtags adaptados a cada lado. Nunca copiar y pegar de uno al otro.
+- Aviso por 【entity-WhatsApp¦canonical_name=WhatsApp】 al +5492236885095.
+- Videos de 15 segundos para 【entity-Instagram¦canonical_name=Instagram】. 15 segundos es lo justo para 【entity-Instagram¦canonical_name=Instagram】, 30 segundos es mucho en 【entity-Instagram¦canonical_name=Instagram】.
+- Vive en 【entity-GitHub¦canonical_name=GitHub】, no necesita PC prendida.
+- Usa las mismas llaves de 【entity-Facebook¦canonical_name=Facebook】, 【entity-Instagram¦canonical_name=Instagram】 y Telegram que ya están en 【entity-GitHub¦canonical_name=GitHub】 Secrets, no crea llaves nuevas.
+- La publicación en 【entity-Instagram¦canonical_name=Instagram】 la maneja el robot, en la cuenta @frompatagoniaseafoodarg, no a mano.
+- Todo haciendo publicidad de nuestros productos.
+
+PUBLICACIÓN DEL DÍA - CÓMO SE ELIGE
+- Carril 1 - Social (viral / receta / producto): 08:00 hs WhatsApp con borradores. Elegís 1 con SI. Solo va 1 publicación de este carril ese día.
+- Carril 2 - Noticias (hay siempre): 09:00 hs WhatsApp con borrador de noticia. Elegís 1 con SI. Solo va 1 publicación de este carril ese día.
+- Son 2 carriles independientes. Los 2 publican el mismo día, cada uno con su propio SI.
+- Si decís NO o no respondés a un carril, no se publica nada de ese carril ese día. El otro carril no se ve afectado.
+- El Reel social de las 13:00 y la noticia de las 18:00 pueden publicar el mismo día, cada uno con su propio SI.
+
+COMANDOS DE 【entity-WHATSAPP¦canonical_name=WhatsApp】 - PARA TODOS LOS ARCHIVOS
+
+1. DE DONDE SALEN LOS 【entity-WHATSAPP¦canonical_name=WhatsApp】
+- Los 【entity-WhatsApp¦canonical_name=WhatsApp】 salen del robot que vive en 【entity-GitHub¦canonical_name=GitHub】, en la nube.
+- No salen de tu celular, no salen de tu PC.
+- Salen por 【entity-WhatsApp¦canonical_name=WhatsApp】 Business de la nube, con llave guardada en 【entity-GitHub¦canonical_name=GitHub】 Secrets como WHATSAPP_TOKEN.
+- El robot manda el video por 【entity-WhatsApp¦canonical_name=WhatsApp】 al +5492236885095.
+
+2. QUE TENES QUE RESPONDER VOS
+- Si vos respondés SI, publica ahora mismo en 【entity-Instagram¦canonical_name=Instagram】 y 【entity-Facebook¦canonical_name=Facebook】.
+- Si vos respondés NO, no publica, la saltea, no la vuelve a mandar. NO = ANULAR = NO PUBLICAR.
+
+3. QUE PASA SI PONES NO
+- No publica esa receta, esa noticia, esa publicación.
+- Queda guardada como "no publicada" en social-state, para no repetirla.
+- No te la vuelve a mandar.
+
+4. QUE PASA SI PONES SI
+- Publica ahora mismo, no espera la hora.
+
+DESCRIPCIÓN ESCRITA ABAJO DE CADA PUBLICACIÓN - EN INSTAGRAM Y FACEBOOK
+
+Abajo de cada video, en la descripción, el robot escribe la descripción completa, con producto, con precio si hay, con forma de comprar, con cierre.
+
+Ejemplo para receta:
+GAMBAS AL AJILLO - FROM PATAGONIA SEAFOOD
+Receta completa con gramos, con pasos, con vino argentino.
+Probalas, son de From Patagonia Seafood.
+
+Ejemplo para producto:
+MERLUZA DE FROM PATAGONIA SEAFOOD
+Merluza fresca, de la Patagonia, lista para cocinar.
+Probalas, son de From Patagonia Seafood.
+
+Ejemplo para colega:
+Video: @nombre_del_barco
+Colegas trabajando en el sur, con viento y mar, como nosotros.
+Video de terceros, no es nuestro, lo compartimos con respeto.
+From Patagonia Seafood.
