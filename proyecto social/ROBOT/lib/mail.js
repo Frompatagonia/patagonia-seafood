@@ -13,8 +13,8 @@ export async function leerMailsEntrantes() {
   const token = await obtenerAccessTokenZoho();
   if (!ZOHO_ACCOUNT_ID) throw new Error('Falta ZOHO_ACCOUNT_ID en GitHub Secrets');
   const url = `https://mail.zoho.com/api/accounts/${ZOHO_ACCOUNT_ID}/messages`;
-  const resp = await fetch(url, { headers: { Authorization: ZOHO-oauthtoken ${token}` } });
-  if (!resp.ok) throw new Error(`【entity-Zoho¦canonical_name=ZOHO】 Mail error: ${resp.status}`);
+ const resp = await fetch(url, { headers: { Authorization: `Zoho-oauthtoken ${token}` } });
+ if (!resp.ok) throw new Error(`Zoho Mail error: ${resp.status}`);
   const data = await resp.json();
   return data.data || [];
 }
