@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-11-02T14:33:55.653Z",
-  "last_checked": "2026-11-02",
+  "updated_at": "2026-12-16T08:19:04.000Z",
+  "last_checked": "2026-12-16",
   "window_days": 60,
   "title": "Informe Global de Precios",
   "subtitle": "Merluza Hubbsi, langostino Pleoticus muelleri y calamar Illex. Referencias mayoristas trazables y conversión ECB; sin mezclar presentaciones no homologadas.",
@@ -152,15 +152,15 @@
     }
   ],
   "exchange": {
-    "date": "2026-10-30",
+    "date": "2026-12-15",
     "source": "Banco Central Europeo",
     "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
     "base": "EUR",
     "rates": {
-      "USD": 1.1172,
-      "BRL": 6.0692,
-      "JPY": 175.68,
-      "CNY": 7.4326
+      "USD": 1.0733,
+      "BRL": 6.2064,
+      "JPY": 173.92,
+      "CNY": 7.1896
     }
   },
   "quotes": [
@@ -173,10 +173,10 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
       "source_type": "auto",
-      "checked_at": "2026-11-02",
-      "date": "2026-10-30",
-      "period_start": "2026-08-31",
-      "period_end": "2026-10-30",
+      "checked_at": "2026-12-16",
+      "date": "2026-12-11",
+      "period_start": "2026-10-12",
+      "period_end": "2026-12-11",
       "samples": 18,
       "currency": "EUR",
       "unit": "kg",
@@ -188,9 +188,9 @@
         "unit": "kg",
         "note": "Merluza congelada agregada. La fuente no informa filete interfoliado ni calibre 60-200 g.",
         "usd": {
-          "avg": 7.71,
-          "min": 7.71,
-          "max": 7.71
+          "avg": 7.41,
+          "min": 7.41,
+          "max": 7.41
         }
       },
       "retail": null
@@ -204,24 +204,24 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
       "source_type": "auto",
-      "checked_at": "2026-11-02",
-      "date": "2026-10-30",
-      "period_start": "2026-08-31",
-      "period_end": "2026-10-30",
-      "samples": 18,
+      "checked_at": "2026-12-16",
+      "date": "2026-12-11",
+      "period_start": "2026-10-12",
+      "period_end": "2026-12-11",
+      "samples": 17,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 6.43,
+        "avg": 6.45,
         "min": 5.5,
-        "max": 7,
+        "max": 7.6,
         "currency": "EUR",
         "unit": "kg",
         "note": "Merluza congelada agregada. La fuente no informa filete interfoliado ni calibre 60-200 g.",
         "usd": {
-          "avg": 7.18,
-          "min": 6.14,
-          "max": 7.82
+          "avg": 6.92,
+          "min": 5.9,
+          "max": 8.16
         }
       },
       "retail": null
@@ -235,24 +235,24 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
       "source_type": "auto",
-      "checked_at": "2026-11-02",
-      "date": "2026-10-30",
-      "period_start": "2026-08-31",
-      "period_end": "2026-10-30",
-      "samples": 17,
+      "checked_at": "2026-12-16",
+      "date": "2026-12-11",
+      "period_start": "2026-10-12",
+      "period_end": "2026-12-11",
+      "samples": 18,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 6.42,
+        "avg": 7.08,
         "min": 5,
-        "max": 13.5,
+        "max": 13,
         "currency": "EUR",
         "unit": "kg",
         "note": "Merluza congelada agregada. La fuente no informa filete interfoliado ni calibre 60-200 g.",
         "usd": {
-          "avg": 7.17,
-          "min": 5.59,
-          "max": 15.08
+          "avg": 7.6,
+          "min": 5.37,
+          "max": 13.95
         }
       },
       "retail": null
@@ -266,24 +266,24 @@
       "source_name": "FranceAgriMer · RNM · MIN de Rungis",
       "source_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
       "source_type": "auto",
-      "checked_at": "2026-11-02",
-      "date": "2026-10-31",
-      "period_start": "2026-09-01",
-      "period_end": "2026-10-31",
-      "samples": 44,
+      "checked_at": "2026-12-16",
+      "date": "2026-12-16",
+      "period_start": "2026-10-17",
+      "period_end": "2026-12-16",
+      "samples": 42,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 6.85,
+        "avg": 6.8,
         "min": 6.5,
-        "max": 7.9,
+        "max": 7,
         "currency": "EUR",
         "unit": "kg",
         "note": "Merluza entera fresca de 1-2 kg. No es filete interfoliado.",
         "usd": {
-          "avg": 7.65,
-          "min": 7.26,
-          "max": 8.83
+          "avg": 7.3,
+          "min": 6.98,
+          "max": 7.51
         }
       },
       "retail": null
@@ -297,24 +297,24 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/calamar",
       "source_type": "auto",
-      "checked_at": "2026-11-02",
-      "date": "2026-10-30",
-      "period_start": "2026-08-31",
-      "period_end": "2026-10-30",
+      "checked_at": "2026-12-16",
+      "date": "2026-12-11",
+      "period_start": "2026-10-12",
+      "period_end": "2026-12-11",
       "samples": 18,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 6.19,
+        "avg": 6.29,
         "min": 6,
         "max": 6.75,
         "currency": "EUR",
         "unit": "kg",
         "note": "Calamar congelado agregado. La fuente no confirma especie Illex ni gramaje.",
         "usd": {
-          "avg": 6.92,
-          "min": 6.7,
-          "max": 7.54
+          "avg": 6.75,
+          "min": 6.44,
+          "max": 7.24
         }
       },
       "retail": null
@@ -328,24 +328,24 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/calamar",
       "source_type": "auto",
-      "checked_at": "2026-11-02",
-      "date": "2026-10-30",
-      "period_start": "2026-08-31",
-      "period_end": "2026-10-30",
+      "checked_at": "2026-12-16",
+      "date": "2026-12-11",
+      "period_start": "2026-10-12",
+      "period_end": "2026-12-11",
       "samples": 18,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 6.41,
-        "min": 6.25,
-        "max": 6.5,
+        "avg": 6.49,
+        "min": 6.4,
+        "max": 6.7,
         "currency": "EUR",
         "unit": "kg",
         "note": "Calamar congelado agregado. La fuente no confirma especie Illex ni gramaje.",
         "usd": {
-          "avg": 7.16,
-          "min": 6.98,
-          "max": 7.26
+          "avg": 6.97,
+          "min": 6.87,
+          "max": 7.19
         }
       },
       "retail": null
@@ -359,24 +359,24 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/calamar",
       "source_type": "auto",
-      "checked_at": "2026-11-02",
-      "date": "2026-10-30",
-      "period_start": "2026-08-31",
-      "period_end": "2026-10-30",
-      "samples": 9,
+      "checked_at": "2026-12-16",
+      "date": "2026-12-11",
+      "period_start": "2026-10-12",
+      "period_end": "2026-12-11",
+      "samples": 16,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 14.32,
+        "avg": 14.56,
         "min": 10,
-        "max": 15,
+        "max": 16.5,
         "currency": "EUR",
         "unit": "kg",
         "note": "Calamar congelado agregado. La fuente no confirma especie Illex ni gramaje.",
         "usd": {
-          "avg": 16,
-          "min": 11.17,
-          "max": 16.76
+          "avg": 15.63,
+          "min": 10.73,
+          "max": 17.71
         }
       },
       "retail": null
@@ -390,24 +390,24 @@
       "source_name": "FranceAgriMer · RNM · MIN de Rungis",
       "source_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
       "source_type": "auto",
-      "checked_at": "2026-11-02",
-      "date": "2026-10-31",
-      "period_start": "2026-09-01",
-      "period_end": "2026-10-31",
-      "samples": 44,
+      "checked_at": "2026-12-16",
+      "date": "2026-12-16",
+      "period_start": "2026-10-17",
+      "period_end": "2026-12-16",
+      "samples": 42,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 20.53,
-        "min": 15,
+        "avg": 16.61,
+        "min": 13,
         "max": 23,
         "currency": "EUR",
         "unit": "kg",
         "note": "Calamar entero fresco. La fuente no confirma especie Illex.",
         "usd": {
-          "avg": 22.94,
-          "min": 16.76,
-          "max": 25.7
+          "avg": 17.83,
+          "min": 13.95,
+          "max": 24.69
         }
       },
       "retail": null
@@ -421,11 +421,11 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/langostino",
       "source_type": "auto",
-      "checked_at": "2026-11-02",
-      "date": "2026-10-30",
-      "period_start": "2026-08-31",
-      "period_end": "2026-10-30",
-      "samples": 16,
+      "checked_at": "2026-12-16",
+      "date": "2026-12-11",
+      "period_start": "2026-10-12",
+      "period_end": "2026-12-11",
+      "samples": 18,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
@@ -436,9 +436,9 @@
         "unit": "kg",
         "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
         "usd": {
-          "avg": 31.28,
-          "min": 31.28,
-          "max": 31.28
+          "avg": 30.05,
+          "min": 30.05,
+          "max": 30.05
         }
       },
       "retail": null
@@ -452,24 +452,55 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/langostino",
       "source_type": "auto",
-      "checked_at": "2026-11-02",
-      "date": "2026-10-30",
-      "period_start": "2026-08-31",
-      "period_end": "2026-10-30",
+      "checked_at": "2026-12-16",
+      "date": "2026-12-11",
+      "period_start": "2026-10-12",
+      "period_end": "2026-12-11",
       "samples": 18,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 26.51,
+        "avg": 29.47,
         "min": 25,
         "max": 30,
         "currency": "EUR",
         "unit": "kg",
         "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
         "usd": {
-          "avg": 29.62,
-          "min": 27.93,
-          "max": 33.52
+          "avg": 31.63,
+          "min": 26.83,
+          "max": 32.2
+        }
+      },
+      "retail": null
+    },
+    {
+      "id": "mercasevilla-langostino_entero",
+      "market_id": "mercasevilla",
+      "product_id": "langostino_entero",
+      "match": "reference",
+      "source_id": "observatorio-langostino_entero",
+      "source_name": "Mercasa vía Observatorio de Precios",
+      "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/langostino",
+      "source_type": "auto",
+      "checked_at": "2026-12-16",
+      "date": "2026-11-20",
+      "period_start": "2026-10-12",
+      "period_end": "2026-11-20",
+      "samples": 2,
+      "currency": "EUR",
+      "unit": "kg",
+      "wholesale": {
+        "avg": 22.5,
+        "min": 15,
+        "max": 30,
+        "currency": "EUR",
+        "unit": "kg",
+        "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
+        "usd": {
+          "avg": 24.15,
+          "min": 16.1,
+          "max": 32.2
         }
       },
       "retail": null
@@ -483,24 +514,24 @@
       "source_name": "FranceAgriMer · RNM · MIN de Rungis",
       "source_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
       "source_type": "auto",
-      "checked_at": "2026-11-02",
-      "date": "2026-10-31",
-      "period_start": "2026-09-01",
-      "period_end": "2026-10-31",
-      "samples": 44,
+      "checked_at": "2026-12-16",
+      "date": "2026-12-16",
+      "period_start": "2026-10-17",
+      "period_end": "2026-12-16",
+      "samples": 42,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 22.07,
-        "min": 18,
-        "max": 32,
+        "avg": 25.5,
+        "min": 19,
+        "max": 35,
         "currency": "EUR",
         "unit": "kg",
         "note": "Langoustine (Nephrops norvegicus), no langostino Pleoticus muelleri.",
         "usd": {
-          "avg": 24.66,
-          "min": 20.11,
-          "max": 35.75
+          "avg": 27.37,
+          "min": 20.39,
+          "max": 37.57
         }
       },
       "retail": null
@@ -509,84 +540,84 @@
   "source_checks": [
     {
       "market_id": "mercamadrid",
-      "checked_at": "2026-11-02",
+      "checked_at": "2026-12-16",
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 117,
+      "elapsed_ms": 128,
       "error": null
     },
     {
       "market_id": "mercabarna",
-      "checked_at": "2026-11-02",
+      "checked_at": "2026-12-16",
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 608,
+      "elapsed_ms": 632,
       "error": null
     },
     {
       "market_id": "mercasevilla",
-      "checked_at": "2026-11-02",
+      "checked_at": "2026-12-16",
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 589,
+      "elapsed_ms": 606,
       "error": null
     },
     {
       "market_id": "rungis",
-      "checked_at": "2026-11-02",
+      "checked_at": "2026-12-16",
       "status": 200,
       "ok": true,
       "final_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
-      "elapsed_ms": 248,
+      "elapsed_ms": 263,
       "error": null
     },
     {
       "market_id": "ceagesp",
-      "checked_at": "2026-11-02",
+      "checked_at": "2026-12-16",
       "status": 200,
       "ok": true,
       "final_url": "https://ceagesp.gov.br/cotacoes/",
-      "elapsed_ms": 1291,
+      "elapsed_ms": 1642,
       "error": null
     },
     {
       "market_id": "sogemi",
-      "checked_at": "2026-11-02",
+      "checked_at": "2026-12-16",
       "status": 200,
       "ok": true,
       "final_url": "https://sogemispa.it/bollettini-report-prezzi",
-      "elapsed_ms": 1859,
+      "elapsed_ms": 1389,
       "error": null
     },
     {
       "market_id": "toyosu",
-      "checked_at": "2026-11-02",
+      "checked_at": "2026-12-16",
       "status": 200,
       "ok": true,
       "final_url": "https://www.shijou.metro.tokyo.lg.jp/",
-      "elapsed_ms": 1133,
+      "elapsed_ms": 1193,
       "error": null
     },
     {
       "market_id": "jingshen",
-      "checked_at": "2026-11-02",
+      "checked_at": "2026-12-16",
       "status": 200,
       "ok": true,
-      "final_url": "https://www.tridge.com/market-overview/frozen-argentine-shortfin-squid/CN",
-      "elapsed_ms": 2352,
+      "final_url": "https://www.tridge.com/?from=guard",
+      "elapsed_ms": 2501,
       "error": null
     }
   ],
   "summary": {
-    "quotes": 11,
+    "quotes": 12,
     "markets_with_data": 4,
     "products_with_data": 3,
     "retail_quotes": 0,
     "exact_quotes": 0,
-    "reference_quotes": 11,
+    "reference_quotes": 12,
     "stale_quotes": 0,
     "sources_ok": 8,
     "sources_total": 8
