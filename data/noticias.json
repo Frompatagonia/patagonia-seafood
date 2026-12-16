@@ -1,27 +1,27 @@
 [
   {
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP RASMUS EFFERSOE - 16:00 | BP MELLINO VI - 16:30 | BP LEAL - 19:00 | BP MARIA GLORIA - 21:00. Actualización: 15.DIC.2026 07:30HS."
+    "resumen": "Buques programados: BP SIEMPRE VIEJO PANCHO - 22:00. Actualización: 15.DIC.2026 21:15HS."
   },
   {
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
@@ -82,6 +82,27 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejUwQVQ0Ym9LODJBOU5JZWdPSkMtRHZTcGVGdVNmSWhmWTV5Z2hyYTlPNUNZYjVpQjlCOEh1MzlGRUtqaVRtckVmRW1MbldlRkRZb3FueVUydVlBSmJxbjEtV3VJdk1yNGxXT1VOT3Q4bUIzblAteW9JeTFmaktYaFF0V0EtZktVRTNlSkt3SWtDQ2h0OGt4cDlB?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQejUwQVQ0Ym9LODJBOU5JZWdPSkMtRHZTcGVGdVNmSWhmWTV5Z2hyYTlPNUNZYjVpQjlCOEh1MzlGRUtqaVRtckVmRW1MbldlRkRZb3FueVUydVlBSmJxbjEtV3VJdk1yNGxXT1VOT3Q4bUIzblAteW9JeTFmaktYaFF0V0EtZktVRTNlSkt3SWtDQ2h0OGt4cDlB?oc=5\" target=\"_blank\">Spain challenges reduction of fishing days in Mediterranean</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-15",
+    "titulo": "Arctic Fish raises USD 17.7 million in latest share issuance to stave off breach of financial covenants",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcmJsT1ctT3VCQ1BVVkpoTHdJMUxCRXB2US1KUmRGSmNDNVhqZlVBeUlUTkh2cy1lYTlyOEh2aEJ5T2o4eHZkM2hmd3BSOWhVa2Vjc2NaVmcxci03QkxOaWhLbXVyT2lHSWZxVW9URlFpQ0FzZ2lyUU1YTWw4MDZzX2tLVG9zelVTa2VYOE94YUR6SUM0QUp6RmJHOU51dFp2N1V1MllGdFBvV3dGR2ttRzkxSU1PUFhfOEp1WjJhVFZHem1VTV9NNGNzdDkzdTRsa29feA?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcmJsT1ctT3VCQ1BVVkpoTHdJMUxCRXB2US1KUmRGSmNDNVhqZlVBeUlUTkh2cy1lYTlyOEh2aEJ5T2o4eHZkM2hmd3BSOWhVa2Vjc2NaVmcxci03QkxOaWhLbXVyT2lHSWZxVW9URlFpQ0FzZ2lyUU1YTWw4MDZzX2tLVG9zelVTa2VYOE94YUR6SUM0QUp6RmJHOU51dFp2N1V1MllGdFBvV3dGR2ttRzkxSU1PUFhfOEp1WjJhVFZHem1VTV9NNGNzdDkzdTRsa29feA?oc=5\" target=\"_blank\">Arctic Fish raises USD 17.7 million in latest share issuance to stave off breach of financial covenants</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-15",
+    "titulo": "FEAP calls for adoption of plan to control great cormorant populations",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnJuSDZQd3BfdFJDbkdiNnVMcHJ2cjhJVFVFRG9KWDBtYWR6WjZvUloweUw3N2hwa0E4aXJBcTlLam5jTWRoR2dheExDZVVvSUpOY2ItYUJFLWFlWHZ2dlVESVAtOUh2bmZhY0oyOTZXSW9NcExHQmF2UWM1M19lNFVQTF9fZXJnMktGanNGVUkwczZmSXZOaVpoVnpWOE5mYUdseXo4SEQ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTnJuSDZQd3BfdFJDbkdiNnVMcHJ2cjhJVFVFRG9KWDBtYWR6WjZvUloweUw3N2hwa0E4aXJBcTlLam5jTWRoR2dheExDZVVvSUpOY2ItYUJFLWFlWHZ2dlVESVAtOUh2bmZhY0oyOTZXSW9NcExHQmF2UWM1M19lNFVQTF9fZXJnMktGanNGVUkwczZmSXZOaVpoVnpWOE5mYUdseXo4SEQ?oc=5\" target=\"_blank\">FEAP calls for adoption of plan to control great cormorant populations</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-15",
+    "titulo": "European Commission approves EUR 29 million increase in fuel aid for French fishers",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVoxTVp0T2VPWDNDOXdtNU1oTUduLWFmaDVlU01reEZ3QXFjbW9iTzJNUUxrbGJ1RlppQXFMR1dITHFMOWJ6cm9NVUtfM1p1Z3IwQXMydFRTRlJFdHpCYUZQb051a3FNdmJnQnRPUEVhZ1ltMndMUGh4a0tKOU9GOC1uZW5QN2RrcUJIRTFRZU53RjV3enluZG1pd0dKS1I0UWo5d0M4NVFYYnI1UF9RVUdEWFBZZkZVSmc?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOMVoxTVp0T2VPWDNDOXdtNU1oTUduLWFmaDVlU01reEZ3QXFjbW9iTzJNUUxrbGJ1RlppQXFMR1dITHFMOWJ6cm9NVUtfM1p1Z3IwQXMydFRTRlJFdHpCYUZQb051a3FNdmJnQnRPUEVhZ1ltMndMUGh4a0tKOU9GOC1uZW5QN2RrcUJIRTFRZU53RjV3enluZG1pd0dKS1I0UWo5d0M4NVFYYnI1UF9RVUdEWFBZZkZVSmc?oc=5\" target=\"_blank\">European Commission approves EUR 29 million increase in fuel aid for French fishers</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-14",
@@ -649,27 +670,6 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRllWLU9hdzFCT0g2VXBVS2ZZRFM0Q0h3QTVpeGpRcFRVelpKUm5TeTNaT2lYM3NBMUZfb0VYbHR5dGF5cFVaUTVMVXptZXJWd2lSal9RRFF2dUNhR1R1YVlLeDl5cGh0RUNTZHh1aGV2TUZMZVhFSW5UMTkwYnlyc2IwSV9TSzQ3RGVUeDlPZnlyMTRUVHB5UUZTU3IwUHdOTFZEa3BaTFgwMEt3VlNIcU5vczNSaU4yR01PZWxRaw?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQRllWLU9hdzFCT0g2VXBVS2ZZRFM0Q0h3QTVpeGpRcFRVelpKUm5TeTNaT2lYM3NBMUZfb0VYbHR5dGF5cFVaUTVMVXptZXJWd2lSal9RRFF2dUNhR1R1YVlLeDl5cGh0RUNTZHh1aGV2TUZMZVhFSW5UMTkwYnlyc2IwSV9TSzQ3RGVUeDlPZnlyMTRUVHB5UUZTU3IwUHdOTFZEa3BaTFgwMEt3VlNIcU5vczNSaU4yR01PZWxRaw?oc=5\" target=\"_blank\">China increasingly rejecting shrimp shipments from Ecuador over sulfite testing dispute</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Oregon to hear proposal for ending commercial clamming in Yaquina Bay",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZXpGQVRTd3VOdS0yNERBb0g4aXVuN1RXWWt4SkpyNy1lRERDVE1HMlRQMVNQMFdWTzdQdkVVN0ZCM3Facy1rUXJiV1c1dFB2bExRTW5zdHhIU0J3TkR3UW16dXRPM3NBNVpiejc5dUZjbnRVclExS0ZoNXBtSGNPMW1sT29FODY4azVKaWphbkZON2NmaS1IMHhjTjg2S1FiWWppaA?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQZXpGQVRTd3VOdS0yNERBb0g4aXVuN1RXWWt4SkpyNy1lRERDVE1HMlRQMVNQMFdWTzdQdkVVN0ZCM3Facy1rUXJiV1c1dFB2bExRTW5zdHhIU0J3TkR3UW16dXRPM3NBNVpiejc5dUZjbnRVclExS0ZoNXBtSGNPMW1sT29FODY4azVKaWphbkZON2NmaS1IMHhjTjg2S1FiWWppaA?oc=5\" target=\"_blank\">Oregon to hear proposal for ending commercial clamming in Yaquina Bay</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Mexican fisheries and aquaculture value grew 31.2 percent in 2025, driven by shrimp",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX3hPc0JtbjY1Ylg4Q0pSOWU5ZlFPSHp1Z180NDRlSW4xT19pa2FxVF9xRUJJazRVaVYtczlHc1ZlLW9iUzkyQ205dmhiSjVDRjlyNEJmSl9RWW9LVTY2TGNoQXlGcjA5amVHVHB5VDRIUHM1TlF1VG1VZm5EYnF5bUNYd21ZQ0pyRDJmRms0Y3FUbGNaRndxZlMtNG5EN0FRM3dNYmgxZmpPNThSZjFsbkpIZmdqaUJz?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxOX3hPc0JtbjY1Ylg4Q0pSOWU5ZlFPSHp1Z180NDRlSW4xT19pa2FxVF9xRUJJazRVaVYtczlHc1ZlLW9iUzkyQ205dmhiSjVDRjlyNEJmSl9RWW9LVTY2TGNoQXlGcjA5amVHVHB5VDRIUHM1TlF1VG1VZm5EYnF5bUNYd21ZQ0pyRDJmRms0Y3FUbGNaRndxZlMtNG5EN0FRM3dNYmgxZmpPNThSZjFsbkpIZmdqaUJz?oc=5\" target=\"_blank\">Mexican fisheries and aquaculture value grew 31.2 percent in 2025, driven by shrimp</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Pakistan seeks to nearly double shrimp exports by 2028",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGIzQi1xY2l1TC1odU9LSGF6NEV1Unc0OUhabll3WVFZWWlxa05NZ2ZUTUhtRmhxZ1R5WTFmenhtYzhTRXhOc3FoSnhReU1mVTVWY0lPZGJHenE2NWphV2FZZXI2aC1POXl1M3lGSUZqR2I2bjdhVmxaSmJiQ21SN1h5RGc1MzI5ZTg3bEplOXpsNzQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOOGIzQi1xY2l1TC1odU9LSGF6NEV1Unc0OUhabll3WVFZWWlxa05NZ2ZUTUhtRmhxZ1R5WTFmenhtYzhTRXhOc3FoSnhReU1mVTVWY0lPZGJHenE2NWphV2FZZXI2aC1POXl1M3lGSUZqR2I2bjdhVmxaSmJiQ21SN1h5RGc1MzI5ZTg3bEplOXpsNzQ?oc=5\" target=\"_blank\">Pakistan seeks to nearly double shrimp exports by 2028</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-05",
