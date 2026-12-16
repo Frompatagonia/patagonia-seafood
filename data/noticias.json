@@ -18,7 +18,7 @@
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP SIEMPRE VIEJO PANCHO - 22:00. Actualización: 15.DIC.2026 21:15HS."
+    "resumen": "Buques programados: BP GALEMAR - 14:00 | BP SAN MATIAS - 15:30 | BP DON MIGUEL I - 18:00 | BP MARIANELA - 18:00. Actualización: 16.DIC.2026 14:15HS."
   },
   {
     "fecha": "2026-12-16",
@@ -26,6 +26,55 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Newsan inaugura una planta en Ushuaia y proyecta producir 4.000 toneladas de mejillones",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/newsan-inaugura-una-planta-en-ushuaia-y-proyecta-producir-4-000-toneladas-de-mejillones/",
+    "resumen": "La inversión de USD 1,5 millones se suma al desarrollo de Puerto Almanza, donde funcionan más de 120 líneas de cultivo y trabajan más de 50 personas. López Cazorla acompañó la nueva etapa industrial, mientras Tierra del Fuego impulsa gestiones comerciales para introducir sus moluscos en Egipto y Medio Oriente."
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "El INIDEP ultima la formación de 36 futuros observadores a bordo",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/el-inidep-ultima-la-formacion-de-36-futuros-observadores-a-bordo/",
+    "resumen": "Con 36 participantes y más de 30 días de capacitación intensiva, el Instituto Nacional de Investigación y Desarrollo Pesquero (INIDEP) transita la etapa final del curso de formación de Observadores a Bordo de Buques Comerciales correspondiente a 2026. Una de las principales innovaciones de esta edición fue la incorporación de maquetas a escala y ejercicios [...]"
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Dos pesqueras obtuvieron el sello Alimentos Argentinos",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/dos-pesqueras-obtuvieron-el-sello-alimentos-argentinos/",
+    "resumen": "El reconocimiento alcanza al langostino y al calamar congelados y permitirá a ambas pesqueras acceder a un reintegro adicional del 0,5% sobre las exportaciones de los productos certificados."
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Prefectura amplió las facultades de ABS para inspeccionar y certificar buques de bandera argentina",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/prefectura-amplio-las-facultades-de-abs-para-inspeccionar-y-certificar-buques-de-bandera-argentina/",
+    "resumen": "El nuevo convenio elimina restricciones sobre la vigencia de los certificados estatutarios y habilita a la sociedad de clasificación a realizar inspecciones a bordo de embarcaciones que operen en jurisdicción nacional."
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Sostenidos rendimientos de langostino en la temporada de Rawson",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/sostenidos-rendimientos-de-langostino-en-la-temporada-de-rawson/",
+    "resumen": "Este fin de semana se cumplirá el primer mes desde que se abrió la temporada en la jurisdicción de Chubut. La flota está encontrando el recurso en toda el área habilitada. Los mejores rindes se logran al norte. Predominan las tallas L2 y L1."
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Domingo Contessi: “Este gobierno, en su desconocimiento, nos asfixió”",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/domingo-contessi-este-gobierno-en-su-desconocimiento-nos-asfixio/",
+    "resumen": "El empresario sostuvo que la pesca dejó de tener rentabilidad por la suba de la carga tributaria, el aumento del combustible, la incertidumbre regulatoria y sobrecostos que no enfrentan sus competidores. Advirtió que el récord exportador que se perfila para 2026 convive con pérdidas, una flota que dejó de renovarse y una producción cada vez más primarizada."
+  },
+  {
+    "fecha": "2026-12-16",
+    "titulo": "Frías firmó aguinaldo a promedio y marcó la cancha",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/frias-firmo-aguinaldo-a-promedio-y-marco-la-cancha/",
+    "resumen": "El cambio en la liquidación del sueldo anual complementario quedó reflejado en el nuevo convenio colectivo que la Asociación Argentina de Capitanes firmó con la Cámara de Armadores y CaIPA en mayo pasado. Antes se abonaba al mejor mes. Tiene vigencia por dos años."
   },
   {
     "fecha": "2026-12-15",
@@ -715,20 +764,6 @@
   },
   {
     "fecha": "2026-12-04",
-    "titulo": "El CFP adelantó al 8 de enero la apertura de la temporada de calamar 2027",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/el-cfp-adelanto-al-8-de-enero-la-apertura-de-la-temporada-de-calamar-2027/",
-    "resumen": "La flota potera podrá operar entre los paralelos 44° y 48° S, al oeste del meridiano 62° W. Al sur de esa franja, la pesca de calamar seguirá cerrada hasta que se evalúen los resultados de la campaña prevista para principios de febrero."
-  },
-  {
-    "fecha": "2026-12-04",
-    "titulo": "El CFP recibió el historial de capturas por buque para cuotificar el langostino",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/el-cfp-recibio-el-historial-de-capturas-por-buque-para-cuotificar-el-langostino/",
-    "resumen": "Los armadores tienen diez días hábiles para revisar ocho temporadas de pesca. Dos buques que descargaron las mismas 800 toneladas podrían recibir cuotas distintas. En el reparto de aguas nacionales también entran en juego el alcance de cada permiso, la inversión y el empleo que la actividad sostiene en tierra."
-  },
-  {
-    "fecha": "2026-12-04",
     "titulo": "Condenaron a directivos de Conarpesa por contaminar el Golfo Nuevo",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/condenaron-a-directivos-de-conarpesa-por-contaminar-el-golfo-nuevo/",
@@ -761,20 +796,6 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/como-aplicara-para-la-pesca-el-nuevo-fondo-indemnizatorio/",
     "resumen": "El FAL ya comenzó a regir y también tiene alcance para la industria pesquera. Creado en el marco de la Reforma Laboral prevé aportes obligatorios para constituir reservas para afrontar determinadas indemnizaciones. No modifica los derechos de los trabajadores ni elimina la responsabilidad patronal."
-  },
-  {
-    "fecha": "2026-12-03",
-    "titulo": "La reforma que abre el cabotaje a buques extranjeros obtuvo dictamen de mayoría en Diputados",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/la-reforma-que-abre-el-cabotaje-a-buques-extranjeros-obtuvo-dictamen-de-mayoria-en-diputados/",
-    "resumen": "El despacho reunió 65 firmas. La pesca conservaría la reserva de bandera y las plantas podrían contratar buques extranjeros para trasladar su producción entre puertos argentinos. Los gremios objetaron que dos barcos que compiten por la misma carga puedan operar bajo distintas leyes laborales."
-  },
-  {
-    "fecha": "2026-12-03",
-    "titulo": "Los estibadores de Puerto Deseado piden más descargas de fresqueros para sostener los jornales",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/los-estibadores-de-puerto-deseado-piden-mas-descargas-de-fresqueros-para-sostener-los-jornales/",
-    "resumen": "Los trabajadores también reclamaron el pago inmediato del fondo provincial de asistencia. Al 24 de noviembre, Deseado acumulaba un 43 % más de desembarques que un año antes. En los últimos siete días relevados, sin embargo, el promedio diario había bajado de 96,5 a 38,9 toneladas."
   },
   {
     "fecha": "2026-12-03",
@@ -831,26 +852,5 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/crecen-los-desembarques-pesqueros-en-la-patagonia/",
     "resumen": "Salvo en Río Negro que está en emergencia pesquera, el resto de las provincias experimentan un crecimiento de capturas y descargas. Puerto Madryn y Puerto Deseado tienen los mejores registros con subas del 32% y 43% respectivamente."
-  },
-  {
-    "fecha": "2026-12-01",
-    "titulo": "Muzio Hermanos: sin actividad y con deudas por más de mil millones",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/muzio-hermanos-sin-actividad-y-con-deudas-por-mas-de-mil-millones/",
-    "resumen": "El frigorífico emplea a cien trabajadores en Mar del Plata pero está parado porque no puede hacer frente a las deudas con proveedores, la cooperativa que le corta el pescado y los dadores de la materia prima. En el último trimestre sumó 1.100 millones de pesos en cheques sin fondos."
-  },
-  {
-    "fecha": "2026-12-01",
-    "titulo": "Parques Nacionales reglamentó la investigación científica en las Áreas Marinas Protegidas",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/parques-nacionales-reglamento-la-investigacion-cientifica-en-las-areas-marinas-protegidas/",
-    "resumen": "Con la Resolución 495/2026, la APN fijó los requisitos para autorizar proyectos y campañas científicas en el Sistema Nacional de AMP. La información que surja de esos trabajos podrá aportar a los planes de manejo pesquero de Namuncurá-Banco Burdwood y Yaganes, cuyo diseño y aprobación no define esta norma."
-  },
-  {
-    "fecha": "2026-11-30",
-    "titulo": "Cuotificación de langostino: “Los usos y costumbres no generan derechos”",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/11/cuotificacion-de-langostino-los-usos-y-costumbres-no-generan-derechos/",
-    "resumen": "Agustín de la Fuente, presidente de CAPIP, sostiene que la autoridad de aplicación lleva adelante el proceso dentro de las facultades que le otorga la ley y pide no apurar el análisis técnico. Considera que es el momento de cuotificar y que deberá resolverse la situación de quienes ingresaron a la pesquería por la vía de la excepcionalidad y no por la regla."
   }
 ]
