@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T03:40:40.090Z",
+  "updated_at": "2026-12-18T11:53:34.290Z",
   "last_checked": "2026-12-18",
   "window_days": 60,
   "title": "Informe Global de Precios",
@@ -267,10 +267,10 @@
       "source_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
       "source_type": "auto",
       "checked_at": "2026-12-18",
-      "date": "2026-12-17",
-      "period_start": "2026-10-18",
-      "period_end": "2026-12-17",
-      "samples": 42,
+      "date": "2026-12-18",
+      "period_start": "2026-10-19",
+      "period_end": "2026-12-18",
+      "samples": 43,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
@@ -391,21 +391,21 @@
       "source_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
       "source_type": "auto",
       "checked_at": "2026-12-18",
-      "date": "2026-12-17",
-      "period_start": "2026-10-18",
-      "period_end": "2026-12-17",
-      "samples": 42,
+      "date": "2026-12-18",
+      "period_start": "2026-10-19",
+      "period_end": "2026-12-18",
+      "samples": 43,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 16.46,
+        "avg": 16.4,
         "min": 13,
         "max": 23,
         "currency": "EUR",
         "unit": "kg",
         "note": "Calamar entero fresco. La fuente no confirma especie Illex.",
         "usd": {
-          "avg": 17.63,
+          "avg": 17.57,
           "min": 13.92,
           "max": 24.64
         }
@@ -515,21 +515,21 @@
       "source_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
       "source_type": "auto",
       "checked_at": "2026-12-18",
-      "date": "2026-12-17",
-      "period_start": "2026-10-18",
-      "period_end": "2026-12-17",
-      "samples": 42,
+      "date": "2026-12-18",
+      "period_start": "2026-10-19",
+      "period_end": "2026-12-18",
+      "samples": 43,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 25.69,
+        "avg": 25.79,
         "min": 19,
         "max": 35,
         "currency": "EUR",
         "unit": "kg",
         "note": "Langoustine (Nephrops norvegicus), no langostino Pleoticus muelleri.",
         "usd": {
-          "avg": 27.52,
+          "avg": 27.62,
           "min": 20.35,
           "max": 37.49
         }
@@ -544,7 +544,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 128,
+      "elapsed_ms": 126,
       "error": null
     },
     {
@@ -553,7 +553,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 537,
+      "elapsed_ms": 524,
       "error": null
     },
     {
@@ -562,7 +562,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 506,
+      "elapsed_ms": 530,
       "error": null
     },
     {
@@ -571,7 +571,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
-      "elapsed_ms": 293,
+      "elapsed_ms": 260,
       "error": null
     },
     {
@@ -580,7 +580,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://ceagesp.gov.br/cotacoes/",
-      "elapsed_ms": 1712,
+      "elapsed_ms": 1554,
       "error": null
     },
     {
@@ -589,7 +589,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://sogemispa.it/bollettini-report-prezzi",
-      "elapsed_ms": 1606,
+      "elapsed_ms": 1314,
       "error": null
     },
     {
@@ -598,7 +598,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.shijou.metro.tokyo.lg.jp/",
-      "elapsed_ms": 1046,
+      "elapsed_ms": 840,
       "error": null
     },
     {
@@ -607,7 +607,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.tridge.com/?from=guard",
-      "elapsed_ms": 1661,
+      "elapsed_ms": 1200,
       "error": null
     }
   ],
