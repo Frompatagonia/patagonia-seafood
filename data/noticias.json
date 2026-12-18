@@ -1,31 +1,59 @@
 [
   {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
     "resumen": "Buques programados: BP MADONNINA DEL MARE - 02:00 | BP FIDES FE II - 02:00 | BP VERAZ - 05:00 | BP NIÑO JESUS DE PRAGA - 06:00 | BP PONTE DE RANDE - 08:00. Actualización: 17.DIC.2026 20:55HS."
   },
   {
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-18",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Ley Malvinas: Diputados aprobó el proyecto sin cambios en las sanciones a la pesca",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/ley-malvinas-diputados-aprobo-el-proyecto-sin-cambios-en-las-sanciones-a-la-pesca/",
+    "resumen": "El texto pasó al Senado. Para el sector, las modificaciones se concentran en el capítulo marítimo: se reescribió la prohibición de hundir buques civiles y el ministerio del que depende la Prefectura dejó de integrar en forma permanente el Consejo de Asuntos Estratégicos."
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Trabajadores de Muzio Hermanos reclaman por deudas",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/trabajadores-de-muzio-hermanos-reclaman-por-deudas/",
+    "resumen": "Se manifestaron en el domicilio del empresario propietario del frigorífico, donde terceriza el trabajo con 95 obreros de Cooperativa Sol. “Hace tres meses que no nos pagan un peso”, remarcó uno de los manifestantes. La empresa debe más de 1100 millones de pesos, solo en cheques rechazados."
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Tareas entre mareas y escamas: la pesca celebra a sus primeros graduados de primaria y secundaria",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/tareas-entre-mareas-y-escamas-la-pesca-celebra-a-sus-primeros-graduados-de-primaria-y-secundaria/",
+    "resumen": "Quince marineros de Iberconsa terminan el secundario y diecisiete obreros del Grupo San Isidro y del Grupo Cabo Vírgenes ya tienen su diploma de primaria. Son las primeras promociones del programa de terminalidad educativa del sector pesquero, que promete sostenerse en el tiempo para seguir sumando logros y acercar a empresas y trabajadores."
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Diputados de la oposición piden explicaciones por el proceso de cuotificación del langostino",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/diputados-de-la-oposicion-piden-explicaciones-por-el-proceso-de-cuotificacion-del-langostino/",
+    "resumen": "Un proyecto de resolución impulsado por Sabrina Selva y acompañado por otros nueve legisladores solicita al Ejecutivo detalles sobre los criterios de distribución de las CITC. Los volúmenes previstos para cada flota y jurisdicción, los antecedentes técnicos utilizados y las instancias de participación y control del procedimiento."
   },
   {
     "fecha": "2026-12-17",
@@ -824,33 +852,5 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/como-aplicara-para-la-pesca-el-nuevo-fondo-indemnizatorio/",
     "resumen": "El FAL ya comenzó a regir y también tiene alcance para la industria pesquera. Creado en el marco de la Reforma Laboral prevé aportes obligatorios para constituir reservas para afrontar determinadas indemnizaciones. No modifica los derechos de los trabajadores ni elimina la responsabilidad patronal."
-  },
-  {
-    "fecha": "2026-12-03",
-    "titulo": "Balanzas en el ojo de la tormenta",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/balanzas-en-el-ojo-de-la-tormenta/",
-    "resumen": "En Mar del Plata el Directorio del Consorcio Portuario aprobó el llamado público para renovar dos predios donde se presta el servicio de pesaje de camiones. En uno lo excluyeron y en otro incrementaron el canon un 300%. La administración portuaria instaló una. Operador denunció maniobra delictiva."
-  },
-  {
-    "fecha": "2026-12-03",
-    "titulo": "La Comisión de merluza negra propone mantener la captura en 3.700 toneladas para 2027",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/la-comision-de-merluza-negra-propone-mantener-la-captura-en-3-700-toneladas-para-2027/",
-    "resumen": "Aunque el INIDEP registró una incipiente recuperación de la biomasa y estimó una captura biológicamente aceptable de 4.069 toneladas, la comisión asesora consideró razonable no modificar el límite hasta que el recurso alcance su objetivo de manejo. También pidió reforzar los controles sobre la captura incidental, que viene en aumento."
-  },
-  {
-    "fecha": "2026-12-03",
-    "titulo": "Puerto Deseado: estibadores reclamaron el pago de un fondo de asistencia provincial",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/puerto-deseado-estibadores-reclamaron-el-pago-de-un-fondo-de-asistencia-provincial/",
-    "resumen": "Solicitaron cobrar en diciembre subsidios del Fondo de Asistencia a la Emergencia Social del Sector Pesquero y Portuario ante la caída de la actividad. Además, exigieron al Gobierno de Santa Cruz medidas para garantizar el ingreso de buques fresqueros para dar continuidad laboral."
-  },
-  {
-    "fecha": "2026-12-02",
-    "titulo": "El Tribunal del Mar, Feijóo y una ley vacía de Malvinas",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/el-tribunal-del-mar-feijoo-y-una-ley-vacia-de-malvinas/",
-    "resumen": "En un mismo fin de semana, el Tribunal del Mar rechazó las medidas contra Sea Lion y el PP ganó las elecciones en España con un candidato que gobernó Galicia durante trece años. La Ley de Soberanía, que debía ser la herramienta contra las empresas que operan en las islas, sigue sin media sanción y con su capítulo sobre Malvinas recortado."
   }
 ]
