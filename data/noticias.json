@@ -18,7 +18,7 @@
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP PONTE CORUXO - 06:00 | BP VIRGEN MARIA - 13:00 | BP UCHI - 17:00 | BP LUIGI - 20:00. Actualización: 18.DIC.2026 23:53HS."
+    "resumen": "Buques programados: BP UCHI - 17:00 | BP LUIGI - 19:30. Actualización: 19.DIC.2026 11:00HS."
   },
   {
     "fecha": "2026-12-19",
@@ -26,6 +26,34 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / zona de pesca para la apertura anticipada del calamar\"> / zona de pesca para la apertura anticipada del calamar\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26.webp 1260w\" /> / zona de pesca para la apertura anticipada del calamar / zona de pesca para la apertura anticipada del calamar\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26.webp 1260w\" />."
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "Conarpesa recibió su nuevo potero a 22 días de la apertura de la temporada de calamar",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/conarpesa-recibio-su-nuevo-potero-a-22-dias-de-la-apertura-de-la-temporada-de-calamar/",
+    "resumen": "El Ocean Venture II arribó al puerto de Buenos Aires tras recorrer más de 10.600 millas náuticas y será rebautizado Puerto Madryn 1995. La compañía procura completar su incorporación a la bandera argentina para comenzar a pescar el 8 de enero, aunque la programación portuaria consigna una salida prevista para el 30 de ese mes."
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "Prefectura recibió la certificación ISO 9001 tras un año de avances en protección portuaria",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/prefectura-recibio-la-certificacion-iso-9001-tras-un-ano-de-avances-en-proteccion-portuaria/",
+    "resumen": "La Dirección de Policía Judicial, Protección Marítima y Puertos, conducida por el prefecto general Luis Alberto Gularte, culmina un año de importantes realizaciones con el reconocimiento internacional de su sistema de gestión de calidad, el fortalecimiento de la cooperación policial y la formación de profesionales de los cinco continentes."
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "El crucero Scenic Eclipse realizó una escala en el puerto de Mar del Plata",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/el-crucero-scenic-eclipse-realizo-una-escala-en-el-puerto-de-mar-del-plata/",
+    "resumen": "La embarcación de 168 metros de eslora arribó este viernes para incorporar a 177 pasajeros de 16 nacionalidades y 64 tripulantes. Es el tercer crucero que recibe la terminal portuaria durante 2026."
+  },
+  {
+    "fecha": "2026-12-19",
+    "titulo": "Acta CFP Nro.33/2026: El FONAPE superó los $54.663 millones y el CFP instó acelerar las transferencias",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/acta-cfp-nro-33-2026-el-fonape-supero-los-54-663-millones-y-el-cfp-insto-acelerar-las-transferencias/",
+    "resumen": "En la última distribución del año se asignaron otros $1.827 millones. La recaudación acumulada creció un 21,5% nominal respecto de diciembre de 2025, con más de $22.142 millones asignados a las cinco provincias marítimas durante el ejercicio."
   },
   {
     "fecha": "2026-12-18",
@@ -131,6 +159,13 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeEhfeEdFU0VBVFBHY29oc1lTSGVpMk02STFPVm1yUjlTSmdYOVFSbzhWcVpkazYzZHJZU3VXTnNHbERrZ1JuWVJDU3Jid3ZfLWlEYTdnY19JTjhHRksyaWJSWF8tckY4UnJSSkIwYVV5X3dnMmtIUnhKd3hhUE4wTExvUXFmZy1DaEpIRS1SU0R4VjNGUk9sMlNoX0dUaUt1VWV5WGNXN3N3UTVfWm90YTNFMTJfZ0RHUzUzWTRQek10UQ?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeEhfeEdFU0VBVFBHY29oc1lTSGVpMk02STFPVm1yUjlTSmdYOVFSbzhWcVpkazYzZHJZU3VXTnNHbERrZ1JuWVJDU3Jid3ZfLWlEYTdnY19JTjhHRksyaWJSWF8tckY4UnJSSkIwYVV5X3dnMmtIUnhKd3hhUE4wTExvUXFmZy1DaEpIRS1SU0R4VjNGUk9sMlNoX0dUaUt1VWV5WGNXN3N3UTVfWm90YTNFMTJfZ0RHUzUzWTRQek10UQ?oc=5\" target=\"_blank\">Federal lawsuit launches new challenge against forced GPS tracking of Maine lobster boats</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-18",
+    "titulo": "Plant-based seafood startup Oshi expands to Brazil, opens new production facility",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTXJKMlFKSnZDR0hUWHFWa1lWaHRFZHhjZ2pvNGVKbjdvRkwyTXFjeVhoYXFTd1ZQTVhFbElKUm5HTnVpZ0RTanpGMzRYcGpXdHlhWktzU2NhVm4tR2FWdlFqQ1FxWlFGRjJQMTF2U1lSenl4TC1iQ0tTekpSTVhiTEJjdFRoVFpBdXFueloybjR6M3cwMDFhZ1NBTEdwR0Y3R2tVcGpDVXZkZDg3Ti14dEdyMkliZw?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNTXJKMlFKSnZDR0hUWHFWa1lWaHRFZHhjZ2pvNGVKbjdvRkwyTXFjeVhoYXFTd1ZQTVhFbElKUm5HTnVpZ0RTanpGMzRYcGpXdHlhWktzU2NhVm4tR2FWdlFqQ1FxWlFGRjJQMTF2U1lSenl4TC1iQ0tTekpSTVhiTEJjdFRoVFpBdXFueloybjR6M3cwMDFhZ1NBTEdwR0Y3R2tVcGpDVXZkZDg3Ti14dEdyMkliZw?oc=5\" target=\"_blank\">Plant-based seafood startup Oshi expands to Brazil, opens new production facility</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-17",
@@ -644,13 +679,6 @@
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYzRZNm9qNVQ4eHNfVl9MZDdSX3Bsc3BUT1J0UjlHdDhERWU1Tm1VeG1Hcm5tbFBIaGlyZzBMUkc1UkpYalJmVlRkT29MYWdqZVA0Rk1pVUFVYzh2TlE4VUNNMGhpQUc5NjJ0bHpYcDVmRjFTTWYtNmtXTUh4WF9CTHg3ZWVXbDByUFhXTkl6UzYwUW9fbk9uRWF2QUxpZ0l2dmF4OUwzTHdoYWNXa1JGY1gwMUd0eGlJQVFVUzJ5VzBwZVN6cUR2MHRNY1VnMkdFb1ZuNnJnMUxEbmliaGloaER0SFE2UU5qUDVvNjVMMDNfdw?oc=5\" target=\"_blank\">Khyber Aquaculture taps new team leader for the processing unit; National Seafood Association hires new slate of board members</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
-    "fecha": "2026-12-11",
-    "titulo": "University study outlines serious threat European green crabs pose to New England marine ecosystems",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ21HZ29aMDdKZldXeTA4eXZNbUY2THVrc1R0VWxCQjhHamdoVWpVVjFCMkNIR1J6V19kZFlySllCNkZBY0ZJR2s3X0lUcDE3dUFiUjFzb2dMbVFfRnRDd1pQR2dHRWc3UlphbzRTdlRRRkJLbEpHMDBSOFZ1NklWRzdodl9nZWtJSVVXWmtkNVJFZTNWVWQ3dV9KbHVPM2xIM2E2NzljNU1acGNrSnZxaU45ZDcyWkhUbzFQTHJLT2FRbEFmbVRKT2lVSm44S2lv?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQ21HZ29aMDdKZldXeTA4eXZNbUY2THVrc1R0VWxCQjhHamdoVWpVVjFCMkNIR1J6V19kZFlySllCNkZBY0ZJR2s3X0lUcDE3dUFiUjFzb2dMbVFfRnRDd1pQR2dHRWc3UlphbzRTdlRRRkJLbEpHMDBSOFZ1NklWRzdodl9nZWtJSVVXWmtkNVJFZTNWVWQ3dV9KbHVPM2xIM2E2NzljNU1acGNrSnZxaU45ZDcyWkhUbzFQTHJLT2FRbEFmbVRKT2lVSm44S2lv?oc=5\" target=\"_blank\">University study outlines serious threat European green crabs pose to New England marine ecosystems</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
     "fecha": "2026-12-10",
     "titulo": "Tierra del Fuego: solicitan explicaciones por la cuotificación de centolla",
     "fuente": "Pescare",
@@ -750,20 +778,6 @@
   },
   {
     "fecha": "2026-12-08",
-    "titulo": "SPI Astilleros completó la reparación de un remolcador uruguayo en Mar del Plata",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/spi-astilleros-completo-la-reparacion-de-un-remolcador-uruguayo-en-mar-del-plata/",
-    "resumen": "El remolcador Alcántara, perteneciente a la compañía internacional SAAM Towage, finalizó sus trabajos de mantenimiento integral en el dique Mossdock. La operación representa una nueva exportación de servicios de la industria naval argentina."
-  },
-  {
-    "fecha": "2026-12-08",
-    "titulo": "Más de la mitad de los buques chinos que recalaron en Chile apagaron su AIS: ALPESCAS pide explicaciones y respuesta regional",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/comunicado-alpescas-aisoff-chile2026/",
-    "resumen": "La Alianza Latinoamericana para la Pesca Sustentable y la Seguridad Alimentaria pidió que se esclarezcan las denuncias y se impulse una respuesta regional, tras conocerse que el 56 % de los buques chinos analizados registró interrupciones de señal de 12 horas o más."
-  },
-  {
-    "fecha": "2026-12-08",
     "titulo": "La pesca facturó un 16,6% más que en 2025",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/la-pesca-facturo-un-166-mas-que-en-2025/",
@@ -782,20 +796,6 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/chubut-las-camaras-y-el-stia-impulsan-un-sistema-de-tercerizacion-para-la-contratacion-en-pesqueras/",
     "resumen": "El proyecto, que la Legislatura tratará este jueves, prevé capacitar a aspirantes de la bolsa de trabajo del STIA y crear empresas a las que las plantas podrán contratar para abastecerse de mano de obra sin tomarla en relación de dependencia."
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Autorizan al Argenova XIV a capturar merluza negra en la Zona Común de Pesca durante 2027",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/autorizan-al-argenova-xiv-a-capturar-merluza-negra-en-la-zona-comun-de-pesca-durante-2027/",
-    "resumen": "El Consejo Federal Pesquero aprobó por unanimidad la solicitud de Argenova para operar en aguas de jurisdicción argentino-uruguaya sin descontar las capturas de la cuota individual asignada al buque. La empresa también reiteró su pedido para operar en las Áreas Marinas Protegidas."
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Santa Cruz confirmó la fecha de pago del fondo anticrisis para los trabajadores portuarios",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/santa-cruz-confirmo-la-fecha-de-pago-del-fondo-anticrisis-para-los-trabajadores-portuarios/",
-    "resumen": "El desembolso se realizará el miércoles 9 de diciembre y beneficiará a trabajadores de Puerto Deseado, Caleta Paula y San Julián. La medida responde a los reclamos del sector ante la disminución de las descargas y la consecuente pérdida de ingresos."
   },
   {
     "fecha": "2026-12-07",
