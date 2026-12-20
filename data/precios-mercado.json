@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-20T16:41:24.485Z",
+  "updated_at": "2026-12-20T20:59:54.100Z",
   "last_checked": "2026-12-20",
   "window_days": 60,
   "title": "Informe Global de Precios",
@@ -544,7 +544,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 100,
+      "elapsed_ms": 98,
       "error": null
     },
     {
@@ -553,7 +553,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 287,
+      "elapsed_ms": 482,
       "error": null
     },
     {
@@ -562,7 +562,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 285,
+      "elapsed_ms": 498,
       "error": null
     },
     {
@@ -571,7 +571,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
-      "elapsed_ms": 245,
+      "elapsed_ms": 232,
       "error": null
     },
     {
@@ -580,7 +580,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://ceagesp.gov.br/cotacoes/",
-      "elapsed_ms": 1310,
+      "elapsed_ms": 1174,
       "error": null
     },
     {
@@ -589,7 +589,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://sogemispa.it/bollettini-report-prezzi",
-      "elapsed_ms": 938,
+      "elapsed_ms": 1673,
       "error": null
     },
     {
@@ -598,7 +598,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.shijou.metro.tokyo.lg.jp/",
-      "elapsed_ms": 613,
+      "elapsed_ms": 1114,
       "error": null
     },
     {
@@ -607,7 +607,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.tridge.com/?from=guard",
-      "elapsed_ms": 1763,
+      "elapsed_ms": 1875,
       "error": null
     }
   ],
