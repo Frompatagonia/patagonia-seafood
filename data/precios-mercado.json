@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-21T14:00:34.419Z",
+  "updated_at": "2026-12-21T23:58:32.992Z",
   "last_checked": "2026-12-21",
   "window_days": 60,
   "title": "Informe Global de Precios",
@@ -152,15 +152,15 @@
     }
   ],
   "exchange": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "source": "Banco Central Europeo",
     "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
     "base": "EUR",
     "rates": {
-      "USD": 1.0704,
-      "BRL": 6.0752,
-      "JPY": 172.87,
-      "CNY": 7.1757
+      "USD": 1.0707,
+      "BRL": 6.0768,
+      "JPY": 173.05,
+      "CNY": 7.1782
     }
   },
   "quotes": [
@@ -374,9 +374,9 @@
         "unit": "kg",
         "note": "Calamar congelado agregado. La fuente no confirma especie Illex ni gramaje.",
         "usd": {
-          "avg": 15.42,
-          "min": 10.7,
-          "max": 17.66
+          "avg": 15.43,
+          "min": 10.71,
+          "max": 17.67
         }
       },
       "retail": null
@@ -405,9 +405,9 @@
         "unit": "kg",
         "note": "Calamar entero fresco. La fuente no confirma especie Illex.",
         "usd": {
-          "avg": 17.5,
+          "avg": 17.51,
           "min": 13.92,
-          "max": 24.62
+          "max": 24.63
         }
       },
       "retail": null
@@ -436,9 +436,9 @@
         "unit": "kg",
         "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
         "usd": {
-          "avg": 29.97,
-          "min": 29.97,
-          "max": 29.97
+          "avg": 29.98,
+          "min": 29.98,
+          "max": 29.98
         }
       },
       "retail": null
@@ -467,9 +467,9 @@
         "unit": "kg",
         "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
         "usd": {
-          "avg": 31.88,
-          "min": 31.04,
-          "max": 32.11
+          "avg": 31.89,
+          "min": 31.05,
+          "max": 32.12
         }
       },
       "retail": null
@@ -498,9 +498,9 @@
         "unit": "kg",
         "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
         "usd": {
-          "avg": 24.08,
+          "avg": 24.09,
           "min": 16.06,
-          "max": 32.11
+          "max": 32.12
         }
       },
       "retail": null
@@ -531,7 +531,7 @@
         "usd": {
           "avg": 27.76,
           "min": 20.34,
-          "max": 37.46
+          "max": 37.47
         }
       },
       "retail": null
@@ -544,7 +544,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 98,
+      "elapsed_ms": 97,
       "error": null
     },
     {
@@ -553,7 +553,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 465,
+      "elapsed_ms": 458,
       "error": null
     },
     {
@@ -562,7 +562,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 462,
+      "elapsed_ms": 464,
       "error": null
     },
     {
@@ -571,7 +571,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
-      "elapsed_ms": 245,
+      "elapsed_ms": 243,
       "error": null
     },
     {
@@ -580,7 +580,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://ceagesp.gov.br/cotacoes/",
-      "elapsed_ms": 1947,
+      "elapsed_ms": 1322,
       "error": null
     },
     {
@@ -589,7 +589,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://sogemispa.it/bollettini-report-prezzi",
-      "elapsed_ms": 968,
+      "elapsed_ms": 1296,
       "error": null
     },
     {
@@ -598,7 +598,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.shijou.metro.tokyo.lg.jp/",
-      "elapsed_ms": 899,
+      "elapsed_ms": 1679,
       "error": null
     },
     {
@@ -607,7 +607,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.tridge.com/?from=guard",
-      "elapsed_ms": 1974,
+      "elapsed_ms": 2010,
       "error": null
     }
   ],
