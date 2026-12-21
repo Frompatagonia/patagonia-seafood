@@ -1,31 +1,115 @@
 [
   {
     "fecha": "2026-12-21",
-    "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP LA SANTA MARIA I - 23:30. Actualización: 20.DIC.2026 22:30HS."
-  },
-  {
-    "fecha": "2026-12-21",
-    "titulo": "Buques Operando en ZEE Argentina",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/buques-operando/",
-    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / zona de pesca para la apertura anticipada del calamar\"> / zona de pesca para la apertura anticipada del calamar\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26.webp 1260w\" /> / zona de pesca para la apertura anticipada del calamar / zona de pesca para la apertura anticipada del calamar\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26.webp 1260w\" />."
-  },
-  {
-    "fecha": "2026-12-20",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-20",
+    "fecha": "2026-12-21",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
+    "resumen": "Buques programados: BP LANZA SECA - 18:00 | BP DON RAIMUNDO - 23:45. Actualización: 21.DIC.2026 10:30HS."
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Buques Operando en ZEE Argentina",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/buques-operando/",
+    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / zona de pesca para la apertura anticipada del calamar\"> / zona de pesca para la apertura anticipada del calamar\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Calamar-DIC26.webp 1260w\" /> / zona de pesca para la apertura anticipada del calamar."
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Nación propone cuotificar el langostino por 15 años y destinar el 80% de la captura máxima a los buques tangoneros",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/nacion-propone-cuotificar-el-langostino-por-15-anos-y-destinar-el-80-de-la-captura-maxima-a-los-buques-tangoneros/",
+    "resumen": "El proyecto presentado ante el Consejo Federal Pesquero contempla distribuir 176.000 toneladas mediante cuotas individuales y destinar 44.000 al sistema de reservas, sobre una captura máxima estimada de 220.000 toneladas. El historial de capturas de cada embarcación tendría una ponderación del 80% en la asignación inicial."
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Día del Estibador Portuario, el oficio que hace posible cada nueva marea",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/dia-del-estibador-portuario-el-oficio-que-hace-posible-cada-nueva-marea/",
+    "resumen": "Entre el regreso de un pesquero y su próxima zarpada transcurren horas decisivas para la eficiencia operativa de la flota. En ese intervalo, muchas veces inadvertido, los estibadores portuarios ponen su experiencia, su capacidad de organización y su esfuerzo físico al servicio de la pesca argentina."
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "La merluza del Golfo San Matías alcanza su mayor biomasa desde 2004",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/la-merluza-del-golfo-san-matias-alcanza-su-mayor-biomasa-desde-2004/",
+    "resumen": "La campaña REDE26 estimó 145.342 toneladas, 12,5 veces el mínimo registrado en 2022. Los resultados respaldan las medidas de conservación adoptadas por Río Negro y ofrecen fundamentos científicos para proyectar la recomposición de su actividad pesquera."
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Propuesta oficial de cuotificación del langostino",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/propuesta-oficial-de-cuotificacion-del-langostino/",
+    "resumen": "La Dirección Nacional de Coordinación y Fiscalización Pesquera plantea asignar a los buques, por 15 años desde 2027, unas 176.000 de las 220.000 toneladas estimadas de CMP. El resto iría al sistema de reservas. La historia de captura pesaría el 80% en el reparto."
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El INIDEP considera viable cuotificar el langostino sobre la base de una CMP anual",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/el-inidep-considera-viable-cuotificar-el-langostino-sobre-la-base-de-una-cmp-anual/",
+    "resumen": "El instituto avaló desde lo biológico el régimen de CITC, con una condición: que cada asignación sea un porcentaje de la captura máxima que se fije por temporada. Recomendó además que esta vaya de mayo a abril y alertó sobre el riesgo de más descarte y subdeclaración."
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "El puerto de Madryn cierra el 2026 con registros históricos de desembarques pesqueros",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/el-puerto-de-madryn-cierra-el-2026-con-registros-historicos-de-desembarques-pesqueros/",
+    "resumen": "Finalizará 2026 con el mayor volumen de su historia. En el acumulado del año, sus muelles registran 195.143 toneladas de productos pesqueros descargados, una cifra récord que refleja el crecimiento de la actividad portuaria y el incremento de las especies merluza hubbsi, calamar Illex y langostino."
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Bacigalupo deja de ser el director del INIDEP",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/bacigalupo-deja-de-ser-el-director-del-inidep/",
+    "resumen": "Anunció que termina el año y vuelve a la actividad privada. Lo reemplazaría Ramón Basanta, director de Administración. La gestión deja un programa de campañas cumplidas pero con cada vez menos marineros a bordo de los barcos a pesar de las gestiones realizadas."
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "NGOs slam 2027 EU fishing agreement, particularly targeting Western Mediterranean trawling limits",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1VveThjMHkyajlVb0VVQWRQbUtQbFhhTXFhWS1jWEprZUpvV05xTjRRLUJZcjR5MHVTLTBVQ2VBS0E1VWxnZVpJczFuaEZuNTlfdmV1Uk9Ta3NIbkpjVFE4QjNXSjRlSTVfX0FZYVNWMDBVTTIxRHZiOXVLakpKWlZDVjFjWFk4Zm02LWRuMVZJbTZmNnhsOE9xbHlhNEQzTlBTdFN3MmszUERYVUZwU05FalFlSnR2MVVISEdXR3FBYnliVTJxRnl5cw?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiywFBVV95cUxQT1VveThjMHkyajlVb0VVQWRQbUtQbFhhTXFhWS1jWEprZUpvV05xTjRRLUJZcjR5MHVTLTBVQ2VBS0E1VWxnZVpJczFuaEZuNTlfdmV1Uk9Ta3NIbkpjVFE4QjNXSjRlSTVfX0FZYVNWMDBVTTIxRHZiOXVLakpKWlZDVjFjWFk4Zm02LWRuMVZJbTZmNnhsOE9xbHlhNEQzTlBTdFN3MmszUERYVUZwU05FalFlSnR2MVVISEdXR3FBYnliVTJxRnl5cw?oc=5\" target=\"_blank\">NGOs slam 2027 EU fishing agreement, particularly targeting Western Mediterranean trawling limits</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "All signs point to tightening fishmeal, fish oil supplies in 2027",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUExdWQ2R2I0QlNqTTgwOU82dDhxQVJicEQ0YV9BWVpWOGdwd0huNVhfMndYSEdnVC1Ca3dXSFZQaE9mZm9tMFhadHladEIxN0Eyc1pUZGxaWGVqUVlGbTkyOTZHay1iVEZCYV9kQnhfS19PTnVSd1gzckhzWm9hZ3lyaVNSRjJPdVJnX095RVE2Y3F4ZDV2ZXhiNFRFMzdP?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxQdUExdWQ2R2I0QlNqTTgwOU82dDhxQVJicEQ0YV9BWVpWOGdwd0huNVhfMndYSEdnVC1Ca3dXSFZQaE9mZm9tMFhadHladEIxN0Eyc1pUZGxaWGVqUVlGbTkyOTZHay1iVEZCYV9kQnhfS19PTnVSd1gzckhzWm9hZ3lyaVNSRjJPdVJnX095RVE2Y3F4ZDV2ZXhiNFRFMzdP?oc=5\" target=\"_blank\">All signs point to tightening fishmeal, fish oil supplies in 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "ITOCHU Corporation acquires nearly 16 percent stake in Marine Pro Foods",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZTFkZTJNblBsSV9MRGhEejRTVnQtNnIwakxzcVI3SENEc3FtaXlLLVI5d3EzVkFUeFdTTmtCeWxCa2xQYVl4TDl3bjNjV09TSGI0VU9qY0hQQVI1R0dsd0JpeHhBQWgxT1ZPeC1hTlZZLXFSMURQZFVoY0JPLTJCanBBcC1DWHRoVm1ickdYSlQ1d0hUUHNCcVU5MDl3YTVJTGt2UElPb3NwUUhFMENpVVlnZlhqU0RtZ3R6bzR3?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxNZTFkZTJNblBsSV9MRGhEejRTVnQtNnIwakxzcVI3SENEc3FtaXlLLVI5d3EzVkFUeFdTTmtCeWxCa2xQYVl4TDl3bjNjV09TSGI0VU9qY0hQQVI1R0dsd0JpeHhBQWgxT1ZPeC1hTlZZLXFSMURQZFVoY0JPLTJCanBBcC1DWHRoVm1ickdYSlQ1d0hUUHNCcVU5MDl3YTVJTGt2UElPb3NwUUhFMENpVVlnZlhqU0RtZ3R6bzR3?oc=5\" target=\"_blank\">ITOCHU Corporation acquires nearly 16 percent stake in Marine Pro Foods</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "US Coast Guard rolls out IUU fishing reporting feature in CGIS Tips app",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0dEaGdWWnhnS0NkQkNkT2YxdDFoSldzOU9nNVNyb2dfUDBkYUdWaFZ1VUlFcjg5YkhZR2lrZ0tPeG12T216WjFNWlhnaHFaeldiZlZJNVZFZHI0dzN6eUJlcWZ6NDFPWWl2THp2SGxZbW9OSG05N285ZG52MnFOWkU4bTBybWxQRGFSMU9heHRXSXlBb01wS29OUkNBWUJBM1J1cVo4UFpoUQ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOa0dEaGdWWnhnS0NkQkNkT2YxdDFoSldzOU9nNVNyb2dfUDBkYUdWaFZ1VUlFcjg5YkhZR2lrZ0tPeG12T216WjFNWlhnaHFaeldiZlZJNVZFZHI0dzN6eUJlcWZ6NDFPWWl2THp2SGxZbW9OSG05N285ZG52MnFOWkU4bTBybWxQRGFSMU9heHRXSXlBb01wS29OUkNBWUJBM1J1cVo4UFpoUQ?oc=5\" target=\"_blank\">US Coast Guard rolls out IUU fishing reporting feature in CGIS Tips app</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "Greater sustainability measures needed in Mauritanian octopus fishery, Coalition for Fair Fisheries Arrangements asserts",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONkZ0dlJnNnJrNTRudHliZk1MbXpFNS1FMFJpSUdzdlZHeVlWX0h5LUM5MGozTVYwNUx2N3hTUUJFWTFIQURiYUFNSGg4SkRSaXVkMjM1X1JMVndXS3R2dHgwRlAta0Q4MW5iZmVUUnlEUDhFWk5mS2xHeWJHYVdGMGhpd0JyVnhTdDE2cVRzWlVVSFl3T19PQXExWlhXRzJhTUdEaHg4RS1PNlV3WnhQcGVGSW91djc1TlZ6ak9ETmFJZEszX0w4QnhrWFAwXzZLRFFrdHduMzZHMXhqTFdKMXBER0Fqbk1iN1E?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxONkZ0dlJnNnJrNTRudHliZk1MbXpFNS1FMFJpSUdzdlZHeVlWX0h5LUM5MGozTVYwNUx2N3hTUUJFWTFIQURiYUFNSGg4SkRSaXVkMjM1X1JMVndXS3R2dHgwRlAta0Q4MW5iZmVUUnlEUDhFWk5mS2xHeWJHYVdGMGhpd0JyVnhTdDE2cVRzWlVVSFl3T19PQXExWlhXRzJhTUdEaHg4RS1PNlV3WnhQcGVGSW91djc1TlZ6ak9ETmFJZEszX0w4QnhrWFAwXzZLRFFrdHduMzZHMXhqTFdKMXBER0Fqbk1iN1E?oc=5\" target=\"_blank\">Greater sustainability measures needed in Mauritanian octopus fishery, Coalition for Fair Fisheries Arrangements asserts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-19",
@@ -560,13 +644,6 @@
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNUllrbXlaZ1BmTXRRZkExbUVkQl9QeDJDLTdKd0c3LW1QNGE4OFFaNlFRVE8yMk92QXJCc0pxaVg0Vk1QVi16TF9URVVtZlUxRUxyaW90MVpJaVd1WGIzbmpqM1lUTmVia0ZrMFU5NlJuVDMxZFNaTnJHQ3NNQTZHNE9aeXJxWHVxNjZZcmlPUG9ZbGJKZVZYT21vY0I2Z3hfY2JmWlhDVFJYVnI1WU9vYnJVVmdjUQ?oc=5\" target=\"_blank\">Laxey signs facilities agreements for EUR 266 million in financing for expansion</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
-    "fecha": "2026-12-14",
-    "titulo": "Newport News seeking tenants for city-owned Seafood Industrial Park, with public opening slated for 2028",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUm45d1lNeE04UlFLXy14Sjk4MXpoNDE1anhRa3E5cmJoZnRNbXZ3LW14bWZRVWZVMEVoZG5IcHA1dzJxRW53OWVNSzhJRlhsTzhSbnAzM05SNndLemEzZ3FDOUxuUWFNbXpsZG1XMUV0TXNNQXhOb1lYNzlUTVlfLWFZXzFRUVViSFhDRHNGWXZYaUpjVDhZWXVJM0NNZ0xVeUtqQm5ENjE1S2dpVUw3SVpTWnQtOUFFcnBoWkJWenNrb016QldIdEJBSDZDRGNtUjdtVg?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUm45d1lNeE04UlFLXy14Sjk4MXpoNDE1anhRa3E5cmJoZnRNbXZ3LW14bWZRVWZVMEVoZG5IcHA1dzJxRW53OWVNSzhJRlhsTzhSbnAzM05SNndLemEzZ3FDOUxuUWFNbXpsZG1XMUV0TXNNQXhOb1lYNzlUTVlfLWFZXzFRUVViSFhDRHNGWXZYaUpjVDhZWXVJM0NNZ0xVeUtqQm5ENjE1S2dpVUw3SVpTWnQtOUFFcnBoWkJWenNrb016QldIdEJBSDZDRGNtUjdtVg?oc=5\" target=\"_blank\">Newport News seeking tenants for city-owned Seafood Industrial Park, with public opening slated for 2028</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
     "fecha": "2026-12-13",
     "titulo": "Dos empresas concentrarán casi la mitad de las licencias de calamar en Malvinas",
     "fuente": "Pescare",
@@ -651,34 +728,6 @@
     "resumen": "La iniciativa contempla medidas de saneamiento, monitoreo y control de los focos contaminantes, tras el derrame de PECOM. Los pescadores artesanales, siendo uno de los sectores más afectados, formalizaron una denuncia penal colectiva ante la Justicia Federal."
   },
   {
-    "fecha": "2026-12-11",
-    "titulo": "Trident settles dispute that resulted in vessel seizure",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQmY4UUVFQmZhNjZvYUxSemlSbHV0WGhYLV8xQUpPWmVRMzdpdzNVVzNsREZYMC1uNEtEYThOMEx5WU5LUFdYTDB4c3JZS1FxVTFXTnZvNFZmSmtjcHBYMTl3VjQ3U3ZnZFQtT0NTRXRLQkNySnJiODBvYmZNbk0tZzVKQ2xQRHFpc3hlOHF6amdWTXJ6dVhqYmduX2Fzdi1rOEFlVV92cw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOQmY4UUVFQmZhNjZvYUxSemlSbHV0WGhYLV8xQUpPWmVRMzdpdzNVVzNsREZYMC1uNEtEYThOMEx5WU5LUFdYTDB4c3JZS1FxVTFXTnZvNFZmSmtjcHBYMTl3VjQ3U3ZnZFQtT0NTRXRLQkNySnJiODBvYmZNbk0tZzVKQ2xQRHFpc3hlOHF6amdWTXJ6dVhqYmduX2Fzdi1rOEFlVV92cw?oc=5\" target=\"_blank\">Trident settles dispute that resulted in vessel seizure</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-11",
-    "titulo": "Seafood restaurant chain Ivar’s settles wage theft charges",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSS1zaTBQNlpjUXQtTlFIWlAwaXNRMUdFRkZKcXFQcHpONjB4N05QdXRiTjBLeFFfb09RTXhfNEVPUHVXWnRYNHh2YWJKbkxKeVV2cWlzR2poR0R1cUtfUHFOYkV4QWd3bGJhTENVRDlnbTdINDZPSjZuZDFtd2Z1Q2dEelBPak5lMGZxcw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPSS1zaTBQNlpjUXQtTlFIWlAwaXNRMUdFRkZKcXFQcHpONjB4N05QdXRiTjBLeFFfb09RTXhfNEVPUHVXWnRYNHh2YWJKbkxKeVV2cWlzR2poR0R1cUtfUHFOYkV4QWd3bGJhTENVRDlnbTdINDZPSjZuZDFtd2Z1Q2dEelBPak5lMGZxcw?oc=5\" target=\"_blank\">Seafood restaurant chain Ivar’s settles wage theft charges</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-11",
-    "titulo": "Massachusetts nonprofit spearheads fishing vessel fuel-efficiency projects",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZFFva2hTUmJ5Wk9zek91OVd3MmxsWjlFR2U3OE5fd05KNHFXYkRuWlh6bkZuWWk2TXlURXk2dUNXQTltWkV3emNnRFplUXpNWERSem9iOHJDY3VkTW1LaUtudU9lUjRKRVJLRW9faFZTYmptSWtma3NIVXZSSkVsSEFmMTMtcTFMRGhacmI3b2x4Y1VZLWg1ZXJyOFd2TXdYV2todnZ5ZUpfc3VCbHFRRXpLMmJkTVVrYlZ3OVRjdkFSa2lpcjE5QnN5ZERINlM5clhYdFdUTlFRWGZWVjlKbU53?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZFFva2hTUmJ5Wk9zek91OVd3MmxsWjlFR2U3OE5fd05KNHFXYkRuWlh6bkZuWWk2TXlURXk2dUNXQTltWkV3emNnRFplUXpNWERSem9iOHJDY3VkTW1LaUtudU9lUjRKRVJLRW9faFZTYmptSWtma3NIVXZSSkVsSEFmMTMtcTFMRGhacmI3b2x4Y1VZLWg1ZXJyOFd2TXdYV2todnZ5ZUpfc3VCbHFRRXpLMmJkTVVrYlZ3OVRjdkFSa2lpcjE5QnN5ZERINlM5clhYdFdUTlFRWGZWVjlKbU53?oc=5\" target=\"_blank\">Massachusetts nonprofit spearheads fishing vessel fuel-efficiency projects</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-11",
-    "titulo": "Khyber Aquaculture taps new team leader for the processing unit; National Seafood Association hires new slate of board members",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYzRZNm9qNVQ4eHNfVl9MZDdSX3Bsc3BUT1J0UjlHdDhERWU1Tm1VeG1Hcm5tbFBIaGlyZzBMUkc1UkpYalJmVlRkT29MYWdqZVA0Rk1pVUFVYzh2TlE4VUNNMGhpQUc5NjJ0bHpYcDVmRjFTTWYtNmtXTUh4WF9CTHg3ZWVXbDByUFhXTkl6UzYwUW9fbk9uRWF2QUxpZ0l2dmF4OUwzTHdoYWNXa1JGY1gwMUd0eGlJQVFVUzJ5VzBwZVN6cUR2MHRNY1VnMkdFb1ZuNnJnMUxEbmliaGloaER0SFE2UU5qUDVvNjVMMDNfdw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxOYzRZNm9qNVQ4eHNfVl9MZDdSX3Bsc3BUT1J0UjlHdDhERWU1Tm1VeG1Hcm5tbFBIaGlyZzBMUkc1UkpYalJmVlRkT29MYWdqZVA0Rk1pVUFVYzh2TlE4VUNNMGhpQUc5NjJ0bHpYcDVmRjFTTWYtNmtXTUh4WF9CTHg3ZWVXbDByUFhXTkl6UzYwUW9fbk9uRWF2QUxpZ0l2dmF4OUwzTHdoYWNXa1JGY1gwMUd0eGlJQVFVUzJ5VzBwZVN6cUR2MHRNY1VnMkdFb1ZuNnJnMUxEbmliaGloaER0SFE2UU5qUDVvNjVMMDNfdw?oc=5\" target=\"_blank\">Khyber Aquaculture taps new team leader for the processing unit; National Seafood Association hires new slate of board members</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
     "fecha": "2026-12-10",
     "titulo": "Tierra del Fuego: solicitan explicaciones por la cuotificación de centolla",
     "fuente": "Pescare",
@@ -729,20 +778,6 @@
   },
   {
     "fecha": "2026-12-09",
-    "titulo": "Mar del Plata busca recuperar las rutas marítimas comerciales con el respaldo del sector pesquero",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/mar-del-plata-busca-recuperar-las-rutas-maritimas-comerciales-con-el-respaldo-del-sector-pesquero/",
-    "resumen": "Las empresas firmaron un compromiso junto a TC2 y el Consorcio Portuario para fortalecer la operatoria comercial del puerto. La iniciativa busca recuperar servicios marítimos regulares en un escenario de dificultades para canalizar las exportaciones regionales desde la terminal local."
-  },
-  {
-    "fecha": "2026-12-09",
-    "titulo": "Tras el choque de un convoy paraguayo, el SICONARA volvió a cuestionar la reforma del cabotaje",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/tras-el-choque-de-un-convoy-paraguayo-el-siconara-volvio-a-cuestionar-la-reforma-del-cabotaje/",
-    "resumen": "El accidente ocurrió en el río Paraguay, donde un convoy de seis barcazas impactó contra uno de los pilotes del Puente Nanawa. El sindicato argentino utilizó el episodio para reforzar sus cuestionamientos al proyecto que modifica el régimen de cabotaje y reclamó mantener controles efectivos sobre la navegación."
-  },
-  {
-    "fecha": "2026-12-09",
     "titulo": "“La industria pesquera perdió la mitad de su competitividad cambiaria desde 2006”",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/la-industria-pesquera-perdio-la-mitad-de-su-competitividad-cambiaria-desde-2006/",
@@ -768,13 +803,6 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/pescadores-artesanales-de-comodoro-interpusieron-denuncia-colectiva-contra-pecom/",
     "resumen": "Firmaron una presentación penal contra la petrolera, luego de que los líquidos arrastrados desde la planta incendiada llegaran al mar a través del arroyo La Mata. El sector advierte que entre 80 y 100 familias podrían perder su fuente de ingresos. Reclaman estudios ambientales y medidas de remediación."
-  },
-  {
-    "fecha": "2026-12-08",
-    "titulo": "Merluza común, merluza negra y polaca: capturas máximas para 2027 ante distintos escenarios biológicos",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/merluza-comun-merluza-negra-y-polaca-capturas-maximas-para-2027-ante-distintos-escenarios-biologicos/",
-    "resumen": "Las evaluaciones del INIDEP reflejan una evolución favorable del efectivo sur de merluza común, mientras que al norte del paralelo 41° S se advierte una fuerte disminución de la biomasa y la necesidad de recomponer la población."
   },
   {
     "fecha": "2026-12-08",
@@ -824,33 +852,5 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/condenaron-a-directivos-de-conarpesa-por-contaminar-el-golfo-nuevo/",
     "resumen": "La Justicia de Puerto Madryn los encontró responsables del daño ambiental provocado por el vertido de efluentes pesqueros y les impuso tres años de prisión condicional, multas económicas y tareas de concientización ambiental."
-  },
-  {
-    "fecha": "2026-12-04",
-    "titulo": "La cuotificación del langostino llegó al CFP",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/la-cuotificacion-del-langostino-llego-al-cfp/",
-    "resumen": "La Autoridad de Aplicación presentó al CFP el historial de capturas por buque entre 2018 y 2026 y lo puso a revisión de los armadores, mientras Udipa, CAIPA y la representación de Buenos Aires solicitaron que se reúna la Comisión Asesora. La consejera bonaerense propuso un plan de trabajo que, a su criterio, debería cumplirse."
-  },
-  {
-    "fecha": "2026-12-04",
-    "titulo": "SUPA le respondió a Álvarez Castellano: Chubut no le debe obediencia a ningún empresario",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/supa-le-respondio-a-alvarez-castellano-chubut-no-le-debe-obediencia-a-ningun-empresario/",
-    "resumen": "Después de acatar la conciliación obligatoria en Rawson, el gremio de los estibadores salió al cruce del presidente de Conarpesa, rechazó que se atribuya la salida del conflicto y le recordó que el entendimiento que ahora cuestiona se alcanzó con intervención del gobernador Ignacio Torres. Además, pidió convocar a todo el sector a una nueva paritaria."
-  },
-  {
-    "fecha": "2026-12-04",
-    "titulo": "El CFP extendió a 2027 el permiso del palangrero que pesca merluza negra",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/el-cfp-extendio-a-2027-el-permiso-del-palangrero-que-pesca-merluza-negra/",
-    "resumen": "El Consejo resolvió por unanimidad que las capturas del “Argenova XIV” en el área compartida con Zona Común de Pesca no se descuenten de su cuota. Se apoyó en el INIDEP, que considera conveniente sumar palangreros para diversificar el esfuerzo hacia zonas alternativas al área de veda de juveniles y AMPs."
-  },
-  {
-    "fecha": "2026-12-04",
-    "titulo": "Cómo aplicará para la pesca el nuevo fondo indemnizatorio",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/como-aplicara-para-la-pesca-el-nuevo-fondo-indemnizatorio/",
-    "resumen": "El FAL ya comenzó a regir y también tiene alcance para la industria pesquera. Creado en el marco de la Reforma Laboral prevé aportes obligatorios para constituir reservas para afrontar determinadas indemnizaciones. No modifica los derechos de los trabajadores ni elimina la responsabilidad patronal."
   }
 ]
