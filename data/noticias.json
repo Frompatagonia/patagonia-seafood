@@ -1,27 +1,27 @@
 [
   {
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-22",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-22",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-22",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP LANZA SECA - 18:00 | BP DON RAIMUNDO - 23:45. Actualización: 21.DIC.2026 17:20HS."
+    "resumen": "Buques programados: BP SIEMPRE VIEJO PANCHO - 23:00. Actualización: 21.DIC.2026 21:53HS."
   },
   {
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-22",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
@@ -145,6 +145,13 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzJueXg2dlMtU194amFQZlE1T1FoOGMxTm9pb0hBZnA3U2tYTmgxU1RRWEJxSUFnSVR1SVR0WTdZb1VGVlZXZzRnT0R0QmFGRTZOUWo4b3psR1BZb09vcnp5bXhhYXRzdzFzVkhEUlZmRU1WLXVJMFVMMDBMbHEwdE9DTGpKQ2dJTHd2Z2VKZ0ZZVWZPSlBjV1FBU1g1VEpRSlNZalY2RUFUeThqSzdYaERva2xXWFMxRVlPRQ?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOZzJueXg2dlMtU194amFQZlE1T1FoOGMxTm9pb0hBZnA3U2tYTmgxU1RRWEJxSUFnSVR1SVR0WTdZb1VGVlZXZzRnT0R0QmFGRTZOUWo4b3psR1BZb09vcnp5bXhhYXRzdzFzVkhEUlZmRU1WLXVJMFVMMDBMbHEwdE9DTGpKQ2dJTHd2Z2VKZ0ZZVWZPSlBjV1FBU1g1VEpRSlNZalY2RUFUeThqSzdYaERva2xXWFMxRVlPRQ?oc=5\" target=\"_blank\">Soymás Foundation providing 25 mothers in Chile education in salmon farming through new program</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-21",
+    "titulo": "US Senate passes Save Our Shrimpers Act, sends to president for signature",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObUcxam5NVENUbkZFX2JRanpRVDI1cWdfb1k4enBKN1hhSHZEcnZia3NXb2IybzJyeGdzRVRJaVNrdVViSEpWeUZWUjhiSzBqZHdudVhVOUVnbTFLNERSdHVmN0ZDMzhrSGpQLVUyQlV6STc0V1VXeXBSNTNiWE5pNU1fVjFla19TRGFFNUVNcWJPclU2amk0R1c4VDYteTZPM0hoZGcxMmJaa1U?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxObUcxam5NVENUbkZFX2JRanpRVDI1cWdfb1k4enBKN1hhSHZEcnZia3NXb2IybzJyeGdzRVRJaVNrdVViSEpWeUZWUjhiSzBqZHdudVhVOUVnbTFLNERSdHVmN0ZDMzhrSGpQLVUyQlV6STc0V1VXeXBSNTNiWE5pNU1fVjFla19TRGFFNUVNcWJPclU2amk0R1c4VDYteTZPM0hoZGcxMmJaa1U?oc=5\" target=\"_blank\">US Senate passes Save Our Shrimpers Act, sends to president for signature</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-19",
@@ -649,13 +656,6 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFhfR0NQLWdKVEJ4OC1oei1hbVYxV3NYUjFfN01qOGpTMkt3WjFIeXo3ekNlZ1ZCVjdyYXdkbWs1UHdBV19UY29FRXdrZEItQUJVZnZUNkVxaEtIZFJXa2Ytak1UNkhQTUc4U29YVDlLbHZxRnJIVUhqX0VtT0pnc2RMTWtFRTVHY1lhYS00akpNMEY5bU5XVVJVYm8?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFhfR0NQLWdKVEJ4OC1oei1hbVYxV3NYUjFfN01qOGpTMkt3WjFIeXo3ekNlZ1ZCVjdyYXdkbWs1UHdBV19UY29FRXdrZEItQUJVZnZUNkVxaEtIZFJXa2Ytak1UNkhQTUc4U29YVDlLbHZxRnJIVUhqX0VtT0pnc2RMTWtFRTVHY1lhYS00akpNMEY5bU5XVVJVYm8?oc=5\" target=\"_blank\">Silver Bay Seafoods adds King Cove fuel facility to portfolio</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titulo": "EU, UK, Norway agree on North Sea fishing deal for 2027",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1Jkc2pkTmVsUFJoNEllUDdLUjU1NFhVUF9lazh0VlFqc1R6QTN1QUFzdjlrLWdMMEExdGg0d19XRVN3eVAyTEFicXQxYVVUTk5sRzRuOGFhTHJjdlhvTzVJeEd2SzREYVlTM1FUS3lKYzlfYUszRDBrZk9kSDltXzE0cDU2QWxWdVA4Qm1RZENjZw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxQR1Jkc2pkTmVsUFJoNEllUDdLUjU1NFhVUF9lazh0VlFqc1R6QTN1QUFzdjlrLWdMMEExdGg0d19XRVN3eVAyTEFicXQxYVVUTk5sRzRuOGFhTHJjdlhvTzVJeEd2SzREYVlTM1FUS3lKYzlfYUszRDBrZk9kSDltXzE0cDU2QWxWdVA4Qm1RZENjZw?oc=5\" target=\"_blank\">EU, UK, Norway agree on North Sea fishing deal for 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-13",
