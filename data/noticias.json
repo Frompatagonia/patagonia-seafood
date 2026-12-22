@@ -18,7 +18,7 @@
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP SIEMPRE VIEJO PANCHO - 23:00. Actualización: 21.DIC.2026 21:53HS."
+    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS - 00:00. Actualización: 22.DIC.2026 12:03HS."
   },
   {
     "fecha": "2026-12-22",
@@ -26,6 +26,83 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Conarpesa cierra 2026 con el mejor año productivo de su historia, según Álvarez Castellano",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/conarpesa-cierra-2026-con-el-mejor-ano-productivo-de-su-historia-segun-alvarez-castellano/",
+    "resumen": "La compañía registró capturas de hasta 360 toneladas de langostino en una jornada y mantiene 1.300 trabajadores en sus plantas. Su presidente destacó la modernización industrial y respaldó la nueva ley de Chubut para sostener el empleo fuera de temporada."
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Diputados debate la apertura del cabotaje a buques extranjeros. Gremios marítimos se movilizan al Congreso",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/diputados-debate-la-apertura-del-cabotaje-a-buques-extranjeros-gremios-maritimos-se-movilizan-al-congreso/",
+    "resumen": "La reforma de la Marina Mercante modifica las condiciones de contratación de las tripulaciones y la competencia entre armadores. La pesca conservaría la reserva de bandera, aunque quedaría excluida de los nuevos beneficios impositivos sobre Ganancias y combustibles. Los sindicatos convocaron a una concentración para las 14."
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Escape de amoníaco en una pesquera del puerto de Mar del Plata",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/escape-de-amoniaco-en-una-pesquera-del-puerto-de-mar-del-plata/",
+    "resumen": "Dos operarios de la sala de máquinas debieron recibir asistencia médica. El operativo se extendió durante tres horas y permitió detectar una segunda pérdida en las instalaciones frigoríficas. Defensa Civil confirmó que no fue necesario evacuar a los vecinos del sector."
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Argentina abrió el mercado de Egipto con 18 toneladas de mejillones de cultivo",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/argentina-abrio-el-mercado-de-egipto-con-18-toneladas-de-mejillones-de-cultivo/",
+    "resumen": "La apertura comercial coincide con las gestiones que impulsa el secretario de Comercio Internacional de Tierra del Fuego, Ariel Castiglione, para posicionar la producción acuícola del Canal Beagle en el norte de África y Medio Oriente."
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El Niño en el Pacífico: ¿una oportunidad para el calamar argentino?",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/el-nino-en-el-pacifico-una-oportunidad-para-el-calamar-argentino/",
+    "resumen": "El calentamiento del mar peruano amenaza la disponibilidad de calamar gigante y podría modificar el abastecimiento mundial de cefalópodos. Si las capturas disminuyen, parte de la demanda podría trasladarse al Illex argentino y favorecer sus precios. Los antecedentes respaldan esa posibilidad, aunque el mercado todavía no anticipa una suba sostenida."
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "La flota española pide reglas igualitarias para operar en el Atlántico Sur",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/la-flota-espanola-pide-reglas-igualitarias-para-operar-en-el-atlantico-sur/",
+    "resumen": "El reclamo de armadores españoles por exigencias equivalentes entre flotas abre una discusión que interesa a la Argentina. La cooperación pesquera debe contemplar también la protección de los recursos sedentarios de su plataforma continental, sin confundir esos derechos con el control de toda la pesca en alta mar."
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "El puerto y la pesca como reflejo de la crisis",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/el-puerto-y-la-pesca-como-reflejo-de-la-crisis/",
+    "resumen": "En Mar del Plata la CGT Regional realizó una asamblea general en el marco de la jornada de protesta nacional de cuatro horas en todo el país. Participaron sindicatos y trabajadores vinculados con la actividad marítima."
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Santa Cruz incrementó un 36% los desembarques pesqueros en 2026",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/santa-cruz-incremento-un-36-los-desembarques-pesqueros-en-2026/",
+    "resumen": "Los puertos santacruceños consolidan la recuperación del movimiento portuario con 128.329 toneladas acumuladas entre el 1 de enero y el 15 de diciembre de 2026. Caleta Olivia registró 44.739 toneladas y Puerto Deseado llegó a 83.589 toneladas."
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Tsar Nicoulai rolls out new Fish ‘N Chips product in time for holiday sales push",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRnNZaHdSWWpDWjA4OGRxSG9yYklKNUxEcWtkWTZiVVJlcFR1WG11M1RjZThiS2pxbzNsNV80U00wMlRTU1Q0ZHdOT09sNlFoMlR3Wm9aME9kdFVIMXVVQzZCNUJ0UEUwNVNnZzdmT0xtTXhGNUh1RXMta28zalZxYTdjWi1zN1dvbUhBaXYwell0TTc4SGhzN2J2M2NxVWdMU2E3T08ycl9CX0lpUDgxX25TaV8wQzQ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQRnNZaHdSWWpDWjA4OGRxSG9yYklKNUxEcWtkWTZiVVJlcFR1WG11M1RjZThiS2pxbzNsNV80U00wMlRTU1Q0ZHdOT09sNlFoMlR3Wm9aME9kdFVIMXVVQzZCNUJ0UEUwNVNnZzdmT0xtTXhGNUh1RXMta28zalZxYTdjWi1zN1dvbUhBaXYwell0TTc4SGhzN2J2M2NxVWdMU2E3T08ycl9CX0lpUDgxX25TaV8wQzQ?oc=5\" target=\"_blank\">Tsar Nicoulai rolls out new Fish ‘N Chips product in time for holiday sales push</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "England Environment Agency publishes 10-year plan for replenishing wild Atlantic salmon stocks",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmpJUEl3UDh4VWJoMEpwU1hKbklXZ2tWRGhNVHFpVk9RVXZKbzIySk9uU3JKQTZnV0Z6SENNX2M0c3dYbWpBY1k0UXpFSWNzSTF3MDFCTjZJd3BqT1EyaWNjcENVejhsV3ZTOHlYYkMzeW9rUUdYMzVId2V0ZTB5LW1ZOXd4SklLckVKZmk0OXBrZWpBR1hKQ3E1alBnUnFBWVBrOEZYOXh2TDFFazFyTVdmZ2wwVmFXbzBBN2NWcXc?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVmpJUEl3UDh4VWJoMEpwU1hKbklXZ2tWRGhNVHFpVk9RVXZKbzIySk9uU3JKQTZnV0Z6SENNX2M0c3dYbWpBY1k0UXpFSWNzSTF3MDFCTjZJd3BqT1EyaWNjcENVejhsV3ZTOHlYYkMzeW9rUUdYMzVId2V0ZTB5LW1ZOXd4SklLckVKZmk0OXBrZWpBR1hKQ3E1alBnUnFBWVBrOEZYOXh2TDFFazFyTVdmZ2wwVmFXbzBBN2NWcXc?oc=5\" target=\"_blank\">England Environment Agency publishes 10-year plan for replenishing wild Atlantic salmon stocks</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-22",
+    "titulo": "Lobster buyers say market, not conspiracy, to blame for pricing",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWWgwYVBjSnZIQ0lRRk1sdUtnaG9ZT2hsVmV1MUNCeUctb1RZbzVwYW51Qm5YZi1qcUtYOEhPVmlmN0duUXItSThsU3dmMEZIX0U5X1pNZnpMUzVvWjZGbFZndXV0WU5Ed0lqd1VpcWZNaFZwckxBQW1QcU1oV2NSb1BSOUJic0xVX244TDR3Y21vWFdqTTFFTUJVOEdBZGpWS1NrbWQ4bkpkTF9T?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxQWWgwYVBjSnZIQ0lRRk1sdUtnaG9ZT2hsVmV1MUNCeUctb1RZbzVwYW51Qm5YZi1qcUtYOEhPVmlmN0duUXItSThsU3dmMEZIX0U5X1pNZnpMUzVvWjZGbFZndXV0WU5Ed0lqd1VpcWZNaFZwckxBQW1QcU1oV2NSb1BSOUJic0xVX244TDR3Y21vWFdqTTFFTUJVOEdBZGpWS1NrbWQ4bkpkTF9T?oc=5\" target=\"_blank\">Lobster buyers say market, not conspiracy, to blame for pricing</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-21",
@@ -637,27 +714,6 @@
     "resumen": "Funcionaba a pocos metros de la zona portuaria y fue cerrada preventivamente tras una inspección que detectó graves deficiencias sanitarias, presencia de plagas y falta de documentación. El procedimiento vuelve a exponer el circuito informal de langostino que se mueve alrededor de la zafra provincial."
   },
   {
-    "fecha": "2026-12-14",
-    "titulo": "Coalition of nonprofits seeks to block Kroger-Giant Eagle merger",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWS1pYkVLNWNSRGtmTDhHSnU2VGN6QVV4LXN3N2t2VGVwMXE5UV9uUXZlN3FxNFVrVzcyc2w4S19na3IxcTFvM1JsTXNma09fOTJ1bzhoMTY3YkZ2cVZXUnQ0X19NV3prTFNRbnRjYXBvNGRWNU5vU04ycFNxUUxNakdFbldCSV9VOGtUSkVsdWxVM0ZXXzRTWFhR?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQWS1pYkVLNWNSRGtmTDhHSnU2VGN6QVV4LXN3N2t2VGVwMXE5UV9uUXZlN3FxNFVrVzcyc2w4S19na3IxcTFvM1JsTXNma09fOTJ1bzhoMTY3YkZ2cVZXUnQ0X19NV3prTFNRbnRjYXBvNGRWNU5vU04ycFNxUUxNakdFbldCSV9VOGtUSkVsdWxVM0ZXXzRTWFhR?oc=5\" target=\"_blank\">Coalition of nonprofits seeks to block Kroger-Giant Eagle merger</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titulo": "US Congress averts government shutdown; House passes Farm Bill",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUc4ZzRhelVyS25ZLXBEcHpTT3lPN1M2aU1JY1ZSOXpnLXQ1dUtHaFZUSHU4QVJyaXduWWRWS2E5Qjk0cko1LVBkWVBnYjlnRzFMdjloRmo3TGljQnQwTGRKT1duampiYXZ1dXZqSThVMGhCVEo0c2pwcFcwSzdLcW1DTndKS2NWelk1VGRCUHljSGJydHU0Vlh0bXo?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxQOUc4ZzRhelVyS25ZLXBEcHpTT3lPN1M2aU1JY1ZSOXpnLXQ1dUtHaFZUSHU4QVJyaXduWWRWS2E5Qjk0cko1LVBkWVBnYjlnRzFMdjloRmo3TGljQnQwTGRKT1duampiYXZ1dXZqSThVMGhCVEo0c2pwcFcwSzdLcW1DTndKS2NWelk1VGRCUHljSGJydHU0Vlh0bXo?oc=5\" target=\"_blank\">US Congress averts government shutdown; House passes Farm Bill</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-14",
-    "titulo": "Silver Bay Seafoods adds King Cove fuel facility to portfolio",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFhfR0NQLWdKVEJ4OC1oei1hbVYxV3NYUjFfN01qOGpTMkt3WjFIeXo3ekNlZ1ZCVjdyYXdkbWs1UHdBV19UY29FRXdrZEItQUJVZnZUNkVxaEtIZFJXa2Ytak1UNkhQTUc4U29YVDlLbHZxRnJIVUhqX0VtT0pnc2RMTWtFRTVHY1lhYS00akpNMEY5bU5XVVJVYm8?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFhfR0NQLWdKVEJ4OC1oei1hbVYxV3NYUjFfN01qOGpTMkt3WjFIeXo3ekNlZ1ZCVjdyYXdkbWs1UHdBV19UY29FRXdrZEItQUJVZnZUNkVxaEtIZFJXa2Ytak1UNkhQTUc4U29YVDlLbHZxRnJIVUhqX0VtT0pnc2RMTWtFRTVHY1lhYS00akpNMEY5bU5XVVJVYm8?oc=5\" target=\"_blank\">Silver Bay Seafoods adds King Cove fuel facility to portfolio</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
     "fecha": "2026-12-13",
     "titulo": "Dos empresas concentrarán casi la mitad de las licencias de calamar en Malvinas",
     "fuente": "Pescare",
@@ -708,20 +764,6 @@
   },
   {
     "fecha": "2026-12-11",
-    "titulo": "Chubut quedó sin quórum y postergó el proyecto de empleo pesquero",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/chubut-quedo-sin-quorum-y-postergo-el-proyecto-de-empleo-pesquero/",
-    "resumen": "Tras más de cuatro horas de sesión, apenas 13 diputados permanecían en sus bancas. Las diferencias políticas por el incendio en PECOM precedieron al cierre de una jornada que dejó pendientes el régimen de capacitación para la industria pesquera y el Presupuesto 2027."
-  },
-  {
-    "fecha": "2026-12-11",
-    "titulo": "El INIDEP estudia los recursos pesqueros en la Zona Común de Pesca con Uruguay en el contexto de El Niño",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/el-inidep-estudia-los-recursos-pesqueros-en-la-zona-comun-de-pesca-con-uruguay-en-el-contexto-de-el-nino/",
-    "resumen": "El Víctor Angelescu desarrolla una campaña de 20 días para evaluar la abundancia de especies costeras y de plataforma, identificar concentraciones reproductivas y localizar áreas de desove."
-  },
-  {
-    "fecha": "2026-12-11",
     "titulo": "Ceremonia de graduación para los obreros de planta",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/ceremonia-de-graduacion-para-los-obreros-de-planta/",
@@ -740,20 +782,6 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/piden-la-emergencia-ambiental-costera-por-dos-anos-para-comodoro-rivadavia/",
     "resumen": "La iniciativa contempla medidas de saneamiento, monitoreo y control de los focos contaminantes, tras el derrame de PECOM. Los pescadores artesanales, siendo uno de los sectores más afectados, formalizaron una denuncia penal colectiva ante la Justicia Federal."
-  },
-  {
-    "fecha": "2026-12-10",
-    "titulo": "Tierra del Fuego: solicitan explicaciones por la cuotificación de centolla",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/tierra-del-fuego-solicitan-explicaciones-por-la-cuotificacion-de-centolla/",
-    "resumen": "Un proyecto legislativo solicita conocer los fundamentos del voto provincial ante el Consejo Federal Pesquero y el impacto del nuevo régimen sobre los recursos fueguinos. Una sola embarcación recibió una asignación inicial del 75,94% de la captura máxima permisible de la Zona S IV."
-  },
-  {
-    "fecha": "2026-12-10",
-    "titulo": "Harineras: por qué los grandes puertos las necesitan y cómo controlan sus emisiones",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/harineras-por-que-los-grandes-puertos-las-necesitan-y-como-controlan-sus-emisiones/",
-    "resumen": "Con más de 200.000 toneladas anuales de restos de fileteado en Mar del Plata (UNMDP), su rápido procesamiento en harina y aceite —recomendado por la FAO— impulsa la economía circular y el aprovechamiento de nutrientes."
   },
   {
     "fecha": "2026-12-10",
@@ -824,33 +852,5 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/chubut-las-camaras-y-el-stia-impulsan-un-sistema-de-tercerizacion-para-la-contratacion-en-pesqueras/",
     "resumen": "El proyecto, que la Legislatura tratará este jueves, prevé capacitar a aspirantes de la bolsa de trabajo del STIA y crear empresas a las que las plantas podrán contratar para abastecerse de mano de obra sin tomarla en relación de dependencia."
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Madryn reportó descargas pesqueras por 193.713 toneladas en 11 meses",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/madryn-reporto-descargas-pesqueras-por-193-713-toneladas-en-11-meses/",
-    "resumen": "El langostino de aguas nacionales es la principal especie desembarcada en ese puerto chubutense en lo que va de 2026, con 85.879,2 toneladas. Esa cifra equivale al 44,3 % de todo lo descargado en la terminal y al 45,3 % del langostino desembarcado en el país que llega a 189.543 toneladas."
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "El CFP fijó las capturas máximas para 2027",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/el-cfp-fijo-las-capturas-maximas-para-2027/",
-    "resumen": "A partir de las recomendaciones del INIDEP, el Consejo aprobó 370.000 toneladas para el stock sur de merluza común. El efectivo norte, con la biomasa reproductiva por debajo de los puntos de referencia, tendrá un límite de 23.000 toneladas, y el abadejo sigue en niveles críticos."
-  },
-  {
-    "fecha": "2026-12-07",
-    "titulo": "Más de 100 mil dólares costará reflotar el Mellino I",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/mas-de-100-mil-dolares-costara-reflotar-el-mellino-i/",
-    "resumen": "ABH Pesquera, la armadora del buque fresquero que se hundió hace una semana en el muelle 2 del puerto de Mar del Plata, presenta por estas horas el plan de reflotamiento ante la Prefectura. “El barco estaba sano. Intentaron robar algo y salió mal” dijo su armador, Pedro Baldino."
-  },
-  {
-    "fecha": "2026-12-04",
-    "titulo": "Condenaron a directivos de Conarpesa por contaminar el Golfo Nuevo",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/condenaron-a-directivos-de-conarpesa-por-contaminar-el-golfo-nuevo/",
-    "resumen": "La Justicia de Puerto Madryn los encontró responsables del daño ambiental provocado por el vertido de efluentes pesqueros y les impuso tres años de prisión condicional, multas económicas y tareas de concientización ambiental."
   }
 ]
