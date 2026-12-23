@@ -1,31 +1,87 @@
 [
   {
-    "fecha": "2026-12-22",
+    "fecha": "2026-12-23",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-22",
+    "fecha": "2026-12-23",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-12-22",
+    "fecha": "2026-12-23",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS - 00:00. Actualización: 22.DIC.2026 23:13HS."
+    "resumen": "Buques programados: BP MISS TIDE - 15:30. Actualización: 23.DIC.2026 06:13HS."
   },
   {
-    "fecha": "2026-12-22",
+    "fecha": "2026-12-23",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
-    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / Zona Común de Pesca\"> / Zona Común de Pesca\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada.webp 1260w\" /> / Zona Común de Pesca / Zona Común de Pesca\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada.webp 1260w\" />."
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Reducen en 20.000 toneladas la captura permisible de merluza en la Zona Común de Pesca",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/reducen-en-20-000-toneladas-la-captura-permisible-de-merluza-en-la-zona-comun-de-pesca/",
+    "resumen": "Argentina y Uruguay redujeron de 55.000 a 35.000 toneladas el límite anual de captura para 2027 ante los bajos niveles de abundancia del recurso. Además, establecieron una zona de veda durante el primer trimestre del año."
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Comodoro Rivadavia reactivó su astillero tras más de 20 años de inactividad",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/comodoro-rivadavia-reactivo-su-astillero-tras-mas-de-20-anos-de-inactividad/",
+    "resumen": "Con una inversión superior a los 15 millones de dólares, Patagonia Naval recuperó su capacidad para atender a la flota pesquera. El proyecto contempla la generación de más de 300 puestos de trabajo y la reparación de hasta cinco buques en simultáneo."
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "La pesca exportó por 2.192 millones de dólares hasta noviembre",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/la-pesca-exporto-por-2-192-millones-de-dolares-hasta-noviembre/",
+    "resumen": "Las ventas crecieron un 13,1% y sumaron 524.000 toneladas, los valores más altos para un enero-noviembre en la serie 2021-2026. El langostino entero explicó tres de cada cuatro dólares de la suba; el calamar illex, muy concentrado en China, cayó un 10,4%."
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Extensión del acuerdo paritario y prórroga por el nuevo convenio",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/extension-del-acuerdo-paritario-y-prorroga-por-el-nuevo-convenio/",
+    "resumen": "El SIMAPE firmó con cámaras armadoras del fresco la extensión del reajuste salarial por IPC y 70% como suma no remunerativa hasta febrero de 2027 mientras pidieron extender la vigencia del actual convenio hasta dicha fecha. SICONARA quiere discutir."
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "US Congress authorizes FDA to destroy seafood denied port entry",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3R3R3RHVFdXV2NCSk9CcG9HdnE1OWR2RW01NWFqQmhOWGt0UThsWWw5U0tUN25Ob19CTzlyNHdQQTc1T0g0X1lEcFp4TmQxZjVpMTM5RXpRSGh0SUVxOXlDekxXSVVWcnFQUTNYWVNUQk5Qa1RXaUNRdm4zcTRCT3VzX08wU0tPcTBHTmdnSW5va09uRHI2a1Q5Nk54ZTQ?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3R3R3RHVFdXV2NCSk9CcG9HdnE1OWR2RW01NWFqQmhOWGt0UThsWWw5U0tUN25Ob19CTzlyNHdQQTc1T0g0X1lEcFp4TmQxZjVpMTM5RXpRSGh0SUVxOXlDekxXSVVWcnFQUTNYWVNUQk5Qa1RXaUNRdm4zcTRCT3VzX08wU0tPcTBHTmdnSW5va09uRHI2a1Q5Nk54ZTQ?oc=5\" target=\"_blank\">US Congress authorizes FDA to destroy seafood denied port entry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Indonesia reportedly planning to draft regulations to ban all shrimp imports",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdklianpyQmd3eWNiVnRPRFdOZDlsUnI1NTUyQzhsOG91bFZONUVvV1NiWW1SdHJ1UGVQOXdrNElMbzFCaW1wZ28xaW01YXNmY2VXU3hVUk81Yzctb0lncEtHdzY1djctR25UVE5TNUJTSXlHQ1lQX1ZyRW10Y0trNlNwd1gwRFRUY3RfblVEb1loMlBWaVp1WFl6WGJ3NmVxTXBmS3h5WUlzWlFfaURUNw?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNdklianpyQmd3eWNiVnRPRFdOZDlsUnI1NTUyQzhsOG91bFZONUVvV1NiWW1SdHJ1UGVQOXdrNElMbzFCaW1wZ28xaW01YXNmY2VXU3hVUk81Yzctb0lncEtHdzY1djctR25UVE5TNUJTSXlHQ1lQX1ZyRW10Y0trNlNwd1gwRFRUY3RfblVEb1loMlBWaVp1WFl6WGJ3NmVxTXBmS3h5WUlzWlFfaURUNw?oc=5\" target=\"_blank\">Indonesia reportedly planning to draft regulations to ban all shrimp imports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "Proximar completes its restructure following financial issues",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekZ0SlhYS0FUQ1AxTGV6ZVJrcDlBaDI5OXB5VVlSTXdsM190aUVSTGJIWGYzaWZMbjdLTnk0VlpsemJrUTdxa1Z2UE8zelNmdGVjd3JuNDU2Rlg0bXJpNTZhU1ZqXy1JZ1dxU0JETDRDRVZvM1ZuLWd3d2VzVkVoTHpDaUxZMUs4dWswVVI5aUVxMm9jeFIxQ3J5RlI?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPekZ0SlhYS0FUQ1AxTGV6ZVJrcDlBaDI5OXB5VVlSTXdsM190aUVSTGJIWGYzaWZMbjdLTnk0VlpsemJrUTdxa1Z2UE8zelNmdGVjd3JuNDU2Rlg0bXJpNTZhU1ZqXy1JZ1dxU0JETDRDRVZvM1ZuLWd3d2VzVkVoTHpDaUxZMUs4dWswVVI5aUVxMm9jeFIxQ3J5RlI?oc=5\" target=\"_blank\">Proximar completes its restructure following financial issues</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-23",
+    "titulo": "EU, UK secure billions in fishing opportunities via 2027 bilateral deal",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHpUR1NuV0JaZWhhNi12YndzNExITXhuV01vcHRKcEROZkpWVVlyLWRDc0NFdjhMTUlpZi1kdFh4VXBrSzZLLXFvaTUtVFVpUHBGUnhHWDhETjBKWDFyN3dZZUIzY25pOTctZVFRN05PbzVCcHNxOC1WbHZsdkxXejBQOGdCZmI4SlNYQWhpX2txSUM3ZEJMU3lqaFc4V2pWQ3FTRWVnVWs?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHpUR1NuV0JaZWhhNi12YndzNExITXhuV01vcHRKcEROZkpWVVlyLWRDc0NFdjhMTUlpZi1kdFh4VXBrSzZLLXFvaTUtVFVpUHBGUnhHWDhETjBKWDFyN3dZZUIzY25pOTctZVFRN05PbzVCcHNxOC1WbHZsdkxXejBQOGdCZmI4SlNYQWhpX2txSUM3ZEJMU3lqaFc4V2pWQ3FTRWVnVWs?oc=5\" target=\"_blank\">EU, UK secure billions in fishing opportunities via 2027 bilateral deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-22",
@@ -588,34 +644,6 @@
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxQVnRvUjZFQjZEMDlqUVJyLU9iV2x5S0RLRHYtZWdMWXlGb1Fxa1E2ZDF4WDdONHdpc3NxV2tveGNsS1VzRklXOXpOMWxBRXBUdlpkbjIzRUlXWjlHTWFVd21UcS10cnhzQUN6ZXktTTZJQ1NXMzZseU5SamxPVm1QMUc1azgxMk5Yc211RzljLUw2T2hVLTlpS1BaTVZGZw?oc=5\" target=\"_blank\">Op-ed: Clean water is the first link in the American food chain</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
-    "fecha": "2026-12-16",
-    "titulo": "Nordic Aqua hires Wilfred Nymoen as new processing manager at Chinese RAS facility; The Kingfish Company taps new CFO",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTGIxZ0xqaWtSNGFOZy13dUx4SlhOVm83UmFySjVLaFJBdFFUM2FDQmNZVlVBU21XemxpOEVNOEdfVFNqaHQ4RFBiRnJfZS1RUkZQNHdWa01fU1RwN3RrWDRmdmNlZm52UVl6U3pIa1Z5cE5XNXRiQVFVVHU5QU9RcWVTazZCOGhOaG9VeWxIN0c2Qlp6V1lDZE1tTTF3LUVXZUhrQ1owRWRpOFc2dFNuRUdnNmx3akh0bWtPemZMVVg2UFdtd3c?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPTGIxZ0xqaWtSNGFOZy13dUx4SlhOVm83UmFySjVLaFJBdFFUM2FDQmNZVlVBU21XemxpOEVNOEdfVFNqaHQ4RFBiRnJfZS1RUkZQNHdWa01fU1RwN3RrWDRmdmNlZm52UVl6U3pIa1Z5cE5XNXRiQVFVVHU5QU9RcWVTazZCOGhOaG9VeWxIN0c2Qlp6V1lDZE1tTTF3LUVXZUhrQ1owRWRpOFc2dFNuRUdnNmx3akh0bWtPemZMVVg2UFdtd3c?oc=5\" target=\"_blank\">Nordic Aqua hires Wilfred Nymoen as new processing manager at Chinese RAS facility; The Kingfish Company taps new CFO</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-16",
-    "titulo": "Nearly 26,000 public comments submitted on Trump’s plan to reopen commercial fishing in Pacific Islands monument",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSnRpSWhwamxZa29feEpJdUZldmZQRVhfd3ZLUjhfQjkzUW1Sc0l6UGdDV2U5NFlaam9lR1dmNlBmV1lzNFZ2RVM2elJ2MVF6eGk3MXhCdEN2a21MOGtzVXg3OFRHVnVRekRhc1pqdkswSWI5b1pNTXlfeEJPMVVsNXdVU2xYaUF1U2VUcnI3WFdLWEo5bFZnQ1lxTFBQNG5LbHRKeDRRcFlteFRMU3NMZmRERGpWRUJKbXVNSkRjMmFWM3k5NjZPTUNtWnhNbVpsZUVqOEw5TFA0c1BQOE5tYQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSnRpSWhwamxZa29feEpJdUZldmZQRVhfd3ZLUjhfQjkzUW1Sc0l6UGdDV2U5NFlaam9lR1dmNlBmV1lzNFZ2RVM2elJ2MVF6eGk3MXhCdEN2a21MOGtzVXg3OFRHVnVRekRhc1pqdkswSWI5b1pNTXlfeEJPMVVsNXdVU2xYaUF1U2VUcnI3WFdLWEo5bFZnQ1lxTFBQNG5LbHRKeDRRcFlteFRMU3NMZmRERGpWRUJKbXVNSkRjMmFWM3k5NjZPTUNtWnhNbVpsZUVqOEw5TFA0c1BQOE5tYQ?oc=5\" target=\"_blank\">Nearly 26,000 public comments submitted on Trump’s plan to reopen commercial fishing in Pacific Islands monument</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-16",
-    "titulo": "Amid flat lobster prices, NEFSA, Canadian stakeholders both call for investigations into buyer consolidation",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbkYtZUI3dzdwc0VaUG1Xb1IwekhUeVJKNGVIeU9zMGdHcF9xcjE0MFBlMk84OWc4a1ExSWx6dllmeDJhak4yNlVuMTUwZEdQbDRxampncERDOW1jNi1GdGdNSHFNSHljZEl6aUJXV1A3b2xOOE5pVGloa281enZsbUdZaVA4RTBtMk1XcTg5NUE1SmZkYzd6emdtZ0RSWlliSzlrRGN5WEt1UFFaS2ZQbi1TOFBtQW5SQUF5QUlvYw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQbkYtZUI3dzdwc0VaUG1Xb1IwekhUeVJKNGVIeU9zMGdHcF9xcjE0MFBlMk84OWc4a1ExSWx6dllmeDJhak4yNlVuMTUwZEdQbDRxampncERDOW1jNi1GdGdNSHFNSHljZEl6aUJXV1A3b2xOOE5pVGloa281enZsbUdZaVA4RTBtMk1XcTg5NUE1SmZkYzd6emdtZ0RSWlliSzlrRGN5WEt1UFFaS2ZQbi1TOFBtQW5SQUF5QUlvYw?oc=5\" target=\"_blank\">Amid flat lobster prices, NEFSA, Canadian stakeholders both call for investigations into buyer consolidation</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-16",
-    "titulo": "AquaChile’s parent company reaches USD 540 million share purchase agreement to acquire Salmones Blumar",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemtBd0I1TVAwNk96YWlRLXM2Q2lSSzJJdFNEN2dQLXoxbzNocnF2OFFfZVhSVmxxbzhIb3Q4RnNXVUlrOWNJa0NnXzd3RkdjZjhpdURHOFlZSGFONDRxUGI1NW9ueDRSWWkyOFl0cm8tcmUtZ3ZQV1VLVVVmVVh5OHNFWUlnbVY3T3ZzNmlRYTZvdGhucjFEUEpfak91MWZwYXZjY3F6bldPOEkwWnprRXNTVHcxb2tFVmhQT3J0dHF2UWUyQllmUlVOamtrWVJ4UnhN?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOemtBd0I1TVAwNk96YWlRLXM2Q2lSSzJJdFNEN2dQLXoxbzNocnF2OFFfZVhSVmxxbzhIb3Q4RnNXVUlrOWNJa0NnXzd3RkdjZjhpdURHOFlZSGFONDRxUGI1NW9ueDRSWWkyOFl0cm8tcmUtZ3ZQV1VLVVVmVVh5OHNFWUlnbVY3T3ZzNmlRYTZvdGhucjFEUEpfak91MWZwYXZjY3F6bldPOEkwWnprRXNTVHcxb2tFVmhQT3J0dHF2UWUyQllmUlVOamtrWVJ4UnhN?oc=5\" target=\"_blank\">AquaChile’s parent company reaches USD 540 million share purchase agreement to acquire Salmones Blumar</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
     "fecha": "2026-12-15",
     "titulo": "El complejo pesquero argentino se ubica sexto en las exportaciones agroindustriales a Oriente",
     "fuente": "Pescare",
@@ -750,20 +778,6 @@
   },
   {
     "fecha": "2026-12-11",
-    "titulo": "Murió Giuseppe Salerno, el acordeón que hizo historia en el puerto de Mar del Plata",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/murio-giuseppe-salerno-el-acordeon-que-hizo-historia-en-el-puerto-de-mar-del-plata/",
-    "resumen": "Durante medio siglo, sus canciones napolitanas acompañaron a los pescadores que remendaban sus redes en la banquina histórica. Inmigrante italiano, músico y hombre de mar, falleció a los 76 años, dejando un entrañable legado en la memoria de la comunidad portuaria marplatense."
-  },
-  {
-    "fecha": "2026-12-11",
-    "titulo": "Rawson superó las 21.000 toneladas de langostino desde noviembre",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/rawson-supero-las-21-000-toneladas-de-langostino-desde-noviembre/",
-    "resumen": "Los desembarques alcanzaron las 21.212,5 toneladas al 8 de diciembre y sostienen el abastecimiento del complejo industrial pesquero de Chubut. El movimiento portuario se inscribe en un proceso de ordenamiento, desarrollo productivo y orientación exportadora que la provincia viene consolidando desde hace años."
-  },
-  {
-    "fecha": "2026-12-11",
     "titulo": "Ceremonia de graduación para los obreros de planta",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/ceremonia-de-graduacion-para-los-obreros-de-planta/",
@@ -838,19 +852,5 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/la-pesca-facturo-un-166-mas-que-en-2025/",
     "resumen": "Entre enero y octubre el sector superó los 2.000 millones de dólares, con 510.775 toneladas exportadas. El langostino entero encabezó los productos vendidos al exterior y España, los destinos. La suba de precios marcó la diferencia, siendo el illex el único con caída de precios."
-  },
-  {
-    "fecha": "2026-12-08",
-    "titulo": "El CFP aprobó los Puntos Biológicos de Referencia del calamar",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/el-cfp-aprobo-los-puntos-biologicos-de-referencia-del-calamar/",
-    "resumen": "Fue en base al informe técnico del INIDEP en que se propusieron puntos de referencia y reglas de control de captura para los stoscks Desovante de Verano, Sudpatagónico y Bonaerense Norpatagónico. La temporada arranca el 8 de enero."
-  },
-  {
-    "fecha": "2026-12-08",
-    "titulo": "Chubut, las cámaras y el STIA impulsan un sistema de tercerización para la contratación en pesqueras",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/chubut-las-camaras-y-el-stia-impulsan-un-sistema-de-tercerizacion-para-la-contratacion-en-pesqueras/",
-    "resumen": "El proyecto, que la Legislatura tratará este jueves, prevé capacitar a aspirantes de la bolsa de trabajo del STIA y crear empresas a las que las plantas podrán contratar para abastecerse de mano de obra sin tomarla en relación de dependencia."
   }
 ]
