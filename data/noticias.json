@@ -1,5 +1,47 @@
 [
   {
+    "fecha": "2026-12-24",
+    "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
+    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 23.DIC.2026 23:22HS."
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "Buques Operando en ZEE Argentina",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/buques-operando/",
+    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / Zona Común de Pesca\"> / Zona Común de Pesca\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada.webp 1260w\" /> / Zona Común de Pesca / Zona Común de Pesca\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada.webp 1260w\" />."
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "La merluza de cola sigue sobreexplotada y su biomasa cayó casi un 80% desde 2000",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/la-merluza-de-cola-sigue-sobreexplotada-y-su-biomasa-cayo-casi-un-80-desde-2000/",
+    "resumen": "La última evaluación del INIDEP ubica a la biomasa reproductiva a solo dos puntos porcentuales del límite de seguridad biológica. La mortalidad por pesca alcanzó el mínimo de los últimos 41 años. Para 2027, el CFP elevó la captura máxima permisible a 16.000 toneladas."
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "El SIMAPE y las cámaras pesqueras prorrogaron el acuerdo de crisis de la flota fresquera hasta febrero",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/el-simape-y-las-camaras-pesqueras-prorrogaron-el-acuerdo-de-crisis-de-la-flota-fresquera-hasta-febrero/",
+    "resumen": "Mantendrán el 70% del salario con carácter no remunerativo y la actualización mensual por inflación. Las empresas deberán asumir compromisos de preservación del empleo. En paralelo, solicitaron extender hasta el 31 de marzo la negociación del nuevo convenio colectivo de trabajo."
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "Jueza Testino: “Es muy fácil echarle la culpa de las conductas propias a otros”",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/jueza-testino-es-muy-facil-echarle-la-culpa-de-las-conductas-propias-a-otros/",
+    "resumen": "Tras el archivo de la denuncia en su contra, la jueza de Rawson defendió la interdicción del buque J. Barreiro, cuestionó cómo Agropez liquida los aguinaldos y aseguró que solo paga cuando le inmovilizan los barcos. También respondió a las graves acusaciones de Fernando Álvarez Castellano."
+  },
+  {
+    "fecha": "2026-12-24",
+    "titulo": "En maratónica sesión, Diputados convirtió en ley la reforma del cabotaje",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/en-maratonica-sesion-diputados-convirtio-en-ley-la-reforma-del-cabotaje/",
+    "resumen": "La Cámara baja aprobó el nuevo Régimen de Cabotaje, Marina Mercante y Admisión Temporaria por 137 votos afirmativos, 102 negativos y dos abstenciones. La iniciativa habilita a embarcaciones de bandera extranjera a transportar cargas entre puertos argentinos."
+  },
+  {
     "fecha": "2026-12-23",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
@@ -12,20 +54,6 @@
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 23.DIC.2026 21:13HS."
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "Buques Operando en ZEE Argentina",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/buques-operando/",
-    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / Zona Común de Pesca\"> / Zona Común de Pesca\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada.webp 1260w\" /> / Zona Común de Pesca / Zona Común de Pesca\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada.webp 1260w\" />."
   },
   {
     "fecha": "2026-12-23",
@@ -763,20 +791,6 @@
     "resumen": "Funcionaba a pocos metros de la zona portuaria y fue cerrada preventivamente tras una inspección que detectó graves deficiencias sanitarias, presencia de plagas y falta de documentación. El procedimiento vuelve a exponer el circuito informal de langostino que se mueve alrededor de la zafra provincial."
   },
   {
-    "fecha": "2026-12-13",
-    "titulo": "Dos empresas concentrarán casi la mitad de las licencias de calamar en Malvinas",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/malvinas-reserva-a-siete-empresas-las-licencias-de-calamar-illex-argentinus-hasta-2029/",
-    "resumen": "Atlantic Catch y Dragon Fishing tendrán inicialmente 53 de las 107 licencias anuales previstas entre 2027 y 2029. Los registros societarios de las islas y de Taiwán permiten reconstruir los vínculos empresariales detrás del reparto y la participación de los armadores asiáticos en la explotación del recurso."
-  },
-  {
-    "fecha": "2026-12-13",
-    "titulo": "La pesca argentina tiene ganadores y perdedores",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/la-pesca-argentina-tiene-ganadores-y-perdedores/",
-    "resumen": "A casi dos años de aquellas controvertidas editoriales de enero de 2025, la economía pesquera argentina comienza a exponer diferencias en la conducción empresaria, en el conocimiento del negocio y en la capacidad de adaptación de estructuras productivas que durante años compartieron los beneficios de una extraordinaria bonanza."
-  },
-  {
     "fecha": "2026-12-11",
     "titulo": "Ceremonia de graduación para los obreros de planta",
     "fuente": "Revista Puerto",
@@ -838,19 +852,5 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/primera-etapa-de-la-campana-de-evaluacion-de-especies-costeras/",
     "resumen": "El INIDEP la puso en marcha la semana pasada a bordo del BIP “Eduardo Holmberg”. Concluye antes de Navidad y barrerá el área común de pesca con Uruguay y el frente marítimo para analizar la abundancia de corvina rubia, pescadilla, gatuzo, pez palo, lenguado entre otros. Caída de las descargas generales."
-  },
-  {
-    "fecha": "2026-12-09",
-    "titulo": "Pescadores artesanales de Comodoro interpusieron denuncia colectiva contra PECOM",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/pescadores-artesanales-de-comodoro-interpusieron-denuncia-colectiva-contra-pecom/",
-    "resumen": "Firmaron una presentación penal contra la petrolera, luego de que los líquidos arrastrados desde la planta incendiada llegaran al mar a través del arroyo La Mata. El sector advierte que entre 80 y 100 familias podrían perder su fuente de ingresos. Reclaman estudios ambientales y medidas de remediación."
-  },
-  {
-    "fecha": "2026-12-08",
-    "titulo": "La pesca facturó un 16,6% más que en 2025",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/la-pesca-facturo-un-166-mas-que-en-2025/",
-    "resumen": "Entre enero y octubre el sector superó los 2.000 millones de dólares, con 510.775 toneladas exportadas. El langostino entero encabezó los productos vendidos al exterior y España, los destinos. La suba de precios marcó la diferencia, siendo el illex el único con caída de precios."
   }
 ]
