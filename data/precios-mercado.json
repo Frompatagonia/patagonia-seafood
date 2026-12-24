@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T04:38:07.249Z",
+  "updated_at": "2026-12-24T13:06:27.647Z",
   "last_checked": "2026-12-24",
   "window_days": 60,
   "title": "Informe Global de Precios",
@@ -267,9 +267,9 @@
       "source_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
       "source_type": "auto",
       "checked_at": "2026-12-24",
-      "date": "2026-12-23",
-      "period_start": "2026-10-24",
-      "period_end": "2026-12-23",
+      "date": "2026-12-24",
+      "period_start": "2026-10-25",
+      "period_end": "2026-12-24",
       "samples": 42,
       "currency": "EUR",
       "unit": "kg",
@@ -391,21 +391,21 @@
       "source_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
       "source_type": "auto",
       "checked_at": "2026-12-24",
-      "date": "2026-12-23",
-      "period_start": "2026-10-24",
-      "period_end": "2026-12-23",
+      "date": "2026-12-24",
+      "period_start": "2026-10-25",
+      "period_end": "2026-12-24",
       "samples": 42,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 15.98,
+        "avg": 15.9,
         "min": 13,
         "max": 23,
         "currency": "EUR",
         "unit": "kg",
         "note": "Calamar entero fresco. La fuente no confirma especie Illex.",
         "usd": {
-          "avg": 17.06,
+          "avg": 16.98,
           "min": 13.88,
           "max": 24.56
         }
@@ -515,21 +515,21 @@
       "source_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
       "source_type": "auto",
       "checked_at": "2026-12-24",
-      "date": "2026-12-23",
-      "period_start": "2026-10-24",
-      "period_end": "2026-12-23",
+      "date": "2026-12-24",
+      "period_start": "2026-10-25",
+      "period_end": "2026-12-24",
       "samples": 42,
       "currency": "EUR",
       "unit": "kg",
       "wholesale": {
-        "avg": 26.43,
+        "avg": 26.62,
         "min": 19,
         "max": 35,
         "currency": "EUR",
         "unit": "kg",
         "note": "Langoustine (Nephrops norvegicus), no langostino Pleoticus muelleri.",
         "usd": {
-          "avg": 28.22,
+          "avg": 28.42,
           "min": 20.29,
           "max": 37.37
         }
@@ -544,7 +544,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 123,
+      "elapsed_ms": 128,
       "error": null
     },
     {
@@ -553,7 +553,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 497,
+      "elapsed_ms": 365,
       "error": null
     },
     {
@@ -562,7 +562,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 494,
+      "elapsed_ms": 379,
       "error": null
     },
     {
@@ -571,7 +571,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
-      "elapsed_ms": 258,
+      "elapsed_ms": 308,
       "error": null
     },
     {
@@ -580,7 +580,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://ceagesp.gov.br/cotacoes/",
-      "elapsed_ms": 1702,
+      "elapsed_ms": 1584,
       "error": null
     },
     {
@@ -589,7 +589,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://sogemispa.it/bollettini-report-prezzi",
-      "elapsed_ms": 1549,
+      "elapsed_ms": 1178,
       "error": null
     },
     {
@@ -598,7 +598,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.shijou.metro.tokyo.lg.jp/",
-      "elapsed_ms": 1178,
+      "elapsed_ms": 1603,
       "error": null
     },
     {
@@ -607,7 +607,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.tridge.com/?from=guard",
-      "elapsed_ms": 1153,
+      "elapsed_ms": 1968,
       "error": null
     }
   ],
