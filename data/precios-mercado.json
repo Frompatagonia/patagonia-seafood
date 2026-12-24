@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-24T13:06:27.647Z",
+  "updated_at": "2026-12-24T22:28:02.598Z",
   "last_checked": "2026-12-24",
   "window_days": 60,
   "title": "Informe Global de Precios",
@@ -152,15 +152,15 @@
     }
   ],
   "exchange": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "source": "Banco Central Europeo",
     "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
     "base": "EUR",
     "rates": {
-      "USD": 1.0678,
-      "BRL": 6.0352,
-      "JPY": 172.73,
-      "CNY": 7.1575
+      "USD": 1.0695,
+      "BRL": 6.0418,
+      "JPY": 173.21,
+      "CNY": 7.1433
     }
   },
   "quotes": [
@@ -188,12 +188,13 @@
         "unit": "kg",
         "note": "Merluza congelada agregada. La fuente no informa filete interfoliado ni calibre 60-200 g.",
         "usd": {
-          "avg": 7.37,
-          "min": 7.37,
-          "max": 7.37
+          "avg": 7.38,
+          "min": 7.38,
+          "max": 7.38
         }
       },
-      "retail": null
+      "retail": null,
+      "stale": true
     },
     {
       "id": "mercabarna-merluza_filete",
@@ -219,12 +220,13 @@
         "unit": "kg",
         "note": "Merluza congelada agregada. La fuente no informa filete interfoliado ni calibre 60-200 g.",
         "usd": {
-          "avg": 7.03,
-          "min": 5.87,
-          "max": 8.12
+          "avg": 7.04,
+          "min": 5.88,
+          "max": 8.13
         }
       },
-      "retail": null
+      "retail": null,
+      "stale": true
     },
     {
       "id": "mercasevilla-merluza_filete",
@@ -250,12 +252,13 @@
         "unit": "kg",
         "note": "Merluza congelada agregada. La fuente no informa filete interfoliado ni calibre 60-200 g.",
         "usd": {
-          "avg": 7.33,
-          "min": 5.34,
-          "max": 13.88
+          "avg": 7.34,
+          "min": 5.35,
+          "max": 13.9
         }
       },
-      "retail": null
+      "retail": null,
+      "stale": true
     },
     {
       "id": "rungis-merluza_filete",
@@ -281,9 +284,9 @@
         "unit": "kg",
         "note": "Merluza entera fresca de 1-2 kg. No es filete interfoliado.",
         "usd": {
-          "avg": 7.26,
-          "min": 6.94,
-          "max": 7.47
+          "avg": 7.27,
+          "min": 6.95,
+          "max": 7.49
         }
       },
       "retail": null
@@ -312,12 +315,13 @@
         "unit": "kg",
         "note": "Calamar congelado agregado. La fuente no confirma especie Illex ni gramaje.",
         "usd": {
-          "avg": 6.75,
-          "min": 6.41,
-          "max": 7.21
+          "avg": 6.76,
+          "min": 6.42,
+          "max": 7.22
         }
       },
-      "retail": null
+      "retail": null,
+      "stale": true
     },
     {
       "id": "mercabarna-calamar_entero",
@@ -343,12 +347,13 @@
         "unit": "kg",
         "note": "Calamar congelado agregado. La fuente no confirma especie Illex ni gramaje.",
         "usd": {
-          "avg": 6.98,
-          "min": 6.94,
-          "max": 7.15
+          "avg": 6.99,
+          "min": 6.95,
+          "max": 7.17
         }
       },
-      "retail": null
+      "retail": null,
+      "stale": true
     },
     {
       "id": "mercasevilla-calamar_entero",
@@ -374,12 +379,13 @@
         "unit": "kg",
         "note": "Calamar congelado agregado. La fuente no confirma especie Illex ni gramaje.",
         "usd": {
-          "avg": 15.4,
-          "min": 10.68,
-          "max": 17.62
+          "avg": 15.42,
+          "min": 10.69,
+          "max": 17.65
         }
       },
-      "retail": null
+      "retail": null,
+      "stale": true
     },
     {
       "id": "rungis-calamar_entero",
@@ -405,9 +411,9 @@
         "unit": "kg",
         "note": "Calamar entero fresco. La fuente no confirma especie Illex.",
         "usd": {
-          "avg": 16.98,
-          "min": 13.88,
-          "max": 24.56
+          "avg": 17.01,
+          "min": 13.9,
+          "max": 24.6
         }
       },
       "retail": null
@@ -436,12 +442,13 @@
         "unit": "kg",
         "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
         "usd": {
-          "avg": 29.9,
-          "min": 29.9,
-          "max": 29.9
+          "avg": 29.95,
+          "min": 29.95,
+          "max": 29.95
         }
       },
-      "retail": null
+      "retail": null,
+      "stale": true
     },
     {
       "id": "mercabarna-langostino_entero",
@@ -467,12 +474,13 @@
         "unit": "kg",
         "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
         "usd": {
-          "avg": 31.62,
-          "min": 27.76,
-          "max": 32.03
+          "avg": 31.67,
+          "min": 27.81,
+          "max": 32.08
         }
       },
-      "retail": null
+      "retail": null,
+      "stale": true
     },
     {
       "id": "mercasevilla-langostino_entero",
@@ -498,12 +506,13 @@
         "unit": "kg",
         "note": "Langostino congelado agregado. La fuente no confirma calibre L1 10/20.",
         "usd": {
-          "avg": 24.03,
-          "min": 16.02,
-          "max": 32.03
+          "avg": 24.06,
+          "min": 16.04,
+          "max": 32.08
         }
       },
-      "retail": null
+      "retail": null,
+      "stale": true
     },
     {
       "id": "rungis-langostino_entero",
@@ -529,9 +538,9 @@
         "unit": "kg",
         "note": "Langoustine (Nephrops norvegicus), no langostino Pleoticus muelleri.",
         "usd": {
-          "avg": 28.42,
-          "min": 20.29,
-          "max": 37.37
+          "avg": 28.47,
+          "min": 20.32,
+          "max": 37.43
         }
       },
       "retail": null
@@ -541,29 +550,29 @@
     {
       "market_id": "mercamadrid",
       "checked_at": "2026-12-24",
-      "status": 200,
-      "ok": true,
+      "status": null,
+      "ok": false,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 128,
-      "error": null
+      "elapsed_ms": 10083,
+      "error": "fetch failed"
     },
     {
       "market_id": "mercabarna",
       "checked_at": "2026-12-24",
-      "status": 200,
-      "ok": true,
+      "status": null,
+      "ok": false,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 365,
-      "error": null
+      "elapsed_ms": 10082,
+      "error": "fetch failed"
     },
     {
       "market_id": "mercasevilla",
       "checked_at": "2026-12-24",
-      "status": 200,
-      "ok": true,
+      "status": null,
+      "ok": false,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 379,
-      "error": null
+      "elapsed_ms": 10083,
+      "error": "fetch failed"
     },
     {
       "market_id": "rungis",
@@ -571,7 +580,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
-      "elapsed_ms": 308,
+      "elapsed_ms": 287,
       "error": null
     },
     {
@@ -580,7 +589,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://ceagesp.gov.br/cotacoes/",
-      "elapsed_ms": 1584,
+      "elapsed_ms": 1703,
       "error": null
     },
     {
@@ -589,7 +598,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://sogemispa.it/bollettini-report-prezzi",
-      "elapsed_ms": 1178,
+      "elapsed_ms": 2309,
       "error": null
     },
     {
@@ -598,7 +607,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.shijou.metro.tokyo.lg.jp/",
-      "elapsed_ms": 1603,
+      "elapsed_ms": 1068,
       "error": null
     },
     {
@@ -607,7 +616,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.tridge.com/?from=guard",
-      "elapsed_ms": 1968,
+      "elapsed_ms": 1181,
       "error": null
     }
   ],
@@ -618,8 +627,8 @@
     "retail_quotes": 0,
     "exact_quotes": 0,
     "reference_quotes": 12,
-    "stale_quotes": 0,
-    "sources_ok": 8,
+    "stale_quotes": 9,
+    "sources_ok": 5,
     "sources_total": 8
   },
   "notices": [
