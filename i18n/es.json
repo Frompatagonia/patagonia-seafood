@@ -177,7 +177,7 @@
                    "contact":  "Contacto",
                    "watermark":  "by Sottomarina SA / Guigus SA",
                    "navFlota":  "Flota",
-                   "navInformacion":  "Noticias del Sector",
+                   "navInformacion":  "Noticias",
                    "contactForm":  "Formulario de contacto",
                    "navContacto":  "Contacto",
                    "address":  "Mar del Plata, Buenos Aires, Argentina",
@@ -503,10 +503,6 @@
                                                    "titulo":  "Resolución CTMFM Nro. 8/2026: se fijó en 2.750 toneladas la captura permisible de rayas de altura para 2027",
                                                    "resumen":  "La medida regirá en la Zona Común de Pesca y contempla 2.450 toneladas inicialmente habilitadas y una reserva administrativa de 300 toneladas. La Comisión aplicó un criterio precautorio a partir de la evaluación del recurso."
                                                },
-                                         "0":  {
-                                                   "titulo":  "PRUEBA: ¡Sitio renovado! Catálogo en PDF y nueva web en línea",
-                                                   "resumen":  "Publicación de prueba del sistema automatizado: la web quedó actualizada con el nuevo diseño, catálogo descargable en PDF y la sección de frigoríficos. El sitio ya está en línea."
-                                               },
                                          "43":  {
                                                     "titulo":  "Langostino 2026: Pesca cierra las últimas subáreas y pone fecha al último despacho",
                                                     "resumen":  "El deterioro de los rendimientos adelantó la decisión. La flota tendrá hasta el miércoles para realizar el último despacho a aguas nacionales."
@@ -536,7 +532,7 @@
                                                    "resumen":  "La compañía argumentó “cuestiones operativas y de imposibilidad económica”. Sostuvo que busca preservar la continuidad de la compañía y el empleo durante las temporadas de langostino, cuando puede llegar a ocupar a unos 600 operarios. Trabajo exhortó a retrotraer el conflicto y convocó a una primera audiencia."
                                                }
                                      },
-                        "sectionNoticias":  "Noticias del Sector",
+                        "sectionNoticias":  "Noticias",
                         "subtitle":  "Noticias, novedades y análisis del mercado pesquero argentino e internacional",
                         "title":  "Información del Sector Pesquero"
                     },
