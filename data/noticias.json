@@ -4,7 +4,7 @@
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 25.DIC.2026 07:01HS."
+    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 25.DIC.2026 17:35HS."
   },
   {
     "fecha": "2026-12-25",
@@ -12,6 +12,20 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / Zona Común de Pesca\"> / Zona Común de Pesca\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada.webp 1260w\" /> / Zona Común de Pesca."
+  },
+  {
+    "fecha": "2026-12-25",
+    "titulo": "Navidad en el Mar Argentino: pocos pesqueros nacionales y más de 330 extranjeros por fuera de la milla 200",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/navidad-en-el-mar-argentino-pocos-pesqueros-nacionales-y-mas-de-330-extranjeros-por-fuera-de-la-milla-200/",
+    "resumen": "Mientras gran parte de la flota pesquera argentina permanece en puerto, el Atlántico Sur registra un intenso tráfico mercante de cargas y más de 24 cruceross de pasajeros vinculados con el turismo austral y una creciente concentración pesquera extranjera frente al límite de la jurisdicción nacional."
+  },
+  {
+    "fecha": "2026-12-25",
+    "titulo": "El Consejo Federal Pesquero cerró 2026 con nuevas cuotas, incentivos, proyectos para la flota nacional y brindis",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/el-consejo-federal-pesquero-cerro-2026-con-nuevas-cuotas-incentivos-proyectos-para-la-flota-nacional-y-brindis/",
+    "resumen": "Los integrantes del organismo compartieron una cena de fin de año tras un ejercicio de 34 actas y 22 resoluciones, con una recaudación del FONAPE superior a los $54.663 millones y la propuesta de cuotificación del langostino como principal definición pendiente."
   },
   {
     "fecha": "2026-12-24",
@@ -722,13 +736,6 @@
   },
   {
     "fecha": "2026-12-15",
-    "titulo": "El Ocean Venture II, el nuevo potero de Conarpesa, llegará a la Argentina a días del inicio de la temporada de calamar",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/el-ocean-venture-ii-el-nuevo-potero-de-conarpesa-llegara-a-la-argentina-a-dias-del-inicio-de-la-temporada-de-calamar/",
-    "resumen": "Adquirido en Taiwán y próximo a ser rebautizado Puerto Madryn 1995, el buque de 76 metros de eslora navega frente a las costas de Brasil. La compañía busca completar su incorporación a la bandera argentina para comenzar a pescar el 8 de enero."
-  },
-  {
-    "fecha": "2026-12-15",
     "titulo": "La merluza del sur sostiene su recuperación, pero preocupan la pesca extranjera y el descarte",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/la-merluza-del-sur-sostiene-su-recuperacion-pero-preocupan-la-pesca-extranjera-y-el-descarte/",
@@ -754,13 +761,6 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/rio-negro-se-esperanza-con-salir-de-la-emergencia-pesquera/",
     "resumen": "A partir de 2027 se aplicarían medidas de levantamiento gradual de las restricciones a la pesca de merluza en el golfo San Matías. Se anunciarían cuando se den a conocer los resultados de la reciente campaña de investigación. Por otro lado, empezó a aparecer langostino de buena talla."
-  },
-  {
-    "fecha": "2026-12-14",
-    "titulo": "Chubut sancionó la ley para ampliar el procesamiento pesquero y generar empleo en tierra",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/chubut-sanciono-la-ley-para-ampliar-el-procesamiento-pesquero-y-generar-empleo-en-tierra/",
-    "resumen": "La provincia busca recuperar la actividad de las plantas durante la contratemporada del langostino. La iniciativa incorpora prácticas con asignación económica, prioridad de contratación para los egresados y un criterio de preferencia en la distribución de la reserva social de merluza común."
   },
   {
     "fecha": "2026-12-14",
