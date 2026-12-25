@@ -1,13 +1,13 @@
 [
   {
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-25",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 24.DIC.2026 07:22HS."
+    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 25.DIC.2026 02:28HS."
   },
   {
-    "fecha": "2026-12-24",
+    "fecha": "2026-12-25",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
@@ -252,6 +252,13 @@
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE8yX0pHbE5zV3FwbEFZMUpxVEFDMEUzQldVUFJKcUZBbWpuNDQwQ1BQUzBJeGl4MWFuVmdSSzFrVnR2OTBwc2d1cGk5TF9HZXlvWkNGc1l3QWNjV2tDU2F4V3ZVNzhFc2Q5RGx6R01lOXo?oc=5\" target=\"_blank\">Atlantic bluefin tuna Prices - Råfisklaget</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
+    "fecha": "2026-12-24",
+    "titulo": "Norway lobster prices",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41LXBGZl9iZ05iOFRWLWxNdXhXZU9jWVg5ekl2ZldXbVNUYWxxNlpzaVZKY19yUGswaUFDTG5oSjJPWWQ4TmtPY19sNkI1V2hxcmpweDVtWFlseGVYSk13V2FqQlhaRG8?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41LXBGZl9iZ05iOFRWLWxNdXhXZU9jWVg5ekl2ZldXbVNUYWxxNlpzaVZKY19yUGswaUFDTG5oSjJPWWQ4TmtPY19sNkI1V2hxcmpweDVtWFlseGVYSk13V2FqQlhaRG8?oc=5\" target=\"_blank\">Norway lobster prices</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
     "fecha": "2026-12-23",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
@@ -390,13 +397,6 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42dDJmcmFwamkyZjJ5cDBwSWw4TmkxWVJhUm9xdGk0X0tCX0ZfTlozUUU0Ul9CUGhRUG90OHV0anJqX2VHM0VfaGhJUkdBRmlVUzFRMG5aYlkzOGptTE9KUlRBRjlKSWpTY2Q5eQ?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE42dDJmcmFwamkyZjJ5cDBwSWw4TmkxWVJhUm9xdGk0X0tCX0ZfTlozUUU0Ul9CUGhRUG90OHV0anJqX2VHM0VfaGhJUkdBRmlVUzFRMG5aYlkzOGptTE9KUlRBRjlKSWpTY2Q5eQ?oc=5\" target=\"_blank\">Turbot Prices at Råfisklaget</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "Minke whale Prices - Råfisklaget",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vY29wYkd0OFRxdDNqT01uVWJ2RHlvVlQ3a20zQmIyalNjMHNodlBoSjdVTkxyd3AyaHVkb255WEVGVUZyN3JJMDZQcmFsT3d1YjJlNjRxSjFXRDVwUWdjSFd6Zw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE9vY29wYkd0OFRxdDNqT01uVWJ2RHlvVlQ3a20zQmIyalNjMHNodlBoSjdVTkxyd3AyaHVkb255WEVGVUZyN3JJMDZQcmFsT3d1YjJlNjRxSjFXRDVwUWdjSFd6Zw?oc=5\" target=\"_blank\">Minke whale Prices - Råfisklaget</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-22",
