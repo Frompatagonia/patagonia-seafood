@@ -909,10 +909,23 @@
         "id": "18099802526279843",
         "at": "2026-12-25T02:01:57.855Z"
       }
+    },
+    "https://pescare.com.ar/para-quienes-esta-navidad-todavia-miran-al-mar/": {
+      "title": "Para quienes esta Navidad todavía miran al mar",
+      "date": "2026-12-24",
+      "url": "https://pescare.com.ar/para-quienes-esta-navidad-todavia-miran-al-mar/",
+      "facebook": {
+        "id": "1208224315713852_122143630341420852",
+        "at": "2026-12-25T16:57:46.332Z"
+      },
+      "instagram": {
+        "id": "18135923296889119",
+        "at": "2026-12-25T16:58:00.699Z"
+      }
     }
   },
-  "lastNewsPostDate": "2026-12-25T02:01:57.855Z",
+  "lastNewsPostDate": "2026-12-25T16:58:00.699Z",
   "lastProductPostDate": "2026-12-25T09:44:01.736Z",
   "lastProductKey": "langostino",
-  "updatedAt": "2026-12-25T09:44:01.736Z"
+  "updatedAt": "2026-12-25T16:58:00.699Z"
 }
