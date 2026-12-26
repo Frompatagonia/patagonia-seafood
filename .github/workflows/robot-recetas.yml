@@ -31,8 +31,13 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Verificar FFmpeg
-        run: ffmpeg -version | head -n 1
+      - name: Instalar FFmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          echo "FFMPEG_PATH=$(command -v ffmpeg)" >> $GITHUB_ENV
+          ffmpeg -version | head -n 1
 
       - name: Instalar dependencias
         working-directory: proyecto social/ROBOT
