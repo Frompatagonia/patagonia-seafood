@@ -1,112 +1,81 @@
-# INFORME POR SECTORES — proyecto social / ROBOT (corridas reales)
+# INFORME POR SECTORES — proyecto social / ROBOT
 
-Fecha: 2026-12-26 · Rama: `recuperado-proyecto-social` · Rama por defecto `main` SOLO con workflows.
+Fecha: 2026-12-26 (actualizado 20:15 UTC) · Rama: `recuperado-proyecto-social`
 No se publicó nada en Instagram/Facebook. No se envió ningún WhatsApp.
 
 ---
 
-## 1) PARA DESTRABAR EL DISPATCH (hecho)
+## SECTOR 1 — BUSCADORES VIRALES (WEB ABIERTO, SIN META) — OK
 
-GitHub solo indexa para `workflow_dispatch` los workflows de la rama por defecto. Se agregaron los 4 `.yml` a `main` (cada uno hace `actions/checkout@v4` con `ref: recuperado-proyecto-social` y commitea a esa rama):
+**Qué se hizo (reemplazo completo del buscador de Instagram):**
+- `proyecto social/ROBOT/lib/buscador-web.js` (NUEVO): busca en internet abierto con **Google News RSS** y **Bing News RSS** (fallback), sin API de Instagram y sin App Review de Meta.
+  - 12 términos generales (recetas/pescados/tendencias).
+  - 10 ciudades con sus términos ya definidos (39 consultas).
+  - Hasta 8 resultados por consulta; 250 ms entre consultas.
+- `proyecto social/ROBOT/buscar-virales.js` (REESCRITO): usa `buscador-web.js` y guarda el mismo JSON de siempre.
+- Los módulos viejos de Instagram (`lib/buscador-virales-48h.js`, `lib/buscador-reels-virales.js`) siguen en la carpeta pero **YA NO SE USAN**.
 
-| commit en main | mensaje |
-|---|---|
-| `0397a9414334ff161aae2096a205e74332057e76` | Workflows manuales proyecto social (checkout rama recuperada) |
-| `1f06b64a65ee20fad8e213aa56683fcba5f4b917` | ci: capturar stdout/stderr a `log-*.txt` (para poder leer el error exacto) |
-| `3fc94a2bb4808ccb7e9ddaf0a30ab7c73def4591` | ci: fix automático de export duplicado (SyntaxError ESM) |
+**Commit:** `e5c49c8f73a9139da329447d1176a328527c67f2`
+https://github.com/Frompatagonia/patagonia-seafood/commit/e5c49c8f73a9139da329447d1176a328527c67f2
 
-**Aviso:** además del commit único pedido para los 4 `.yml`, hicieron falta 2 commits más en `main` (captura de logs y quitar el export duplicado). Sin ellos no se podía ver el error ni correr los buscadores. Nada más de `main` se modificó.
+**Corrida:** run #5 · `success`
+https://github.com/Frompatagonia/patagonia-seafood/actions/runs/52001847952
 
----
+**Resultados reales (de `log-buscadores.txt` + JSONs):**
+- Tendencias generales (12 consultas): **90 resultados** — por término: 8,8,8,8,8,8,8,8,8,8,7,3 · 0 errores.
+- Ciudad y pescado (39 consultas, 10 ciudades): **262 resultados**, **10/10 ciudades con resultados**, 0 errores.
+- **TOTAL: 352 resultados.**
 
-## SECTOR 1 — BUSCADORES VIRALES
+**Archivos generados en la rama:**
+- `proyecto social/ROBOT/resultado-buscadores.json` (resumen)
+- `proyecto social/ROBOT/reels-virales-web-48h-2026-12-26.json` (detalle de los 90)
+- `proyecto social/ROBOT/reels-virales-web-ciudad-pescado-2026-12-26.json` (detalle de los 262, por ciudad)
+- `proyecto social/ROBOT/log-buscadores.txt` (`48h web OK. Resultados: 90 consultas: 12` / `Ciudad/pescado web OK. Resultados: 262 ciudades con resultados: 10` / `exit=0`)
 
-**Corrida final (éxito de ejecución):** run #4 · `success`
-https://github.com/Frompatagonia/patagonia-seafood/actions/runs/51999889225
-Corridas previas con fallo: `51998507270` y `51999072974`.
-
-**Qué pasó en las primeras corridas (error textual exacto):**
-```
-[BUSCADORES] import 48h ERROR: Duplicate export of 'procesarBusquedasVirales48h'
-[BUSCADORES] import ciudad ERROR: Duplicate export of 'procesarTodasLasBusquedas'
-exit=1
-```
-Causa: los módulos declaraban `export async function X` y además un `export { X }` al final.
-Solución: el workflow quita el `export { ... }` final y commitea el fix a la rama (commit de bot `fix(buscadores): quitar export duplicado (SyntaxError ESM)`).
-
-**Resultado real de la corrida #4 (`proyecto social/ROBOT/resultado-buscadores.json`):**
-- Buscador virales 48 h: **21 búsquedas → 21 errores → 0 reels (top_impacto: 0)**.
-- Buscador por ciudad y pescado: **39 búsquedas → 39 errores → 0 reels encontrados (top3: 0)**.
-
-**Error textual exacto de Instagram (idéntico en las 60 búsquedas):**
-```
-[REELS 48H] Error 400 buscando hashtag "food": {"error":{"message":"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.","code":10,"type":"OAuthException","fbtrace_id":"AOwJbx5siZwQXwLZEOjfMQT"}}
-[REELS] Error 400 buscando hashtag "langostino Tokio": {"error":{"message":"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. ...","code":10,"type":"OAuthException"}}
-```
-
-**Qué falta / de quién depende:** **PENDIENTE MÍO (vos)** — la app de Meta necesita el permiso avanzado **`Instagram Public Content Access`** (App Review). Sin eso, `ig_hashtag_search` / `top_media` siempre devuelve `#10`. El código funciona.
+**Estado:** **OK** — ya no depende de Meta. (No hizo falta App Review.)
 
 ---
 
-## SECTOR 2 — LUPE / RECETAS (modo borrador)
+## SECTOR 3 — SECRETARIA (ZOHO) — DIAGNOSTICADO
 
-**Import agregado a `robot-recetas.js`:** el workflow lo insertó y commiteó — verificado en la rama:
-`import { publicarInstagramFacebook } from './lib/publicar.js';`
-(commit de bot `fix(lupe): importar publicarInstagramFacebook en robot-recetas.js`).
+**Qué se hizo:** `lib/zoho.js` ahora informa HTTP status + campo `error` de Zoho + cuerpo completo de la respuesta, con `client_id` / `client_secret` / `refresh_token` enmascarados a `***` (no se filtran claves).
 
-**Corrida:** run #1 → `failure`
-https://github.com/Frompatagonia/patagonia-seafood/actions/runs/52000243182
+**Commit:** `d9dcb0c8b448b2e7156b5d655af358e61bd6d585`
+https://github.com/Frompatagonia/patagonia-seafood/commit/d9dcb0c8b448b2e7156b5d655af358e61bd6d585
 
-**Error textual exacto (`log-lupe.txt`):**
+**Corrida:** run #2 · `failure`
+https://github.com/Frompatagonia/patagonia-seafood/actions/runs/52002157004
+
+**Error textual exacto (`resultado-secretaria.json`):**
 ```
-[VIRAL] OpenAI error: 429 {
-    "error": {
-        "message": "You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/",
-        "type": "insufficient_quota",
-        "param": null,
-        "code": "credit_balance_exhausted"
-    }
-}
-[LUPE] ERROR: 429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/.
-exit=1
+Zoho token rechazado · HTTP 200 · error=invalid_code · respuesta={"error":"invalid_code"}
 ```
 
-**Hasta dónde llegó:** el script arrancó bien (imports OK, `lib/whatsapp.js` sin SyntaxError), intentó el gancho viral (falló 429, se omitió) y cortó en `generarGuionReceta` por la misma razón. **No hay video ni WhatsApp** porque no hubo guion/foto/voz.
+**Lectura del error (sin inventar):** Zoho respondió **HTTP 200** con `{"error":"invalid_code"}` al canjear `grant_type=refresh_token` contra `https://accounts.zoho.com/oauth/v2/token`. Es decir: **el `ZOHO_REFRESH_TOKEN` no es válido** para el `ZOHO_CLIENT_ID` / `ZOHO_CLIENT_SECRET` actuales (revocado, vencido, ya usado, o emitido para otro client / otro datacenter).
 
-**Qué falta / de quién depende:** **PENDIENTE MÍO (vos)** — cargar crédito en OpenAI (`OPENAI_API_KEY` sin saldo: `insufficient_quota`). Cuando haya saldo, volver a disparar `robot-recetas.yml`.
+**Qué credencial regenerar:** **`ZOHO_REFRESH_TOKEN`** (única), y verificar que corresponda al mismo par `ZOHO_CLIENT_ID` + `ZOHO_CLIENT_SECRET` que está en GitHub Secrets.
+
+**Con qué scope (para la Secretaria):** `ZohoMail.messages.ALL` (o como mínimo `ZohoMail.messages.READ` + `ZohoMail.accounts.READ`).
+Generarlo en Zoho API Console con `access_type=offline` (y `prompt=consent`) desde el client actual.
+
+**Chequeo extra:** el código pide el token a `accounts.zoho.com`. Si la cuenta Zoho está en otro datacenter (`accounts.zoho.eu` / `.in` / `.com.au`), el token no valida → hay que generarlo/pedirlo en ese dominio.
+
+**Estado:** **PENDIENTE MÍO (vos)** — regenerar `ZOHO_REFRESH_TOKEN` con el scope indicado.
 
 ---
 
-## SECTOR 3 — SECRETARIA (solo lectura de mails + resumen)
+## SECTOR 2 — LUPE / RECETAS (modo borrador) — PENDIENTE MÍO
 
-**Corrida:** run #1 → `failure`
-https://github.com/Frompatagonia/patagonia-seafood/actions/runs/52000475147
-
-**Error textual exacto (`log-secretaria.txt`):**
-```
-[SECRETARIA] resultado guardado. ok= false Zoho no devolvió access_token
-exit=1
-```
-(`resultado-secretaria.json`: `{"ok": false, "mails": 0, "error": "Zoho no devolvió access_token"}`)
-
-**Qué falta / de quién depende:** **PENDIENTE MÍO (vos)** — el intercambio `refresh_token` contra `https://accounts.zoho.com/oauth/v2/token` NO devolvió `access_token`. Hay que revisar/regenerar en Zoho: `ZOHO_CLIENT_ID`, `ZOHO_CLIENT_SECRET`, `ZOHO_REFRESH_TOKEN` (y el scope de Zoho Mail). No hubo WhatsApp porque no llegó a leer mails.
+Sigue igual que la corrida anterior: `429 insufficient_quota` — “You have no credits remaining…” (OpenAI sin saldo).
+- Corrida: https://github.com/Frompatagonia/patagonia-seafood/actions/runs/52000243182 (`failure`)
+- El `import` de `publicarInstagramFacebook` ya está en `robot-recetas.js`.
+- **Falta:** cargar crédito en OpenAI.
 
 ---
 
-## SECTOR 4 — WEBHOOK WHATSAPP
+## SECTOR 4 — WEBHOOK WHATSAPP — PENDIENTE MÍO
 
-**No se disparó** (pendiente tuyo). Sigue necesitando:
-- secrets `WHATSAPP_VERIFY_TOKEN` y `WHATSAPP_APP_SECRET`;
-- `wrangler deploy` + `wrangler secret put GH_PAT` / los dos anteriores;
-- cargar la URL del Worker en Meta.
-
-El workflow `robot-publicar.yml` ya está en `main` (escucla `repository_dispatch: whatsapp-respuesta`) y en la rama, en modo prueba sin publicar.
-
----
-
-## SECTOR 5 — ESTE INFORME
-
-- Archivo: `INFORME-SECTORES.md` (raíz de la rama), actualizado con los resultados reales de arriba.
+Sin cambios: faltan `WHATSAPP_VERIFY_TOKEN` y `WHATSAPP_APP_SECRET`, `wrangler deploy` y cargar la URL en Meta.
 
 ---
 
@@ -114,14 +83,12 @@ El workflow `robot-publicar.yml` ya está en `main` (escucla `repository_dispatc
 
 | Sector | Corrida | Resultado | Estado |
 |---|---|---|---|
-| 1 Buscadores | `51999889225` (run #4, **success**) | 21+39 búsquedas, **0 reels**: Meta rechaza con `(#10) Instagram Public Content Access` | **ERROR de Meta → PENDIENTE MÍO (App Review)** |
-| 2 Lupe borrador | `52000243182` | `429 insufficient_quota` — OpenAI sin crédito | **ERROR → PENDIENTE MÍO (crédito OpenAI)** |
-| 3 Secretaria | `52000475147` | `Zoho no devolvió access_token` | **ERROR → PENDIENTE MÍO (credencial Zoho)** |
-| 4 Webhook | no disparado | — | **PENDIENTE MÍO (secrets + Cloudflare)** |
-| 5 Informe | — | actualizado | **OK** |
+| 1 Buscadores (web abierto) | `52001847952` (#5, success) | **90 + 262 = 352 resultados**, 0 errores, 10/10 ciudades | **OK** |
+| 2 Lupe borrador | `52000243182` | `429 insufficient_quota` (OpenAI sin crédito) | PENDIENTE MÍO |
+| 3 Secretaria | `52002157004` (#2) | `HTTP 200 · error=invalid_code · {"error":"invalid_code"}` | PENDIENTE MÍO (regenerar `ZOHO_REFRESH_TOKEN`, scope `ZohoMail.messages.ALL`) |
+| 4 Webhook | no disparado | — | PENDIENTE MÍO |
 
 ### No se tocó / no se hizo
-- No se publicó nada en Instagram ni en Facebook.
-- No se envió ningún WhatsApp.
+- No se publicó nada en IG/FB ni se mandó ningún WhatsApp.
+- `main`: solo los 4 `.yml` de workflows manuales (+2 commits de captura de log y fix de export duplicado, ya informados).
 - `robot-social-v2`, PR #3 y `data/social-state.json` intactos.
-- Los 4 workflows son `workflow_dispatch` manuales, sin cron.
