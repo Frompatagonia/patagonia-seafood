@@ -1,0 +1,35 @@
+name: Robot Publicar (receptor WhatsApp - MODO PRUEBA)
+
+on:
+  repository_dispatch:
+    types: [whatsapp-respuesta]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Datos del evento
+        run: |
+          echo "evento: ${{ github.event_name }}"
+          echo "respuesta del webhook: ${{ github.event.client_payload.respuesta }}"
+
+      - name: Leer estado WhatsApp
+        run: |
+          if [ -f "proyecto social/ROBOT/estado-whatsapp.json" ]; then
+            cat "proyecto social/ROBOT/estado-whatsapp.json"
+          else
+            echo "SIN ARCHIVO: proyecto social/ROBOT/estado-whatsapp.json"
+          fi
+
+      - name: Modo prueba (NO publica)
+        run: echo "MODO PRUEBA: no se publica nada en Instagram ni en Facebook."

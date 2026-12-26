@@ -3,22 +3,25 @@
 // PROYECTO SOCIAL - From Patagonia Seafood
 // Expone POST /webhook/whatsapp
 // 100% nube, cero PC, cero comandos a mano
+//
+// [FIX 2026-12-26]
+//  - path: se codifica segmento por segmento (conserva las "/" y codifica el espacio);
+//    antes encodeURIComponent(path) convertía la "/" en %2F y rompía la ruta en GitHub.
+//  - rama: ya no escribe en 'main'; usa env.GH_BRANCH (default 'recuperado-proyecto-social').
+//  - Buffer: sigue usandose; requiere compatibility_flags = ["nodejs_compat"] en wrangler.toml.
 // ============================================
 
 const STATE_PATH = 'proyecto social/ROBOT/estado-whatsapp.json';
+const DEFAULT_BRANCH = 'recuperado-proyecto-social';
 
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
 
-    // Solo atender /webhook/whatsapp
     if (url.pathname !== '/webhook/whatsapp') {
       return new Response('Not found', { status: 404 });
     }
 
-    // -------------------------------------------------
-    // GET: Verificación del webhook por Meta (hub.challenge)
-    // -------------------------------------------------
     if (request.method === 'GET') {
       const mode = url.searchParams.get('hub.mode');
       const token = url.searchParams.get('hub.verify_token');
@@ -30,9 +33,6 @@ export default {
       return new Response('Forbidden', { status: 403 });
     }
 
-    // -------------------------------------------------
-    // POST: Mensaje entrante de WhatsApp
-    // -------------------------------------------------
     if (request.method === 'POST') {
       const signature = request.headers.get('x-hub-signature-256');
       if (!signature) {
@@ -53,14 +53,9 @@ export default {
 
       const texto = extraerTextoWhatsApp(json);
 
-      // Solo aceptamos SI o NO en mayusculas, todo lo demas se ignora
       if (texto === 'SI' || texto === 'NO') {
-        // Guardar estado persistente en GitHub (via Contents API)
         await escribirEstadoGitHub(env, texto);
-
-        // Disparar repository_dispatch en GitHub para que robot-publicar.yml corra
         await dispatchGitHub(env, texto);
-
         return new Response('OK', { status: 200 });
       }
 
@@ -112,15 +107,19 @@ function extraerTextoWhatsApp(json) {
   }
 }
 
+/** Codifica el path segmento por segmento: conserva las "/" y codifica el espacio. */
+function pathSeguro() {
+  return STATE_PATH.split('/').map(encodeURIComponent).join('/');
+}
+
 async function escribirEstadoGitHub(env, respuesta) {
   const repo = env.GITHUB_REPO;
-  const path = encodeURIComponent(STATE_PATH);
-  const url = `https://api.github.com/repos/${repo}/contents/${path}`;
+  const branch = env.GH_BRANCH || DEFAULT_BRANCH;
+  const url = `https://api.github.com/repos/${repo}/contents/${pathSeguro()}`;
 
-  // Leer archivo actual para obtener SHA y conservar receta_id
   let sha = null;
   let recetaId = null;
-  const getRes = await fetch(url, {
+  const getRes = await fetch(`${url}?ref=${encodeURIComponent(branch)}`, {
     headers: {
       Authorization: `token ${env.GH_PAT}`,
       'User-Agent': 'whatsapp-webhook'
@@ -153,7 +152,7 @@ async function escribirEstadoGitHub(env, respuesta) {
       message: `Estado WhatsApp: ${respuesta}`,
       content,
       sha,
-      branch: 'main'
+      branch
     })
   });
 }

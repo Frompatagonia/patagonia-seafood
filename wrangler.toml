@@ -1,0 +1,13 @@
+name = "whatsapp-webhook-frompatagonia"
+main = "proyecto social/ROBOT/webhook-whatsapp.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+GITHUB_REPO = "Frompatagonia/patagonia-seafood"
+GH_BRANCH = "recuperado-proyecto-social"
+
+# Secrets del Worker (NO van aca; se cargan con:  wrangler secret put <NOMBRE>)
+#   GH_PAT
+#   WHATSAPP_VERIFY_TOKEN
+#   WHATSAPP_APP_SECRET
