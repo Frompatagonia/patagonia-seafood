@@ -4,14 +4,28 @@
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 26.DIC.2026 00:19HS."
+    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 26.DIC.2026 07:39HS."
   },
   {
     "fecha": "2026-12-26",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
-    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza / Zona Común de Pesca\"> / Zona Común de Pesca\" srcset=\"https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-449x277.webp 449w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-798x493.webp 798w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-768x474.webp 768w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-149x92.webp 149w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada-1198x740.webp 1198w, https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Pesquero-Amanecer-Portada.webp 1260w\" /> / Zona Común de Pesca."
+    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
+    "fecha": "2026-12-26",
+    "titulo": "La Argentina pesca apenas el 4,3% de la captura máxima permitida de anchoíta",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/la-argentina-pesca-apenas-el-43-de-la-captura-maxima-permitida-de-anchoita/",
+    "resumen": "Los desembarques crecieron un 34% durante 2026, impulsados casi exclusivamente por la actividad de Rawson. Los costos de producción y la capacidad de compra de la industria condicionan el aprovechamiento comercial de una especie de alto valor proteico y relevante participación en la alimentación de la merluza común."
+  },
+  {
+    "fecha": "2026-12-26",
+    "titulo": "Puerto Madryn supera las 195.000 toneladas y lidera el avance de los puertos patagónicos",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/puerto-madryn-supera-las-195-000-toneladas-y-lidera-el-avance-de-los-puertos-patagonicos/",
+    "resumen": "Con un crecimiento interanual del 34%, la terminal chubutense desplazó a Mar del Plata del primer lugar en las descargas de calamar. Siete puertos de la Patagonia concentran el 54,8% de los desembarques pesqueros argentinos, frente al 47,2% de un año atrás."
   },
   {
     "fecha": "2026-12-25",
@@ -719,20 +733,6 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/frias-firmo-aguinaldo-a-promedio-y-marco-la-cancha/",
     "resumen": "El cambio en la liquidación del sueldo anual complementario quedó reflejado en el nuevo convenio colectivo que la Asociación Argentina de Capitanes firmó con la Cámara de Armadores y CaIPA en mayo pasado. Antes se abonaba al mejor mes. Tiene vigencia por dos años."
-  },
-  {
-    "fecha": "2026-12-15",
-    "titulo": "El complejo pesquero argentino se ubica sexto en las exportaciones agroindustriales a Oriente",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/el-complejo-pesquero-argentino-se-ubica-sexto-en-las-exportaciones-agroindustriales-a-oriente/",
-    "resumen": "Los crustáceos congelados alcanzaron el tercer mayor precio por tonelada entre los productos agroindustriales argentinos destinados a esos mercados. China concentró el 73,5% del volumen de calamar exportado por el país, mientras que Singapur ganó participación como destino de la especie."
-  },
-  {
-    "fecha": "2026-12-15",
-    "titulo": "Ocho empresas y diez buques avanzan hacia la certificación MSC del langostino de Chubut",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/ocho-empresas-y-diez-buques-avanzan-hacia-la-certificacion-msc-del-langostino-de-chubut/",
-    "resumen": "La evaluación favorable establece siete condiciones de cumplimiento hasta 2030. Una autorización excepcional permitiría incorporar al circuito comercial certificado las existencias de langostino capturado desde diciembre de 2025, siempre que las empresas acrediten la trazabilidad del producto."
   },
   {
     "fecha": "2026-12-15",
