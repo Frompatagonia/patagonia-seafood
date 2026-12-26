@@ -227,4 +227,3 @@ export async function generarAudioTexto(texto, destino) {
   return destino;
 }
 
-export { enviarAudioWhatsApp, transcribirAudioEntrante, generarAudioTexto };
