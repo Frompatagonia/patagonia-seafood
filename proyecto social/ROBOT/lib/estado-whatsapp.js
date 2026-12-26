@@ -1,19 +1,21 @@
 // ============================================
 // LIB: ESTADO WHATSAPP (persistente en GitHub)
 // PROYECTO SOCIAL - From Patagonia Seafood
-// Lee / escribe SI / NO / vacio sin depender de archivo local del PC
-// Usa GitHub Contents API (funciona en Cloudflare Worker y en GitHub Actions)
+//
+// [FIX 2026-12-26] La rama estaba hardcodeada en 'main'. Ahora usa GH_BRANCH
+// (default 'recuperado-proyecto-social') para NO escribir en main.
 // ============================================
 
 const GITHUB_API = 'https://api.github.com';
 const STATE_PATH = 'proyecto social/ROBOT/estado-whatsapp.json';
+const BRANCH = process.env.GH_BRANCH || 'recuperado-proyecto-social';
 
 export async function leerEstado() {
   const repo = process.env.GH_REPO;
   const token = process.env.GH_PAT;
   if (!repo || !token) return null;
 
-  const url = `${GITHUB_API}/repos/${repo}/contents/${encodeURIComponent(STATE_PATH)}`;
+  const url = `${GITHUB_API}/repos/${repo}/contents/${encodeURIComponent(STATE_PATH)}?ref=${encodeURIComponent(BRANCH)}`;
   const res = await fetch(url, {
     headers: {
       Authorization: `token ${token}`,
@@ -34,9 +36,8 @@ export async function escribirEstado(respuesta, recetaId = null) {
 
   const url = `${GITHUB_API}/repos/${repo}/contents/${encodeURIComponent(STATE_PATH)}`;
 
-  // Obtener SHA actual (requerido para actualizar)
   let sha = null;
-  const getRes = await fetch(url, {
+  const getRes = await fetch(`${url}?ref=${encodeURIComponent(BRANCH)}`, {
     headers: {
       Authorization: `token ${token}`,
       'User-Agent': 'proyecto-social-robot'
@@ -65,7 +66,7 @@ export async function escribirEstado(respuesta, recetaId = null) {
       message: `Estado WhatsApp: ${respuesta}`,
       content,
       sha,
-      branch: 'main'
+      branch: BRANCH
     })
   });
 }
