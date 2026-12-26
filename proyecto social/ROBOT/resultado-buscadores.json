@@ -1,21 +1,22 @@
 {
-  "fecha": "2026-12-26T19:52:09.695Z",
+  "fecha": "2026-12-26T20:08:55.644Z",
+  "modo": "web abierto (Google News RSS + Bing News RSS) - SIN API de Instagram / SIN Meta",
   "virales_48h": {
     "ok": true,
-    "top_impacto": 0,
-    "busquedas": 21,
-    "errores": 21,
+    "busquedas": 12,
+    "top_impacto": 90,
+    "errores": 0,
     "sin_hashtags": 0,
-    "primer_error": "[REELS 48H] Error 400 buscando hashtag \"food\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOwJbx5siZwQXwLZEOjfMQT\"}}",
+    "primer_error": null,
     "error": null
   },
   "reels_ciudad_pescado": {
     "ok": true,
     "busquedas": 39,
-    "reels_encontrados": 0,
-    "top3": 0,
-    "errores": 39,
-    "primer_error": "[REELS] Error 400 buscando hashtag \"langostino Tokio\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ay3hUC82QrUZAv0ki-dsXa3\"}}",
+    "reels_encontrados": 262,
+    "top3": 10,
+    "errores": 0,
+    "primer_error": null,
     "error": null
   },
   "import_errors": {}

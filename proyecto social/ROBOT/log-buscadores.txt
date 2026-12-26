@@ -1,7 +1,5 @@
-[REELS VIRALES 48H] Guardado en: /home/runner/work/patagonia-seafood/patagonia-seafood/proyecto social/ROBOT/reels-virales-48h-2026-12-26.json
-[BUSCADORES] 48h OK. Top impacto: 0
-[REELS VIRALES CIUDAD-PESCADO] Guardado en: /home/runner/work/patagonia-seafood/patagonia-seafood/proyecto social/ROBOT/reels-virales-ciudad-pescado-2026-12-26.json
-[BUSCADORES] Ciudad/pescado OK. Reels encontrados: 0
+[BUSCADORES] 48h web OK. Resultados: 90 consultas: 12
+[BUSCADORES] Ciudad/pescado web OK. Resultados: 262 ciudades con resultados: 10
 [BUSCADORES] Resultado guardado en: /home/runner/work/patagonia-seafood/patagonia-seafood/proyecto social/ROBOT/resultado-buscadores.json
 
 exit=0
