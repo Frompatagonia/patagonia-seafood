@@ -75,7 +75,14 @@ jobs:
           GH_REPO: ${{ secrets.GH_REPO }}
           GH_PAT: ${{ secrets.GH_PAT }}
           GH_BRANCH: recuperado-proyecto-social
-        run: node "proyecto social/ROBOT/lupe-borrador.js" ${{ github.event.inputs.receta }}
+        run: |
+          set +e
+          node "proyecto social/ROBOT/lupe-borrador.js" ${{ github.event.inputs.receta }} > "proyecto social/ROBOT/log-lupe.txt" 2>&1
+          CODIGO=$?
+          echo "" >> "proyecto social/ROBOT/log-lupe.txt"
+          echo "exit=$CODIGO" >> "proyecto social/ROBOT/log-lupe.txt"
+          cat "proyecto social/ROBOT/log-lupe.txt"
+          exit $CODIGO
 
       - name: Guardar resultado
         if: always()
@@ -83,6 +90,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add "proyecto social/ROBOT/resultado-lupe.json" || true
+          git add "proyecto social/ROBOT/log-lupe.txt" || true
           git diff --staged --quiet || git commit -m "chore: resultado borrador lupe"
           git pull --rebase origin recuperado-proyecto-social || true
           git push origin "HEAD:recuperado-proyecto-social"
