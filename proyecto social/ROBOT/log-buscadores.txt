@@ -1,0 +1,6 @@
+[BUSCADORES] import 48h ERROR: Duplicate export of 'procesarBusquedasVirales48h'
+[BUSCADORES] import ciudad ERROR: Duplicate export of 'procesarTodasLasBusquedas'
+[BUSCADORES] Resultado guardado en: /home/runner/work/patagonia-seafood/patagonia-seafood/proyecto social/ROBOT/resultado-buscadores.json
+[BUSCADORES] Fallaron los dos buscadores.
+
+exit=1
