@@ -1,6 +1,12 @@
 {
-  "fecha": "2026-12-26T19:55:17.122Z",
+  "fecha": "2026-12-26T20:26:46.645Z",
   "modo": "borrador (NO publica)",
+  "motor": {
+    "guion": "respaldo local (falta GROQ_API_KEY)",
+    "foto": "Pollinations",
+    "voz": "Edge TTS"
+  },
+  "falta": "GROQ_API_KEY",
   "ok": false,
   "receta": {
     "id": "gambas-al-ajillo",
@@ -10,8 +16,13 @@
     "vino": "Torrontés de Salta"
   },
   "pasos": {
-    "gancho": null
+    "gancho": null,
+    "guion": "Mirá esto, hoy te hago gambas al ajillo con gambas peladas de From Patagonia, mirá que pinturita, se hace despacito en sartén bien calentito con ajo, limón y perejil, que no se te pase, bien jugoso, y cuando le entrás, se te hace agua la boca, te deja con ganas de más, de mucho más, acompañalo con un Torrontés de Salta bien frío, probalas, son de From Patagonia Seafood.",
+    "foto": "/home/runner/work/patagonia-seafood/patagonia-seafood/proyecto social/ROBOT/salida/gambas-al-ajillo-foto.png",
+    "foto_bytes": 60444,
+    "voz": "/home/runner/work/patagonia-seafood/patagonia-seafood/proyecto social/ROBOT/salida/gambas-al-ajillo-voz.mp3",
+    "voz_bytes": 147600
   },
   "whatsapp": null,
-  "error": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+  "error": "spawn ffmpeg ENOENT"
 }
