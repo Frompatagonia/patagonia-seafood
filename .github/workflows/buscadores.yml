@@ -1,0 +1,47 @@
+name: Buscadores virales
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: buscadores-virales
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout rama recuperada
+        uses: actions/checkout@v4
+        with:
+          ref: recuperado-proyecto-social
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Instalar dependencias
+        working-directory: proyecto social/ROBOT
+        run: npm install --no-audit --no-fund
+
+      - name: Buscar virales
+        env:
+          INSTAGRAM_ACCESS_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          INSTAGRAM_USER_ID: '17841422750623274'
+        run: node "proyecto social/ROBOT/buscar-virales.js"
+
+      - name: Guardar resultados
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "proyecto social/ROBOT/resultado-buscadores.json" || true
+          git add "proyecto social/ROBOT"/reels-virales-*.json || true
+          git diff --staged --quiet || git commit -m "chore: resultados buscadores virales"
+          git pull --rebase origin recuperado-proyecto-social || true
+          git push origin "HEAD:recuperado-proyecto-social"
