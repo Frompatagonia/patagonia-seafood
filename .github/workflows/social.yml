@@ -52,7 +52,7 @@ jobs:
           META_TOKEN: ${{ secrets.META_TOKEN }}
           PAGE_ID: '1208224315713852'
           IG_ID: '17841422750623274'
-          SITE_URL: 'https://frompatagonia.github.io/patagonia-seafood/'
+          SITE_URL: 'https://www.frompatagoniaseafood.com.ar/'
           NEWS_MIN_INTERVAL_HOURS: '8'
           GALLERY_INTERVAL_HOURS: '12'
           VIDEO_INTERVAL_HOURS: '84'
