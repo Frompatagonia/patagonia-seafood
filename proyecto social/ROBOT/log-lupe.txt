@@ -1,8 +1,9 @@
 [VIRAL] Falta GROQ_API_KEY. No se pueden generar ganchos virales.
 [IA] Sin GROQ_API_KEY: se usa guion de respaldo local.
 [LUPE] Guion OK. Fuente: respaldo local (falta GROQ_API_KEY)
-[LUPE] Foto OK (Pollinations): 60444 bytes
-[LUPE] Voz OK (Edge TTS): 147600 bytes
-[LUPE] ERROR: spawn ffmpeg ENOENT
+[LUPE] Foto OK (Pollinations): 57052 bytes
+[LUPE] Voz OK (Edge TTS): 147456 bytes
+[LUPE] Video OK: /home/runner/work/patagonia-seafood/patagonia-seafood/proyecto social/ROBOT/salida/gambas-al-ajillo-video.mp4 1349920 bytes
+[LUPE] ERROR: Error subiendo media: 401 {"error":{"message":"Authentication Error","code":190,"type":"OAuthException","fbtrace_id":"AHyP8SKPL0K3_SX04tsGm88"}}
 
 exit=1
