@@ -35,6 +35,7 @@ import {
 } from './lib/whatsapp.js';
 import { leerEstado, escribirEstado, limpiarEstado } from './lib/estado-whatsapp.js';
 import { elegirRecetaNuevaConBusqueda } from './lib/buscar-recetas.js';
+import { publicarInstagramFacebook } from './lib/publicar.js';
 import { buscarGanchosViral, extraerEstructuraGancho, aplicarGanchoAGuion } from './lib/viral-instagram.js';
 
 const ROOT = join(process.cwd(), 'proyecto social');
