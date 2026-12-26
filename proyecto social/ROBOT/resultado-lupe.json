@@ -1,0 +1,17 @@
+{
+  "fecha": "2026-12-26T19:55:17.122Z",
+  "modo": "borrador (NO publica)",
+  "ok": false,
+  "receta": {
+    "id": "gambas-al-ajillo",
+    "producto": "gambas peladas",
+    "plato": "gambas al ajillo",
+    "utensilio": "sartén",
+    "vino": "Torrontés de Salta"
+  },
+  "pasos": {
+    "gancho": null
+  },
+  "whatsapp": null,
+  "error": "429 You have no credits remaining. Add credits to continue using the API at https://platform.openai.com/settings/organization/billing/."
+}
