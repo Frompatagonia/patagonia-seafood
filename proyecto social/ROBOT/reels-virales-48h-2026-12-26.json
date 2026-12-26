@@ -1,0 +1,135 @@
+{
+  "fecha_generacion": "2026-12-26T19:52:17.578Z",
+  "tipo": "virales-48h-impacto",
+  "resultados": {
+    "busquedas_realizadas": [
+      {
+        "termino_busqueda": "food",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"food\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOwJbx5siZwQXwLZEOjfMQT\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "cooking",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"cooking\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ArK9cijjwadhOpwn6Sm4_Kx\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "recipe",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"recipe\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ATYtfoE6O0h_E4MWdXv9qEz\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "seafood",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"seafood\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Av9E161-dPNDaxtt0lHMJ4j\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "fish",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"fish\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ANhHeXdWHBemObyVLKhe-h9\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "shrimp",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"shrimp\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmKsdIDB57owzDKlKqhDZu_\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "calamar",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"calamar\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ahg5x2ddmmdL8L5IqdsIlln\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "langostino",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"langostino\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AL8wXWWer42BnW7-xJ2ROy0\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "merluza",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"merluza\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AykFg9pG3ByWrxIk_aTLnXZ\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "gambas",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"gambas\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AlFKZsHDgzMC8uJwtdFjYi_\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "mejillones",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"mejillones\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AaBvzsOq3X0SrG5BeJlx0B8\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "corvina",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"corvina\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A12KR0cTyrLWtoF2qmjl5lv\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "receta",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"receta\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A8WchOpNZcab232DV9EZGfw\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "chef",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"chef\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A1TskhYCaP6MLoCZXXjsXwG\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "gourmet",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"gourmet\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AmxO_960_p3gLmBLPg6sqK6\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "mariscos",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"mariscos\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOs3Dhv0JZcnQ1GsLzqS5g_\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "pescado",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"pescado\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFeGFsv9pZGvo0XMSY4fEk5\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "cocina",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"cocina\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AJ5tcDj1urLjTnoALmTSmfi\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "comida",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"comida\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApePdQswrCn2D0tWBqyxtEx\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "viral",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"viral\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"APH5KQHI4tviFai5d6F70hK\"}}",
+        "reels_encontrados": 0
+      },
+      {
+        "termino_busqueda": "trending",
+        "estado": "ERROR",
+        "mensaje": "[REELS 48H] Error 400 buscando hashtag \"trending\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Aw7po4YZDYAqUu4lxEXNvYw\"}}",
+        "reels_encontrados": 0
+      }
+    ],
+    "top_impacto": []
+  }
+}

@@ -1,23 +1,22 @@
 {
-  "fecha": "2026-12-26T19:49:11.668Z",
+  "fecha": "2026-12-26T19:52:09.695Z",
   "virales_48h": {
-    "ok": false,
+    "ok": true,
     "top_impacto": 0,
-    "busquedas": 0,
-    "errores": 0,
+    "busquedas": 21,
+    "errores": 21,
     "sin_hashtags": 0,
-    "error": "IMPORT: SyntaxError: Duplicate export of 'procesarBusquedasVirales48h'\n    at compileSourceTextModule (node:internal/modules/esm/utils:346:16)\n    at ModuleLoader.moduleStrategy (node:internal/modules/esm/translators:146:18)\n    at #translate (node:internal/modules/esm/loader:497:12)\n    at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:544:27)\n    at async ModuleJob._link (node:internal/modules/esm/module_job:148:19)"
+    "primer_error": "[REELS 48H] Error 400 buscando hashtag \"food\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOwJbx5siZwQXwLZEOjfMQT\"}}",
+    "error": null
   },
   "reels_ciudad_pescado": {
-    "ok": false,
-    "busquedas": 0,
+    "ok": true,
+    "busquedas": 39,
     "reels_encontrados": 0,
     "top3": 0,
-    "errores": 0,
-    "error": "IMPORT: SyntaxError: Duplicate export of 'procesarTodasLasBusquedas'\n    at compileSourceTextModule (node:internal/modules/esm/utils:346:16)\n    at ModuleLoader.moduleStrategy (node:internal/modules/esm/translators:146:18)\n    at #translate (node:internal/modules/esm/loader:497:12)\n    at ModuleLoader.loadAndTranslate (node:internal/modules/esm/loader:544:27)\n    at async ModuleJob._link (node:internal/modules/esm/module_job:148:19)"
+    "errores": 39,
+    "primer_error": "[REELS] Error 400 buscando hashtag \"langostino Tokio\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ay3hUC82QrUZAv0ki-dsXa3\"}}",
+    "error": null
   },
-  "import_errors": {
-    "buscador-virales-48h.js": "Duplicate export of 'procesarBusquedasVirales48h'",
-    "buscador-reels-virales.js": "Duplicate export of 'procesarTodasLasBusquedas'"
-  }
+  "import_errors": {}
 }

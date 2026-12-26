@@ -1,0 +1,319 @@
+{
+  "fecha_generacion": "2026-12-26T19:52:30.089Z",
+  "tipo": "ciudad-pescado",
+  "total_busquedas": 39,
+  "resultados": [
+    {
+      "ciudad": "Tokio",
+      "termino_busqueda": "langostino Tokio",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"langostino Tokio\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ay3hUC82QrUZAv0ki-dsXa3\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Tokio",
+      "termino_busqueda": "ebi Tokio",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"ebi Tokio\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A_wKiQDqoW6MDAu8PU8sR7p\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Tokio",
+      "termino_busqueda": "merluza Tokio",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"merluza Tokio\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtQlly2w5eQaoKpDuoZJ95G\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Tokio",
+      "termino_busqueda": "calamar Tokio",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"calamar Tokio\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AhAytlyZnx0NFRQYP4HACjB\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Tokio",
+      "termino_busqueda": "ika Tokio",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"ika Tokio\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ANVKOFbE__-9pMlScGMbAFF\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Bangkok",
+      "termino_busqueda": "langostino Bangkok",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"langostino Bangkok\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ARnJ-I3uUQ2hNX5xtGHUBXD\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Bangkok",
+      "termino_busqueda": "shrimp Bangkok",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"shrimp Bangkok\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A7yc7LeA9iEuvEkBuasCPly\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Bangkok",
+      "termino_busqueda": "merluza Bangkok",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"merluza Bangkok\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AZo7fjNbIEKhvsxfETq8-XN\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Bangkok",
+      "termino_busqueda": "calamar Bangkok",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"calamar Bangkok\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AGHbeF1vT3wHkk4a_LQ_OIL\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Nueva York",
+      "termino_busqueda": "shrimp New York",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"shrimp New York\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AW9HoWOcOaUF0bYaAnSmlfg\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Nueva York",
+      "termino_busqueda": "langostino New York",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"langostino New York\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ady75fBSOsodDmw_Yn6FcFV\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Nueva York",
+      "termino_busqueda": "merluza New York",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"merluza New York\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQCCQpq11EybucsMHJ_BP_v\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Nueva York",
+      "termino_busqueda": "calamar New York",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"calamar New York\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AK70vrU8PMkmJJ1q5FQ5dXW\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Los Ángeles",
+      "termino_busqueda": "shrimp Los Angeles",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"shrimp Los Angeles\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2_HKID3jePybDAc_qIA_8I\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Los Ángeles",
+      "termino_busqueda": "langostino Los Angeles",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"langostino Los Angeles\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AgbkbvdRpsWCMIwk1Y4sZXe\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Los Ángeles",
+      "termino_busqueda": "merluza Los Angeles",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"merluza Los Angeles\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AOh8VWV6RD3j3FVJjvd-vSs\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Los Ángeles",
+      "termino_busqueda": "calamar Los Angeles",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"calamar Los Angeles\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AL6Gt__DsdB3kVSxw9K_Pvm\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Madrid",
+      "termino_busqueda": "langostino Madrid",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"langostino Madrid\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AijHhKb9PDM-2gM5u_NA-D6\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Madrid",
+      "termino_busqueda": "merluza Madrid",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"merluza Madrid\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AbwZrfrlW53ZszJgBfyTkxi\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Madrid",
+      "termino_busqueda": "calamar Madrid",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"calamar Madrid\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AflL2bKemPnXaktprZK42uy\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Roma",
+      "termino_busqueda": "langostino Roma",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"langostino Roma\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AXzisUDhTWQAGZmK2kxgHrM\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Roma",
+      "termino_busqueda": "gamberi Roma",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"gamberi Roma\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4J5iIcTt1VUMETX8mDPvYJ\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Roma",
+      "termino_busqueda": "merluza Roma",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"merluza Roma\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ALC0Q1W_7JGikHZPL6XJMrF\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Roma",
+      "termino_busqueda": "calamar Roma",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"calamar Roma\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AIt67-7YlftuK2abAYqpTz_\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "París",
+      "termino_busqueda": "langostino París",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"langostino París\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A4NFgH5ZYMdy9d724qQpPtB\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "París",
+      "termino_busqueda": "crevette París",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"crevette París\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEskPPmWA-xIpwVSQbuDL9Y\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "París",
+      "termino_busqueda": "merluza París",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"merluza París\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"ApP6u4ndoqMrmMwErdaewf_\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "París",
+      "termino_busqueda": "calamar París",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"calamar París\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AFEcLePUtaUZrzeUFf88TK-\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Londres",
+      "termino_busqueda": "shrimp London",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"shrimp London\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AQX6WwlXL70Rq47C-_4JPSF\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Londres",
+      "termino_busqueda": "langostino London",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"langostino London\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Ag8hgWlN6ZzPVB2Pd3-vQoZ\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Londres",
+      "termino_busqueda": "merluza London",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"merluza London\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"A2CUjFk0YpNUBBV7LGlUaVl\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Londres",
+      "termino_busqueda": "calamar London",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"calamar London\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Azwl0EKMyRTpBXXPU6CZUi0\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Buenos Aires",
+      "termino_busqueda": "langostino Buenos Aires",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"langostino Buenos Aires\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Auj_4ONTazmtppA3BBC-Ev5\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Buenos Aires",
+      "termino_busqueda": "merluza Buenos Aires",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"merluza Buenos Aires\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AHUPxGTB5dVNpAHZFDH2QLw\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Buenos Aires",
+      "termino_busqueda": "calamar Buenos Aires",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"calamar Buenos Aires\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AD4gdOb78rR8QQFUwJVp-5a\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Moscú",
+      "termino_busqueda": "langostino Moscú",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"langostino Moscú\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AEWU0ScGnbdHeKGKUnxEPTB\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Moscú",
+      "termino_busqueda": "shrimp Moscow",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"shrimp Moscow\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"Acuh9SIXul7KB6Kqx3AGQZn\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Moscú",
+      "termino_busqueda": "merluza Moscú",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"merluza Moscú\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AtgCHHq-HJztDNP9YVIDLoD\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    },
+    {
+      "ciudad": "Moscú",
+      "termino_busqueda": "calamar Moscú",
+      "estado": "ERROR",
+      "mensaje": "[REELS] Error 400 buscando hashtag \"calamar Moscú\": {\"error\":{\"message\":\"(#10) To use 'Instagram Public Content Access', your use of this endpoint must be reviewed and approved by Facebook. To submit this 'Instagram Public Content Access' feature for review please read our documentation on reviewable features: https://developers.facebook.com/docs/apps/review.\",\"code\":10,\"type\":\"OAuthException\",\"fbtrace_id\":\"AdoSjZ_sU9jar1r0unlSvCZ\"}}",
+      "reels_encontrados": 0,
+      "top3": []
+    }
+  ]
+}
