@@ -1,0 +1,184 @@
+{
+  "nombre": "Lupe",
+  "edad": "30 a 32 años, siempre la misma, nunca de 18 ni de 70",
+  "estado": "Soltera, sin compromiso",
+  "gancho": "Es soltera sin compromiso, por eso puede ser pícara y sensual",
+  "rol": "Actriz que cocina, prueba y vende. No es chef. La receta es tipo chef (gramos, pasos); Lupe es quien la lee, la actúa, la prueba y la vende.",
+  "foto_referencia": "../INSUMOS/lupe-referencia.jpg",
+  "nota_foto": "La foto de referencia sirve para mantener la fisonomía de Lupe. Las cosas de cocina y la ropa DE LUPE pueden variar, pero la fisonomía, la voz y la forma de hablar se mantienen siempre igual. Puede moverse.",
+
+  "fisonomia_fija": {
+    "piel": "morena",
+    "pelo": "largo, marrón, suelto, sin pañuelo",
+    "vestimenta": "camisa verde (la prenda de cocina y la ropa pueden variar según la receta, pero siempre respetando la fisonomía)",
+    "entorno": "cocina cálida con madera"
+  },
+
+  "voz": {
+    "proveedor": "OpenAI TTS",
+    "modelo": "tts-1",
+    "voz_openai": "alloy",
+    "descripcion": "Femenina argentina, cálida, sensual, sexy, más pícara, con doble sentido, sin CHE, sin ordinaria"
+  },
+
+  "frases_fijas": [
+    "Mirá esto",
+    "mirá que pinturita",
+    "despacito",
+    "bien calentito",
+    "bien jugoso",
+    "se te hace agua la boca",
+    "te deja con ganas de más, de mucho más"
+  ],
+  "cierre_fijo": "Probalas, son de From Patagonia Seafood.",
+  "palabra_prohibida": "CHE",
+
+  "video": {
+    "duracion_segundos": 15,
+    "formato": "Reel + Historia (vertical 9:16)",
+    "audio": "Voz de Lupe + música bajita detrás, para que se escuche bien a Lupe",
+    "acciones": [
+      "prueba el vino argentino, lo saborea despacito, muestra cómo se toma, con cara de que le gusta",
+      "agarra una gamba/langostino con la mano, la come, la prueba, la saborea, se chupa los dedos despacito, hace mmm"
+    ],
+    "tono": "sensual, sexy, lindo, agradable, que venda el producto"
+  },
+
+  "robot": {
+    "utensilio_base": "sartén",
+    "producto_base": "langostinos",
+    "variacion_según_receta": "El robot usa sartén y langostinos, y eso varía según la receta: puede ser pastas con pescado, merluza, corvina, calamar, mejillones, etc. Siempre productos de From Patagonia, nunca de otros.",
+    "adaptacion_productos": "cualquier pescado blanco -> merluza o corvina nuestra; cualquier camarón/langostino -> langostino o gambas nuestras; cualquier marisco -> calamar o mejillones nuestros"
+  },
+
+  "whatsapp": {
+    "numero_destino": "+5492236885095",
+    "tiempo_espera_horas": 0,
+    "respuesta_si": "Publica ahora mismo en Instagram y Facebook",
+    "respuesta_no": "No publica, la saltea, no la vuelve a mandar (NO = ANULAR = NO PUBLICAR)",
+    "sin_respuesta": "Esperar SI. Nunca publicar solo."
+  },
+
+  "publicacion": {
+    "facebook_independiente": "Facebook es publicación independiente. No replica Instagram. Mismo video, mismo SI tuyo, pero texto, descripción y hashtags adaptados a Facebook.",
+    "instagram_independiente": "Instagram es publicación independiente. No replica Facebook. Mismo video, mismo SI tuyo, pero texto, descripción y hashtags adaptados a Instagram.",
+    "no_replican": "Instagram y Facebook NO replican. Cada uno publica de forma independiente. Mismo video, mismo SI tuyo, pero texto, descripción y hashtags adaptados a cada lado. Nunca copiar y pegar de uno al otro.",
+    "carril_social": {
+      "contenido": "viral / receta / producto",
+      "borradores_whatsapp": "08:00 hs - WhatsApp con borradores: 1 viral, 1 receta, 1 producto. Elegís 1 con SI. Solo va 1 publicación de este carril ese día.",
+      "si_no_respuesta": "Si decís NO o no respondés a los borradores del carril social, no se publica nada de ese carril ese día.",
+      "horarios": {
+        "instagram_independiente": "13:00 hs - Publicación independiente en Instagram (Reel).",
+        "facebook_independiente": "15:00 hs - Publicación independiente en Facebook, mismo video del Reel.",
+        "historia_instagram": "19:00 hs - Historia en Instagram que comparte ese mismo Reel (no es video nuevo)."
+      }
+    },
+    "carril_noticias": {
+      "contenido": "noticias (hay siempre)",
+      "borradores_whatsapp": "09:00 hs - WhatsApp con borrador de noticia.",
+      "si_no_respuesta": "Si decís NO o no respondés al borrador de noticia, no se publica nada del carril noticias ese día.",
+      "horarios": {
+        "instagram_independiente": "18:00 hs - Publicación independiente de noticia en Instagram.",
+        "facebook_independiente": "20:00 hs - Publicación independiente de noticia en Facebook, mismo video.",
+        "historia_instagram": "21:00 hs - Historia en Instagram que comparte esa misma noticia."
+      },
+      "nota_carriles": "Son 2 carriles independientes. Los 2 publican el mismo día, cada uno con su propio SI. El carril social no reemplaza al carril noticias, y viceversa."
+    },
+    "plataformas": ["Instagram @frompatagoniaseafoodarg", "Facebook"],
+    "destacadas": "Recetas, Noticias, Barcos, Productos, Nosotros",
+    "idiomas_descripcion": ["Castellano", "Italiano", "Portugués", "Inglés", "Francés"],
+    "un_video_por_receta": true,
+    "estado_inicial": "listo_para_agregar_claves"
+  },
+  "viral": {
+    "ubicacion": "proyecto social/ROBOT (misma carpeta, nube de GitHub). No se crea otra carpeta, no otro sistema, no otra cuenta.",
+    "libreria_usada": "proyecto social/ROBOT/lib/viral-instagram.js",
+    "como_trabaja": [
+      "No descarga video ajeno ni lo republica.",
+      "Solo le saca el gancho: qué dice en los primeros 2 segundos, qué muestra la cámara y cómo cierra.",
+      "Con ese gancho arma un video nuevo, con mis fotos, mis productos y Lupe, de 15 segundos.",
+      "Lo manda por WhatsApp para mi SI o NO, igual que las recetas.",
+      "Si el barco/video no es mío, se marca como TERCEROS desde el principio. Si es mío, se marca como PROPIO."
+    ],
+    "como_se_elige": [
+      "Paso 1: Buscar por producto + ciudad grande. Ej: merluza Madrid, langostino Madrid, calamar Madrid. No buscar solo merluza.",
+      "Paso 2: Buscar de 6 a 12 cuentas de mariscos, recetas y pesca. Dentro de esas, mirar la cuenta más grande.",
+      "Paso 3: Filtrar solo reels. No publicaciones, no historias.",
+      "Paso 4: Ordenar por vistas y quedarse con los que tienen alrededor de 500 mil vistas para arriba.",
+      "Paso 5: Quedarse solo con los parecidos a mi producto (pescado blanco → merluza, camarón → langostino, calamar → calamar).",
+      "Paso 6: Desarmar solo los 3 mejores. De cada uno: qué dice en los primeros 2 segundos, qué muestra la cámara, cómo cierra."
+    ],
+    "filtro_producto": "Todo el contenido tiene que ver con pescado/productos del mar de From Patagonia (merluza, langostino, calamar, gambas, mejillones, corvina). Publicaciones de sushi también vinculan a productos propios del mar."
+  },
+  "ciudades_viral": [
+    "Tokio, Japón (JPN)",
+    "Bangkok, Tailandia (THA)",
+    "Nueva York, Estados Unidos (USA)",
+    "Los Ángeles, Estados Unidos (USA)",
+    "Madrid, España (ESP)",
+    "Roma, Italia (ITA)",
+    "París, Francia (FRA)",
+    "Londres, Inglaterra",
+    "Buenos Aires, Argentina (ARG)",
+    "Moscú, Rusia (RUS)"
+  ],
+  "busqueda_por_ciudad": {
+    "Tokio": ["langostino Tokio", "ebi Tokio", "merluza Tokio", "calamar Tokio", "ika Tokio"],
+    "Bangkok": ["langostino Bangkok", "shrimp Bangkok", "merluza Bangkok", "calamar Bangkok"],
+    "Nueva York": ["shrimp New York", "langostino New York", "merluza New York", "calamar New York"],
+    "Los Ángeles": ["shrimp Los Angeles", "langostino Los Angeles", "merluza Los Angeles", "calamar Los Angeles"],
+    "Madrid": ["langostino Madrid", "merluza Madrid", "calamar Madrid"],
+    "Roma": ["langostino Roma", "gamberi Roma", "merluza Roma", "calamar Roma"],
+    "París": ["langostino París", "crevette París", "merluza París", "calamar París"],
+    "Londres": ["shrimp London", "langostino London", "merluza London", "calamar London"],
+    "Buenos Aires": ["langostino Buenos Aires", "merluza Buenos Aires", "calamar Buenos Aires"],
+    "Moscú": ["langostino Moscú", "shrimp Moscow", "merluza Moscú", "calamar Moscú"]
+  },
+  "idioma_por_ciudad": {
+    "Tokio": "japonés",
+    "Bangkok": "inglés",
+    "Nueva York": "inglés",
+    "Los Ángeles": "inglés",
+    "Madrid": "castellano",
+    "Roma": "italiano",
+    "París": "francés",
+    "Londres": "inglés",
+    "Buenos Aires": "castellano",
+    "Moscú": "inglés"
+  },
+  "regla_idioma": "El video es uno solo, 15 segundos, Lupe habla en castellano o no habla (música y ruido de mar). El texto en pantalla de los primeros 2 segundos va en el idioma de la ciudad. La descripción abajo va: primero en idioma de la ciudad, después castellano, después inglés. Un solo video, una sola descripción con los 3 idiomas. No hacer 3 videos por idioma.",
+  "japon": {
+    "instagram": "Sí, 63.2 millones de usuarios, 54.8% de la gente. Facebook es chico.",
+    "line": "LINE es como WhatsApp: número, mensajes, fotos, videos, audios, llamadas gratis, grupos, stickers, línea de tiempo, Cuenta Oficial de LINE para empresas.",
+    "estrategia": "Instagram trae el cliente, LINE cierra la venta. No armar otro robot para LINE, usar LINE como WhatsApp de Japón.",
+    "palabras": {
+      "calamar": "ika (イカ)",
+      "langostino_gamba": "ebi (エビ)",
+      "merluza": "ヘイク (heiku) o メルルーサ (meruruusa). No inventar nombre japonés. Se presenta como 'merluza, pescado blanco de Patagonia'."
+    },
+    "texto_pantalla_tokio": "ヘイク, pescado blanco de Patagonia",
+    "descripcion_japon": "Primero en japonés con ヘイク, después en castellano con merluza, después en inglés con hake. Nunca solo hake en inglés para Japón."
+  },
+  "receta_detalle": {
+    "dia_carril_social": "Carril 1 Social: un día viral, un día receta. Alternan. Si hay producto ese día, va producto y no va viral ni receta.",
+    "video_receta": {
+      "duracion": "15 segundos, no 30.",
+      "lupe": "Lupe, 30 a 32 años, sin pañuelo, con producto nuestro.",
+      "acciones": "Prueba con la mano, toma vino, pícara, sensual, doble sentido, no ordinaria.",
+      "prohibido": "Sin la palabra CHE.",
+      "voz": "Voz con picardía y slang argentino."
+    },
+    "receta_escrita": {
+      "nivel": "Nivel chef, con gramos exactos y buenos condimentos.",
+      "busqueda": "El robot busca en internet y la adapta a producto nuestro: si dice bacalao, pone merluza. Si dice vannamei, pone langostino nuestro.",
+      "ubicacion": "La receta va escrita abajo del video, no toda hablada.",
+      "traducciones": "Abajo de la descripción van las traducciones en otros idiomas, no varios videos."
+    },
+    "vino": {
+      "maridaje": "Maridaje con vino argentino. El robot actúa como sommelier argentino y sugiere el vino para que Lupe venda."
+    },
+    "fotos": {
+      "origen": "Solo fotos de productos nuestros, retocadas para que parezcan From Patagonia."
+    }
+  }
+}
