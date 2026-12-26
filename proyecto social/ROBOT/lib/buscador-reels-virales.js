@@ -247,4 +247,3 @@ export async function procesarTodasLasBusquedas() {
   return todosLosResultados;
 }
 
-export { buscarHashtag, obtenerTopMedia, filtrarReelsViral, extraerTop3, guardarResultados, procesarTodasLasBusquedas };

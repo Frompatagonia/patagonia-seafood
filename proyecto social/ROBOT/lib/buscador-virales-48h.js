@@ -235,4 +235,3 @@ export async function procesarBusquedasVirales48h() {
   return payloadFinal;
 }
 
-export { buscarHashtagGeneral, obtenerTopMediaGeneral, filtrarReelsImpacto, extraerTopImpacto, guardarResultados48h, procesarBusquedasVirales48h };
