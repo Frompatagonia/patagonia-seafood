@@ -1,13 +1,13 @@
 // ============================================
-// LIB: BÚSQUEDA DE RECETAS EN INTERNET
+// LIB: BÚSQUEDA DE RECETAS (ideas nuevas)
 // PROYECTO SOCIAL - From Patagonia Seafood
-// Intenta buscar recetas nuevas de mariscos en internet.
+// [FIX 2026-12-26] Ya no usa OpenAI: el texto lo genera Groq (lib/groq.js, gratis).
 // Si falla o no encuentra nada nuevo, retorna lista vacía para usar respaldo fijo.
 // ============================================
+import { groqChat, hayGroq } from './groq.js';
 
 const PRODUCTOS_VALIDOS = ['merluza', 'corvina', 'langostinos', 'gambas', 'calamar', 'mejillones'];
 
-// Mapeo de productos comunes de internet a nuestros productos de From Patagonia
 const MAPEO_PRODUCTOS = {
   'bacalao': 'merluza',
   'merluzzo': 'merluza',
@@ -31,36 +31,22 @@ export function normalizarProducto(productoCrudo) {
   for (const [clave, valor] of Object.entries(MAPEO_PRODUCTOS)) {
     if (p.includes(clave)) return valor;
   }
-  const valido = PRODUCTOS_VALIDOS.find(v => p.includes(v));
+  const valido = PRODUCTOS_VALIDOS.find((v) => p.includes(v));
   return valido || null;
 }
 
-async function llamarOpenAI(prompt) {
-  const apiKey = process.env.OPENAI_API_KEY;
-  if (!apiKey) {
-    console.warn('[BUSQUEDA] Falta OPENAI_API_KEY. No se pueden generar recetas nuevas.');
+async function llamarIA(prompt) {
+  if (!hayGroq()) {
+    console.warn('[BUSQUEDA] Falta GROQ_API_KEY. No se pueden generar recetas nuevas.');
     return null;
   }
-  const res = await fetch('https://api.openai.com/v1/chat/completions', {
-    method: 'POST',
-    headers: {
-      'Authorization': `Bearer ${apiKey}`,
-      'Content-Type': 'application/json'
-    },
-    body: JSON.stringify({
-      model: 'gpt-4o-mini',
-      messages: [{ role: 'user', content: prompt }],
-      temperature: 0.8,
-      max_tokens: 600
-    })
-  });
-  if (!res.ok) {
-    const texto = await res.text();
-    console.warn('[BUSQUEDA] OpenAI error:', res.status, texto);
+  try {
+    const contenido = await groqChat([{ role: 'user', content: prompt }], { temperature: 0.8, max_tokens: 600 });
+    return contenido || null;
+  } catch (e) {
+    console.warn('[BUSQUEDA] Groq error:', e.message);
     return null;
   }
-  const json = await res.json();
-  return json.choices?.[0]?.message?.content || null;
 }
 
 export async function buscarRecetasEnInternet() {
@@ -77,13 +63,13 @@ Ejemplo: Merluza al horno con papas | merluza | fuente de horno | Torrontés de 
 
 Generá recetas variadas, creativas y aptas para video de 15 segundos para Instagram Reels.
 `;
-  const contenido = await llamarOpenAI(prompt);
+  const contenido = await llamarIA(prompt);
   if (!contenido) return [];
 
-  const lineas = contenido.split('\n').filter(l => l.trim().length > 0);
+  const lineas = contenido.split('\n').filter((l) => l.trim().length > 0);
   const recetas = [];
   for (const linea of lineas) {
-    const partes = linea.split('|').map(s => s.trim()).filter(s => s.length > 0);
+    const partes = linea.split('|').map((s) => s.trim()).filter((s) => s.length > 0);
     if (partes.length < 3) continue;
     const plato = partes[0].replace(/^\d+\.\s*/, '');
     const producto = normalizarProducto(partes[1]) || partes[1];
@@ -94,12 +80,12 @@ Generá recetas variadas, creativas y aptas para video de 15 segundos para Insta
     if (!PRODUCTOS_VALIDOS.includes(producto)) continue;
 
     recetas.push({
-      id: `receta-openai-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+      id: `receta-ia-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
       producto,
       plato,
       utensilio,
       vino,
-      origen: 'openai-generado',
+      origen: 'groq-generado',
       fuenteUrl: null,
       descripcion
     });
@@ -125,22 +111,16 @@ export function adaptarARoductosFromPatagonia(receta) {
 export async function elegirRecetaNuevaConBusqueda(recetasPublicadas) {
   if (!Array.isArray(recetasPublicadas)) recetasPublicadas = [];
 
-  const deInternet = await buscarRecetasEnInternet();
-  const adaptadas = deInternet.map(r => adaptarARoductosFromPatagonia(r));
-
-  // Filtrar solo las que usan productos válidos de From Patagonia
-  const validas = adaptadas.filter(r =>
-    PRODUCTOS_VALIDOS.includes(r.producto)
-  );
-
-  // Filtrar las que ya fueron publicadas (por id)
-  const nuevas = validas.filter(r => !recetasPublicadas.includes(r.id));
+  const deIA = await buscarRecetasEnInternet();
+  const adaptadas = deIA.map((r) => adaptarARoductosFromPatagonia(r));
+  const validas = adaptadas.filter((r) => PRODUCTOS_VALIDOS.includes(r.producto));
+  const nuevas = validas.filter((r) => !recetasPublicadas.includes(r.id));
 
   if (nuevas.length > 0) {
-    console.log('[BUSQUEDA] Receta nueva de internet:', nuevas[0].plato, '- producto:', nuevas[0].producto, '- fuente:', nuevas[0].origen);
+    console.log('[BUSQUEDA] Receta nueva de IA:', nuevas[0].plato, '- producto:', nuevas[0].producto, '- fuente:', nuevas[0].origen);
     return nuevas[0];
   }
 
-  console.log('[BUSQUEDA] Sin recetas nuevas de internet. Se usará lista fija.');
+  console.log('[BUSQUEDA] Sin recetas nuevas de IA. Se usará lista fija.');
   return null;
 }

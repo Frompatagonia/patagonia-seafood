@@ -2,12 +2,14 @@
 /**
  * PROYECTO SOCIAL - LUPE / RECETAS - MODO BORRADOR (prueba, NO publica)
  *
- * Genera: guion (GPT) -> foto (DALL-E 3) -> voz (TTS) -> video 15s (FFmpeg)
+ * Genera: guion (Groq) -> foto (Pollinations) -> voz (Edge TTS) -> video 15s (FFmpeg)
  * y manda el video por WhatsApp al número de aprobación (+5492236885095).
  * NO publica en Instagram ni en Facebook.
  *
+ * Si falta GROQ_API_KEY: usa un guion de respaldo local y lo informa en resultado-lupe.json
+ * ("falta": "GROQ_API_KEY").
+ *
  * Uso: node "proyecto social/ROBOT/lupe-borrador.js" [id-receta]
- * Env: OPENAI_API_KEY, WHATSAPP_TOKEN, WHATSAPP_PHONE_NUMBER_ID, WHATSAPP_NUMERO_DESTINO
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
@@ -27,7 +29,19 @@ const RECETAS = [
   { id: 'merluza-al-horno', producto: 'merluza', plato: 'merluza al horno', utensilio: 'fuente de horno', vino: 'Sauvignon Blanc de Mendoza' }
 ];
 
-const res = { fecha: new Date().toISOString(), modo: 'borrador (NO publica)', ok: false, receta: null, pasos: {}, whatsapp: null, error: null };
+const hayGroq = !!(process.env.GROQ_API_KEY && String(process.env.GROQ_API_KEY).trim());
+
+const res = {
+  fecha: new Date().toISOString(),
+  modo: 'borrador (NO publica)',
+  motor: { guion: hayGroq ? 'Groq' : 'respaldo local (falta GROQ_API_KEY)', foto: 'Pollinations', voz: 'Edge TTS' },
+  falta: hayGroq ? null : 'GROQ_API_KEY',
+  ok: false,
+  receta: null,
+  pasos: {},
+  whatsapp: null,
+  error: null
+};
 const guardar = () => writeFileSync(RES, JSON.stringify(res, null, 2) + '\n', 'utf-8');
 
 try {
@@ -48,26 +62,28 @@ try {
 
   const guion = await generarGuionReceta({ producto: receta.producto, receta: receta.plato, vino: receta.vino, ganchoViral: gancho });
   res.pasos.guion = guion;
-  console.log('[LUPE] Guion OK');
+  console.log('[LUPE] Guion OK. Fuente:', res.motor.guion);
 
   const imgUrl = await generarFotoReceta({ producto: receta.producto, plato: receta.plato, utensilio: receta.utensilio });
-  const imagenRuta = join(OUT, `${receta.id}-foto.png`);
+  const imagenRuta = join(OUT, `$` + `{receta.id}-foto.png`);
   await descargarImagen(imgUrl, imagenRuta);
   res.pasos.foto = imagenRuta;
-  console.log('[LUPE] Foto OK');
+  res.pasos.foto_bytes = statSync(imagenRuta).size;
+  console.log('[LUPE] Foto OK (Pollinations):', res.pasos.foto_bytes, 'bytes');
 
-  const audioRuta = join(OUT, `${receta.id}-voz.mp3`);
+  const audioRuta = join(OUT, `$` + `{receta.id}-voz.mp3`);
   await generarVozLupe({ guion, destino: audioRuta });
   res.pasos.voz = audioRuta;
-  console.log('[LUPE] Voz OK');
+  res.pasos.voz_bytes = statSync(audioRuta).size;
+  console.log('[LUPE] Voz OK (Edge TTS):', res.pasos.voz_bytes, 'bytes');
 
-  const videoRuta = join(OUT, `${receta.id}-video.mp4`);
+  const videoRuta = join(OUT, `$` + `{receta.id}-video.mp4`);
   await armarVideoReceta({ imagenRuta, audioRuta, logoRuta: LOGO, salidaRuta: videoRuta, duracionSegundos: 15 });
   res.pasos.video = videoRuta;
   res.pasos.video_bytes = statSync(videoRuta).size;
   console.log('[LUPE] Video OK:', videoRuta, res.pasos.video_bytes, 'bytes');
 
-  const caption = `${receta.plato.toUpperCase()} - FROM PATAGONIA SEAFOOD\n\n${guion}\n\n${config.cierre_fijo || 'Probalas, son de From Patagonia Seafood.'}\n\n[BORRADOR - responde SI o NO]`;
+  const caption = `$` + `{receta.plato.toUpperCase()} - FROM PATAGONIA SEAFOOD\n\n$` + `{guion}\n\n$` + `{config.cierre_fijo || 'Probalas, son de From Patagonia Seafood.'}\n\n[BORRADOR - responde SI o NO]`;
   const wa = await enviarBorradorWhatsApp({ videoRuta, caption });
   res.whatsapp = wa;
   console.log('[LUPE] Borrador enviado por WhatsApp:', wa.messageId || '(sin id)');
