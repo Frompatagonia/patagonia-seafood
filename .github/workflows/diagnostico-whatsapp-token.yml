@@ -1,0 +1,134 @@
+name: Diagnostico token WhatsApp (temporal - solo lectura)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Diagnostico solo lectura (sin imprimir tokens)
+        env:
+          WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
+          WHATSAPP_APP_SECRET: ${{ secrets.WHATSAPP_APP_SECRET }}
+        run: |
+          set -u
+          API="https://graph.facebook.com/v22.0"
+          TMP="$(mktemp -d)"
+
+          echo "== Presencia de secrets (sin valores) =="
+          if [ -n "${WHATSAPP_TOKEN:-}" ]; then echo "WHATSAPP_TOKEN: presente"; else echo "WHATSAPP_TOKEN: FALTANTE"; fi
+          if [ -n "${WHATSAPP_PHONE_NUMBER_ID:-}" ]; then echo "WHATSAPP_PHONE_NUMBER_ID: presente"; else echo "WHATSAPP_PHONE_NUMBER_ID: FALTANTE"; fi
+          if [ -n "${WHATSAPP_APP_SECRET:-}" ]; then echo "WHATSAPP_APP_SECRET: presente"; else echo "WHATSAPP_APP_SECRET: FALTANTE"; fi
+
+          echo ""
+          echo "== 1) GET /v22.0/{WHATSAPP_PHONE_NUMBER_ID}?fields=display_phone_number,verified_name =="
+          if [ -z "${WHATSAPP_TOKEN:-}" ] || [ -z "${WHATSAPP_PHONE_NUMBER_ID:-}" ]; then
+            echo "OMITIDO: falta WHATSAPP_TOKEN o WHATSAPP_PHONE_NUMBER_ID"
+          else
+            CODE=$(curl -s -o "$TMP/phone.json" -w '%{http_code}' -H "Authorization: Bearer ${WHATSAPP_TOKEN}" "${API}/${WHATSAPP_PHONE_NUMBER_ID}?fields=display_phone_number,verified_name" || true)
+            echo "HTTP status: ${CODE}"
+            python3 - "$TMP/phone.json" <<'PY'
+          import json, sys
+          raw = open(sys.argv[1], encoding="utf-8", errors="replace").read()
+          try:
+              d = json.loads(raw)
+          except Exception:
+              print("Respuesta no JSON")
+              raise SystemExit(0)
+          err = d.get("error") if isinstance(d, dict) else None
+          if err:
+              print("error.code:", err.get("code"))
+              print("error.error_subcode:", err.get("error_subcode"))
+              print("error.message:", err.get("message"))
+          else:
+              print("display_phone_number:", d.get("display_phone_number"))
+              print("verified_name:", d.get("verified_name"))
+          PY
+          fi
+
+          echo ""
+          echo "== 2) GET /v22.0/me/permissions =="
+          if [ -z "${WHATSAPP_TOKEN:-}" ]; then
+            echo "OMITIDO: falta WHATSAPP_TOKEN"
+          else
+            CODE=$(curl -s -o "$TMP/perms.json" -w '%{http_code}' -H "Authorization: Bearer ${WHATSAPP_TOKEN}" "${API}/me/permissions" || true)
+            echo "HTTP status: ${CODE}"
+            python3 - "$TMP/perms.json" <<'PY'
+          import json, sys
+          raw = open(sys.argv[1], encoding="utf-8", errors="replace").read()
+          try:
+              d = json.loads(raw)
+          except Exception:
+              print("Respuesta no JSON")
+              raise SystemExit(0)
+          err = d.get("error") if isinstance(d, dict) else None
+          if err:
+              print("error.code:", err.get("code"))
+              print("error.error_subcode:", err.get("error_subcode"))
+              print("error.message:", err.get("message"))
+          else:
+              data = d.get("data") or []
+              granted = [x.get("permission") for x in data if str(x.get("status", "")).lower() == "granted"]
+              otras = [x.get("permission") for x in data if str(x.get("status", "")).lower() != "granted"]
+              print("permissions granted:", ", ".join([p for p in granted if p]) or "(ninguno)")
+              print("permissions no granted:", ", ".join([p for p in otras if p]) or "(ninguno)")
+          PY
+          fi
+
+          echo ""
+          echo "== 3) APP_ID en el repo + debug_token (solo si aparece APP_ID) =="
+          PATRON="(^|[^A-Za-z0-9_])(APP_ID|app_id)[\"' ]*[:=]"
+          APP_HITS="$(grep -rInE "$PATRON" . --include='*.js' --include='*.cjs' --include='*.mjs' --include='*.json' --include='*.yml' --include='*.yaml' --include='*.md' --include='*.txt' 2>/dev/null | grep -v '/node_modules/' | grep -v '^./.git/' | grep -v 'diagnostico-whatsapp-token.yml' | head -n 5 || true)"
+          APP_ID=""
+          if [ -n "${APP_HITS}" ]; then
+            APP_ID="$(printf '%s\n' "${APP_HITS}" | grep -oE '[0-9]{10,20}' | head -n 1 || true)"
+          fi
+          if [ -z "${APP_ID}" ]; then
+            echo "APP_ID NO ENCONTRADO"
+            echo "debug_token: OMITIDO (no hay APP_ID en el repo; no se inventa)"
+          elif [ -z "${WHATSAPP_TOKEN:-}" ]; then
+            echo "APP_ID: encontrado en el repo"
+            echo "debug_token: OMITIDO (falta WHATSAPP_TOKEN)"
+          elif [ -z "${WHATSAPP_APP_SECRET:-}" ]; then
+            echo "APP_ID: encontrado en el repo"
+            echo "debug_token: OMITIDO (falta WHATSAPP_APP_SECRET)"
+          else
+            echo "APP_ID: encontrado en el repo"
+            CODE=$(curl -s -o "$TMP/debug.json" -w '%{http_code}' -X POST "${API}/debug_token" --data-urlencode "input_token=${WHATSAPP_TOKEN}" --data-urlencode "access_token=${APP_ID}|${WHATSAPP_APP_SECRET}" || true)
+            echo "HTTP status: ${CODE}"
+            python3 - "$TMP/debug.json" <<'PY'
+          import json, sys
+          raw = open(sys.argv[1], encoding="utf-8", errors="replace").read()
+          try:
+              d = json.loads(raw)
+          except Exception:
+              print("Respuesta no JSON")
+              raise SystemExit(0)
+          err = d.get("error") if isinstance(d, dict) else None
+          if err:
+              print("error.code:", err.get("code"))
+              print("error.error_subcode:", err.get("error_subcode"))
+              print("error.message:", err.get("message"))
+          else:
+              info = d.get("data") or {}
+              print("is_valid:", info.get("is_valid"))
+              print("expires_at:", info.get("expires_at"))
+              print("issued_at:", info.get("issued_at"))
+              print("app_id:", info.get("app_id"))
+              print("scopes:", ", ".join(info.get("scopes") or []) or "(ninguno)")
+          PY
+          fi
+
+          echo ""
+          echo "== Fin diagnostico (solo lectura) =="
