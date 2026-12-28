@@ -1,0 +1,319 @@
+name: Diagnostico WhatsApp numeros + webhook dry-run (temporal)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - recuperado-proyecto-social
+    paths:
+      - '.github/workflows/diagnostico-whatsapp-temporal.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  numeros_waba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Consultar numeros WhatsApp (solo lectura)
+        env:
+          WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
+          WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
+        run: |
+          cat > /tmp/numeros-waba.mjs <<'NODE'
+          const API = 'https://graph.facebook.com/v22.0';
+          const TOKEN = process.env.WHATSAPP_TOKEN;
+          const PHONE_ID = process.env.WHATSAPP_PHONE_NUMBER_ID;
+
+          if (!TOKEN || !PHONE_ID) {
+            console.log('FALTA WHATSAPP_TOKEN o WHATSAPP_PHONE_NUMBER_ID');
+            process.exit(1);
+          }
+
+          const log = (...a) => console.log(...a);
+
+          async function graph(path, params) {
+            const url = new URL(API + path);
+            for (const [k, v] of Object.entries(params || {})) url.searchParams.set(k, v);
+            const res = await fetch(url, { headers: { Authorization: 'Bearer ' + TOKEN } });
+            const text = await res.text();
+            let json;
+            try { json = JSON.parse(text); } catch { json = { raw: text.slice(0, 200) }; }
+            return { status: res.status, json };
+          }
+
+          function errTxt(j) {
+            const e = j && j.error ? j.error : null;
+            if (!e) return '(sin error)';
+            return 'code=' + e.code + ' subcode=' + e.error_subcode + ' message=' + String(e.message || '').slice(0, 220);
+          }
+
+          function fin(dn) {
+            const d = String(dn || '').replace(/\D/g, '');
+            return d.slice(-4) || '(n/d)';
+          }
+
+          const wabas = new Set();
+          const add = (id) => { const s = String(id || ''); if (/^\d{6,}$/.test(s)) wabas.add(s); };
+
+          log('== A) Nodo del numero WHATSAPP_PHONE_NUMBER_ID ==');
+          {
+            const b = await graph('/' + PHONE_ID, { fields: 'id,display_phone_number,verified_name' });
+            log('HTTP', b.status);
+            if (b.json && b.json.error) log(errTxt(b.json));
+            else {
+              log('terminacion:', fin(b.json.display_phone_number));
+              log('display_phone_number:', b.json.display_phone_number);
+              log('verified_name:', b.json.verified_name);
+            }
+            for (const f of ['quality_rating', 'status', 'code_verification_status', 'platform_type', 'account_mode', 'name_status', 'is_official_business_account']) {
+              const r = await graph('/' + PHONE_ID, { fields: f });
+              if (r.json && r.json.error) log('campo ' + f + ': ERROR ' + errTxt(r.json));
+              else log('campo ' + f + ':', JSON.stringify(r.json ? r.json[f] : null));
+            }
+          }
+
+          log('');
+          log('== B) Descubrir WABA ID ==');
+          {
+            const intentos = [
+              ['me', '/me', { fields: 'id,name' }],
+              ['me/assigned_whatsapp_business_accounts', '/me/assigned_whatsapp_business_accounts', { fields: 'id,name' }],
+              ['phone/whatsapp_business_account (edge)', '/' + PHONE_ID + '/whatsapp_business_account', { fields: 'id,name' }],
+              ['phone fields whatsapp_business_account', '/' + PHONE_ID, { fields: 'whatsapp_business_account{id,name}' }],
+              ['me/businesses', '/me/businesses', { fields: 'id,name' }],
+            ];
+            for (const [label, path, params] of intentos) {
+              const r = await graph(path, params);
+              log('-- ' + label + ': HTTP ' + r.status);
+              if (r.json && r.json.error) { log('   ' + errTxt(r.json)); continue; }
+              const s = JSON.stringify(r.json);
+              log('   ' + (s.length > 500 ? s.slice(0, 500) + '...(cortado)' : s));
+              if (label === 'me/assigned_whatsapp_business_accounts') {
+                for (const it of (r.json && r.json.data) || []) add(it.id);
+              }
+              if (label.startsWith('phone')) {
+                if (r.json && r.json.whatsapp_business_account && r.json.whatsapp_business_account.id) add(r.json.whatsapp_business_account.id);
+                if (label.includes('(edge)') && r.json && r.json.id) add(r.json.id);
+              }
+              if (label === 'me/businesses') {
+                for (const b of (r.json && r.json.data) || []) {
+                  for (const sub of ['owned_whatsapp_business_accounts', 'client_whatsapp_business_accounts']) {
+                    const r2 = await graph('/' + b.id + '/' + sub, { fields: 'id,name' });
+                    log('   -- ' + b.id + '/' + sub + ': HTTP ' + r2.status);
+                    if (r2.json && r2.json.error) log('      ' + errTxt(r2.json));
+                    else {
+                      const s2 = JSON.stringify(r2.json);
+                      log('      ' + (s2.length > 400 ? s2.slice(0, 400) + '...(cortado)' : s2));
+                      for (const it of (r2.json && r2.json.data) || []) add(it.id);
+                    }
+                  }
+                }
+              }
+            }
+          }
+
+          log('');
+          log('== C) WABA IDs encontrados: ' + (wabas.size ? Array.from(wabas).join(', ') : '(ninguno)') + ' ==');
+
+          for (const w of wabas) {
+            log('');
+            log('== D) Numeros de WABA ' + w + ' ==');
+            let r = await graph('/' + w + '/phone_numbers', { fields: 'id,display_phone_number,verified_name,status,quality_rating,code_verification_status,platform_type,name_status' });
+            if (r.json && r.json.error) {
+              log('  intento full HTTP ' + r.status + ' ' + errTxt(r.json));
+              r = await graph('/' + w + '/phone_numbers', { fields: 'id,display_phone_number,verified_name,quality_rating' });
+            }
+            log('  HTTP', r.status);
+            if (r.json && r.json.error) { log('  ' + errTxt(r.json)); continue; }
+            const arr = (r.json && r.json.data) || [];
+            log('  cantidad:', arr.length);
+            for (const n of arr) {
+              const extra = {};
+              for (const f of ['status', 'code_verification_status', 'platform_type', 'name_status']) {
+                if (n[f] === undefined) {
+                  const rr = await graph('/' + n.id, { fields: f });
+                  if (!rr.json || !rr.json.error) extra[f] = rr.json ? rr.json[f] : null;
+                }
+              }
+              let quality = n.quality_rating;
+              if (quality === undefined) {
+                const rq = await graph('/' + n.id, { fields: 'quality_rating' });
+                if (rq.json && !rq.json.error) quality = rq.json.quality_rating;
+              }
+              log('  ---');
+              log('  terminacion:', fin(n.display_phone_number));
+              log('  verified_name:', n.verified_name);
+              log('  status:', n.status !== undefined ? n.status : (extra.status !== undefined ? extra.status : '(no disponible)'));
+              log('  quality_rating:', quality !== undefined ? quality : '(no disponible)');
+              log('  phone_number_id:', n.id);
+              log('  code_verification_status:', n.code_verification_status !== undefined ? n.code_verification_status : (extra.code_verification_status !== undefined ? extra.code_verification_status : '(no disponible)'));
+              if (n.platform_type || extra.platform_type) log('  platform_type:', n.platform_type || extra.platform_type);
+              if (n.name_status || extra.name_status) log('  name_status:', n.name_status || extra.name_status);
+            }
+          }
+
+          if (!wabas.size) {
+            log('');
+            log('RESULTADO: no se pudo resolver el WABA ID con este token (ver intentos en B). Solo se informa el nodo del numero de prueba de la seccion A.');
+          }
+          NODE
+          node /tmp/numeros-waba.mjs
+
+  webhook_dryrun:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Prueba en seco del webhook (sin red real)
+        run: |
+          cat > /tmp/test-webhook.mjs <<'NODE'
+          import crypto from 'node:crypto';
+          import { pathToFileURL } from 'node:url';
+
+          const mod = await import(pathToFileURL(process.env.WORKER_PATH).href);
+          const worker = mod.default;
+
+          const ENV = {
+            WHATSAPP_VERIFY_TOKEN: 'verify-token-de-prueba',
+            WHATSAPP_APP_SECRET: 'app-secret-de-prueba',
+            GH_PAT: 'ghp_token_falso_solo_test',
+            GITHUB_REPO: 'Frompatagonia/patagonia-seafood',
+            GH_BRANCH: 'recuperado-proyecto-social',
+          };
+
+          let calls = [];
+          globalThis.fetch = async (url, opts = {}) => {
+            const u = String(url);
+            const method = String(opts.method || 'GET').toUpperCase();
+            calls.push({ method, url: u.replace('https://api.github.com', ''), body: opts.body ? String(opts.body) : '' });
+            if (u.includes('/contents/')) {
+              if (method === 'GET') return new Response(JSON.stringify({ message: 'Not Found' }), { status: 404, headers: { 'content-type': 'application/json' } });
+              return new Response(JSON.stringify({ content: { sha: 'fake-sha' } }), { status: 200, headers: { 'content-type': 'application/json' } });
+            }
+            if (u.includes('/dispatches')) return new Response('', { status: 204 });
+            return new Response('{}', { status: 200, headers: { 'content-type': 'application/json' } });
+          };
+
+          function firmar(body, secret = ENV.WHATSAPP_APP_SECRET) {
+            return 'sha256=' + crypto.createHmac('sha256', secret).update(body, 'utf8').digest('hex');
+          }
+
+          function cuerpo({ from = '5492236885095', texto = 'SI', tipo = 'text' } = {}) {
+            const msg = tipo === 'text'
+              ? { from, id: 'wamid.test', timestamp: '1700000000', type: 'text', text: { body: texto } }
+              : { from, id: 'wamid.test', timestamp: '1700000000', type: tipo };
+            return JSON.stringify({
+              object: 'whatsapp_business_account',
+              entry: [{ id: 'WABA_ID_PRUEBA', changes: [{ field: 'messages', value: {
+                messaging_product: 'whatsapp',
+                metadata: { display_phone_number: '15551738888', phone_number_id: 'PNID_PRUEBA' },
+                messages: [msg]
+              } }] }]
+            });
+          }
+
+          async function postWebhook(body, signature) {
+            const headers = { 'content-type': 'application/json' };
+            if (signature !== null) headers['x-hub-signature-256'] = signature;
+            return worker.fetch(new Request('https://worker.local/webhook/whatsapp', { method: 'POST', headers, body }), ENV, {});
+          }
+
+          function resumenCalls() {
+            return calls.map((c) => {
+              let b = c.body;
+              if (b && b.length > 260) b = b.slice(0, 260) + '...';
+              return '    ' + c.method + ' ' + c.url + (b ? ' | body=' + b.replace(/\s+/g, ' ') : '');
+            }).join('\n');
+          }
+
+          let ok = true;
+          function check(nombre, cond, extra) {
+            if (!cond) ok = false;
+            console.log('[' + (cond ? 'PASS' : 'FAIL') + '] ' + nombre + (extra ? ' -> ' + extra : ''));
+          }
+
+          calls = [];
+          {
+            const r = await worker.fetch(new Request('https://worker.local/webhook/whatsapp?hub.mode=subscribe&hub.verify_token=' + ENV.WHATSAPP_VERIFY_TOKEN + '&hub.challenge=RETO123'), ENV, {});
+            const t = await r.text();
+            check('GET verificacion token correcto', r.status === 200 && t === 'RETO123', 'HTTP ' + r.status + ' body=' + t);
+            const r2 = await worker.fetch(new Request('https://worker.local/webhook/whatsapp?hub.mode=subscribe&hub.verify_token=otro&hub.challenge=RETO123'), ENV, {});
+            check('GET verificacion token incorrecto', r2.status === 403, 'HTTP ' + r2.status);
+          }
+
+          calls = [];
+          {
+            const body = cuerpo({ from: '5492236885095', texto: 'SI' });
+            const r = await postWebhook(body, firmar(body));
+            const t = await r.text();
+            const put = calls.find((c) => c.method === 'PUT' && c.url.includes('/contents/'));
+            const disp = calls.find((c) => c.method === 'POST' && c.url.includes('/dispatches'));
+            check('POST firma valida SI (desde ...5095)', r.status === 200 && t === 'OK', 'HTTP ' + r.status + ' body=' + t);
+            check('  escribe estado-whatsapp.json (PUT contents)', !!put, put ? put.url : 'sin PUT');
+            check('  dispatch con respuesta SI', !!disp && disp.body.includes('"respuesta":"SI"'), disp ? disp.body.replace(/\s+/g, ' ').slice(0, 200) : 'sin dispatch');
+            console.log('  llamadas:');
+            console.log(resumenCalls());
+          }
+
+          calls = [];
+          {
+            const body = cuerpo({ from: '5492236885095', texto: 'NO' });
+            const r = await postWebhook(body, firmar(body));
+            const t = await r.text();
+            const disp = calls.find((c) => c.method === 'POST' && c.url.includes('/dispatches'));
+            check('POST firma valida NO (desde ...5095)', r.status === 200 && t === 'OK', 'HTTP ' + r.status + ' body=' + t);
+            check('  dispatch con respuesta NO', !!disp && disp.body.includes('"respuesta":"NO"'), disp ? disp.body.replace(/\s+/g, ' ').slice(0, 200) : 'sin dispatch');
+          }
+
+          calls = [];
+          {
+            const body = cuerpo({ from: '5492236885095', texto: 'SI' });
+            const r = await postWebhook(body, firmar(body, 'secreto-equivocado'));
+            const t = await r.text();
+            check('POST firma invalida -> 401 y sin llamadas a GitHub', r.status === 401 && calls.length === 0, 'HTTP ' + r.status + ' body=' + t + ' calls=' + calls.length);
+          }
+
+          calls = [];
+          {
+            const body = cuerpo({ from: '5492236811111', texto: 'SI' });
+            const r = await postWebhook(body, firmar(body));
+            const t = await r.text();
+            check('POST firma valida desde otro numero -> 200 Ignorado y sin llamadas a GitHub', r.status === 200 && t === 'Ignorado' && calls.length === 0, 'HTTP ' + r.status + ' body=' + t + ' calls=' + calls.length);
+          }
+
+          calls = [];
+          {
+            const body = cuerpo({ from: '5492236885095', texto: 'HOLA' });
+            const r = await postWebhook(body, firmar(body));
+            const t = await r.text();
+            check('POST firma valida texto HOLA -> 200 Ignorado y sin llamadas a GitHub', r.status === 200 && t === 'Ignorado' && calls.length === 0, 'HTTP ' + r.status + ' body=' + t + ' calls=' + calls.length);
+          }
+
+          calls = [];
+          {
+            const body = cuerpo({ from: '5492236885095', texto: 'SI' });
+            const r = await postWebhook(body, null);
+            check('POST sin firma -> 401', r.status === 401, 'HTTP ' + r.status);
+          }
+
+          console.log('');
+          console.log(ok ? 'RESULTADO GLOBAL: TODO OK' : 'RESULTADO GLOBAL: HAY FALLAS');
+          process.exit(ok ? 0 : 1);
+          NODE
+          WORKER_PATH="$GITHUB_WORKSPACE/proyecto social/ROBOT/webhook-whatsapp.js" node /tmp/test-webhook.mjs
