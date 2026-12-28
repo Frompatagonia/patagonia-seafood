@@ -9,10 +9,20 @@
 //    antes encodeURIComponent(path) convertía la "/" en %2F y rompía la ruta en GitHub.
 //  - rama: ya no escribe en 'main'; usa env.GH_BRANCH (default 'recuperado-proyecto-social').
 //  - Buffer: sigue usandose; requiere compatibility_flags = ["nodejs_compat"] en wrangler.toml.
+//
+// [FIX 2026-12-28] Endurecido para produccion:
+//  - Solo se procesan mensajes de texto "SI" o "NO" enviados DESDE el numero destino
+//    terminado en 5095. Cualquier otro numero o mensaje se ignora y se responde 200 igual.
+//  - Si falta WHATSAPP_APP_SECRET (POST) o WHATSAPP_VERIFY_TOKEN (GET), falla cerrado.
+//  - Una vez validados firma + remitente, SIEMPRE se responde 200 a Meta; si GitHub falla
+//    se registra en console.error (sin exponer tokens) y no se le devuelve error a Meta.
+//  - repository_dispatch a robot-publicar con client_payload { respuesta, modo: 'prueba' }.
 // ============================================
 
 const STATE_PATH = 'proyecto social/ROBOT/estado-whatsapp.json';
 const DEFAULT_BRANCH = 'recuperado-proyecto-social';
+const NUMERO_AUTORIZADO_SUFIJO = '5095';
+const DISPATCH_EVENT = 'whatsapp-respuesta';
 
 export default {
   async fetch(request, env, ctx) {
@@ -23,55 +33,93 @@ export default {
     }
 
     if (request.method === 'GET') {
-      const mode = url.searchParams.get('hub.mode');
-      const token = url.searchParams.get('hub.verify_token');
-      const challenge = url.searchParams.get('hub.challenge');
-
-      if (mode === 'subscribe' && token === env.WHATSAPP_VERIFY_TOKEN) {
-        return new Response(challenge, { status: 200 });
-      }
-      return new Response('Forbidden', { status: 403 });
+      return verificarWebhook(url, env);
     }
 
     if (request.method === 'POST') {
-      const signature = request.headers.get('x-hub-signature-256');
-      if (!signature) {
-        return new Response('Falta firma', { status: 401 });
-      }
-
-      const body = await request.text();
-      const expected = 'sha256=' + await hmacSha256(env.WHATSAPP_APP_SECRET, body);
-
-      if (!timingSafeEqual(signature, expected)) {
-        return new Response('Firma invalida', { status: 401 });
-      }
-
-      let json;
-      try { json = JSON.parse(body); } catch {
-        return new Response('JSON invalido', { status: 400 });
-      }
-
-      const texto = extraerTextoWhatsApp(json);
-
-      if (texto === 'SI' || texto === 'NO') {
-        await escribirEstadoGitHub(env, texto);
-        await dispatchGitHub(env, texto);
-        return new Response('OK', { status: 200 });
-      }
-
-      return new Response('Ignorado', { status: 200 });
+      return recibirMensaje(request, env);
     }
 
     return new Response('Method not allowed', { status: 405 });
   }
 };
 
+// -------------------- GET: verificacion de Meta --------------------
+
+function verificarWebhook(url, env) {
+  const mode = url.searchParams.get('hub.mode');
+  const token = url.searchParams.get('hub.verify_token');
+  const challenge = url.searchParams.get('hub.challenge');
+
+  if (!env.WHATSAPP_VERIFY_TOKEN) {
+    return new Response('Falta configuracion', { status: 500 });
+  }
+
+  if (mode === 'subscribe' && token === env.WHATSAPP_VERIFY_TOKEN) {
+    return new Response(challenge || '', { status: 200 });
+  }
+
+  return new Response('Forbidden', { status: 403 });
+}
+
+// -------------------- POST: mensajes de WhatsApp --------------------
+
+async function recibirMensaje(request, env) {
+  const signature = request.headers.get('x-hub-signature-256');
+  if (!signature) {
+    return new Response('Falta firma', { status: 401 });
+  }
+
+  if (!env.WHATSAPP_APP_SECRET) {
+    return new Response('Falta configuracion', { status: 500 });
+  }
+
+  const body = await request.text();
+  const expected = 'sha256=' + await hmacSha256(env.WHATSAPP_APP_SECRET, body);
+
+  if (!timingSafeEqual(signature, expected)) {
+    return new Response('Firma invalida', { status: 401 });
+  }
+
+  let json;
+  try { json = JSON.parse(body); } catch {
+    return new Response('JSON invalido', { status: 400 });
+  }
+
+  const mensaje = extraerMensajeWhatsApp(json);
+
+  // Solo SI / NO, y solo desde el numero autorizado (terminacion 5095).
+  if (!mensaje || !esNumeroAutorizado(mensaje.from)) {
+    return new Response('Ignorado', { status: 200 });
+  }
+
+  const texto = mensaje.texto;
+  if (texto !== 'SI' && texto !== 'NO') {
+    return new Response('Ignorado', { status: 200 });
+  }
+
+  try {
+    await escribirEstadoGitHub(env, texto);
+    await dispatchGitHub(env, texto);
+  } catch (err) {
+    // Despues de firma valida, Meta siempre recibe 200 (si no, reintenta en loop).
+    console.error('[webhook] error avisando a GitHub:', String((err && err.message) || err));
+  }
+
+  return new Response('OK', { status: 200 });
+}
+
+/** Autorizado = numero del remitente (solo digitos) termina en 5095. */
+function esNumeroAutorizado(from) {
+  const digitos = String(from || '').replace(/\D/g, '');
+  return digitos.length >= 4 && digitos.endsWith(NUMERO_AUTORIZADO_SUFIJO);
+}
+
 // -------------------- Helpers --------------------
 
 async function hmacSha256(secret, data) {
   const key = await crypto.subtle.importKey(
-    'raw',
-    new TextEncoder().encode(secret),
+    'raw', new TextEncoder().encode(secret),
     { name: 'HMAC', hash: 'SHA-256' },
     false,
     ['sign']
@@ -91,19 +139,23 @@ function timingSafeEqual(a, b) {
   return result === 0;
 }
 
-function extraerTextoWhatsApp(json) {
+/** Devuelve { from (solo digitos), texto (MAYUSCULAS) } o null si no hay mensaje. */
+function extraerMensajeWhatsApp(json) {
   try {
     const entry = json.entry?.[0];
-    if (!entry) return '';
+    if (!entry) return null;
     const change = entry.changes?.[0];
-    if (!change) return '';
-    const messages = change.value?.messages;
-    if (!messages || messages.length === 0) return '';
+    if (!change) return null;
+    const value = change.value || {};
+    const messages = value.messages;
+    if (!Array.isArray(messages) || messages.length === 0) return null;
     const msg = messages[0];
-    if (msg.type !== 'text') return '';
-    return (msg.text?.body || '').trim().toUpperCase();
+    const from = String(msg.from || '').replace(/\D/g, '');
+    if (msg.type !== 'text') return { from, texto: '' };
+    const texto = String(msg.text?.body || '').trim().toUpperCase();
+    return { from, texto };
   } catch {
-    return '';
+    return null;
   }
 }
 
@@ -141,7 +193,7 @@ async function escribirEstadoGitHub(env, respuesta) {
   };
   const content = Buffer.from(JSON.stringify(payload, null, 2)).toString('base64');
 
-  await fetch(url, {
+  const putRes = await fetch(url, {
     method: 'PUT',
     headers: {
       Authorization: `token ${env.GH_PAT}`,
@@ -155,13 +207,16 @@ async function escribirEstadoGitHub(env, respuesta) {
       branch
     })
   });
+  if (!putRes.ok) {
+    console.error('[webhook] estado GitHub HTTP', putRes.status);
+  }
 }
 
 async function dispatchGitHub(env, respuesta) {
   const repo = env.GITHUB_REPO;
   const url = `https://api.github.com/repos/${repo}/dispatches`;
 
-  await fetch(url, {
+  const res = await fetch(url, {
     method: 'POST',
     headers: {
       Authorization: `token ${env.GH_PAT}`,
@@ -170,8 +225,11 @@ async function dispatchGitHub(env, respuesta) {
       'User-Agent': 'whatsapp-webhook'
     },
     body: JSON.stringify({
-      event_type: 'whatsapp-respuesta',
-      client_payload: { respuesta }
+      event_type: DISPATCH_EVENT,
+      client_payload: { respuesta, modo: 'prueba' }
     })
   });
+  if (!res.ok) {
+    console.error('[webhook] dispatch GitHub HTTP', res.status);
+  }
 }
