@@ -1,0 +1,200 @@
+name: Test ventana 24h WhatsApp (temporal)
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - recuperado-proyecto-social
+    paths:
+      - '.github/workflows/diagnostico-ventana-whatsapp.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test_ventana:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Dry-run ventana 24h (fetch mockeado, sin red real)
+        run: |
+          cat > /tmp/test-ventana.mjs <<'NODE'
+          import crypto from 'node:crypto';
+          import { pathToFileURL } from 'node:url';
+          import { mkdtempSync, writeFileSync, readFileSync } from 'node:fs';
+          import { tmpdir } from 'node:os';
+          import { join } from 'node:path';
+
+          const WS = process.env.GITHUB_WORKSPACE;
+          const TMP = mkdtempSync(join(tmpdir(), 'wa-ventana-'));
+          const ESTADO = join(TMP, 'estado-whatsapp.json');
+          const VIDEO = join(TMP, 'gambas-al-ajillo-video.mp4');
+
+          process.env.WHATSAPP_TOKEN = 'token-falso-test';
+          process.env.WHATSAPP_PHONE_NUMBER_ID = 'pnid-falso-test';
+          process.env.WHATSAPP_NUMERO_DESTINO = '+5490000000000';
+          process.env.ESTADO_WHATSAPP_PATH = ESTADO;
+          process.env.TELEGRAM_BOT_TOKEN = 'tg-token-falso';
+          process.env.TELEGRAM_CHAT_ID = '999';
+          delete process.env.GH_PAT;
+          delete process.env.GH_REPO;
+          delete process.env.ZOHO_CLIENT_ID;
+
+          const worker = (await import(pathToFileURL(join(WS, 'proyecto social', 'ROBOT', 'webhook-whatsapp.js')).href)).default;
+          const wa = await import(pathToFileURL(join(WS, 'proyecto social', 'ROBOT', 'lib', 'whatsapp.js')).href);
+
+          let calls = [];
+          const ESTADO_REMOTO = { respuesta: 'NO', receta_id: 'gambas-al-ajillo', recibida: '2026-12-27T10:00:00.000Z' };
+
+          globalThis.fetch = async (url, opts = {}) => {
+            const u = String(url);
+            const method = String(opts.method || 'GET').toUpperCase();
+            calls.push({ method, url: u, body: opts.body ? String(opts.body) : '' });
+            if (u.includes('api.github.com') && u.includes('/contents/')) {
+              if (method === 'GET') {
+                return new Response(JSON.stringify({ sha: 'sha-viejo', content: Buffer.from(JSON.stringify(ESTADO_REMOTO)).toString('base64') }), { status: 200, headers: { 'content-type': 'application/json' } });
+              }
+              return new Response(JSON.stringify({ content: { sha: 'sha-nuevo' } }), { status: 200, headers: { 'content-type': 'application/json' } });
+            }
+            if (u.includes('/dispatches')) return new Response(null, { status: 204 });
+            if (u.includes('api.telegram.org')) return new Response(JSON.stringify({ ok: true }), { status: 200, headers: { 'content-type': 'application/json' } });
+            if (u.includes('graph.facebook.com') && u.endsWith('/media')) return new Response(JSON.stringify({ id: 'MEDIA_ID_1' }), { status: 200, headers: { 'content-type': 'application/json' } });
+            if (u.includes('graph.facebook.com')) return new Response(JSON.stringify({ messages: [{ id: 'wamid.ENVIADO' }] }), { status: 200, headers: { 'content-type': 'application/json' } });
+            return new Response('{}', { status: 200, headers: { 'content-type': 'application/json' } });
+          };
+
+          let ok = true;
+          function check(nombre, cond, extra) {
+            if (!cond) ok = false;
+            console.log('[' + (cond ? 'PASS' : 'FAIL') + '] ' + nombre + (extra !== undefined ? ' -> ' + extra : ''));
+          }
+
+          const WENV = { WHATSAPP_VERIFY_TOKEN: 'v-test', WHATSAPP_APP_SECRET: 'a-test', GH_PAT: 'ghp_falso', GITHUB_REPO: 'Frompatagonia/patagonia-seafood', GH_BRANCH: 'recuperado-proyecto-social' };
+          const firmar = (body) => 'sha256=' + crypto.createHmac('sha256', WENV.WHATSAPP_APP_SECRET).update(body, 'utf8').digest('hex');
+
+          function payload({ from = '5492236885095', texto = 'HOLA' } = {}) {
+            return JSON.stringify({
+              object: 'whatsapp_business_account',
+              entry: [{ id: 'W', changes: [{ field: 'messages', value: {
+                messaging_product: 'whatsapp',
+                metadata: { display_phone_number: '15550000', phone_number_id: 'PNID' },
+                messages: [{ from, id: 'wamid.t', timestamp: '1', type: 'text', text: { body: texto } }]
+              } }] }]
+            });
+          }
+
+          async function postWA(body, sig) {
+            return worker.fetch(new Request('https://worker.local/webhook/whatsapp', {
+              method: 'POST',
+              headers: { 'content-type': 'application/json', 'x-hub-signature-256': sig },
+              body
+            }), WENV, {});
+          }
+
+          function putContent() {
+            const put = calls.find((x) => x.method === 'PUT' && x.url.includes('/contents/'));
+            if (!put) return null;
+            const body = JSON.parse(put.body);
+            return JSON.parse(Buffer.from(body.content, 'base64').toString('utf-8'));
+          }
+
+          // 1) HOLA desde 5095
+          calls = [];
+          {
+            const b = payload({ texto: 'HOLA' });
+            const r = await postWA(b, firmar(b));
+            const t = await r.text();
+            const st = putContent();
+            check('HOLA 5095: HTTP 200 Ignorado', r.status === 200 && t === 'Ignorado', 'HTTP ' + r.status + ' body=' + t);
+            check('HOLA 5095: actualiza ultimo_mensaje_5095', !!(st && st.ultimo_mensaje_5095 && Math.abs(Date.parse(st.ultimo_mensaje_5095) - Date.now()) < 60000), st && st.ultimo_mensaje_5095);
+            check('HOLA 5095: preserva receta_id/respuesta/recibida', !!(st && st.receta_id === 'gambas-al-ajillo' && st.respuesta === 'NO' && st.recibida === '2026-12-27T10:00:00.000Z'), JSON.stringify({ receta_id: st && st.receta_id, respuesta: st && st.respuesta }));
+            const nd = calls.filter((x) => x.url.includes('/dispatches')).length;
+            check('HOLA 5095: NO dispara dispatch', nd === 0, 'dispatches=' + nd);
+          }
+
+          // 2) SI desde 5095
+          calls = [];
+          {
+            const b = payload({ texto: 'SI' });
+            const r = await postWA(b, firmar(b));
+            const t = await r.text();
+            const st = putContent();
+            const disp = calls.find((x) => x.method === 'POST' && x.url.includes('/dispatches'));
+            let pl = null;
+            try { pl = disp ? JSON.parse(disp.body).client_payload : null; } catch { pl = null; }
+            check('SI 5095: HTTP 200 OK', r.status === 200 && t === 'OK', 'HTTP ' + r.status + ' body=' + t);
+            check('SI 5095: actualiza ultimo_mensaje_5095 + respuesta SI', !!(st && st.ultimo_mensaje_5095 && st.respuesta === 'SI'), JSON.stringify({ u: st && st.ultimo_mensaje_5095, r: st && st.respuesta }));
+            check('SI 5095: preserva receta_id', !!(st && st.receta_id === 'gambas-al-ajillo'), st && st.receta_id);
+            check('SI 5095: dispatch modo prueba', !!(pl && pl.respuesta === 'SI' && pl.modo === 'prueba'), JSON.stringify(pl));
+          }
+
+          // 3) Otro numero
+          calls = [];
+          {
+            const b = payload({ from: '5492236811111', texto: 'SI' });
+            const r = await postWA(b, firmar(b));
+            const t = await r.text();
+            check('Otro numero: 200 Ignorado y NO escribe nada', r.status === 200 && t === 'Ignorado' && calls.length === 0, 'HTTP ' + r.status + ' body=' + t + ' calls=' + calls.length);
+          }
+
+          writeFileSync(VIDEO, Buffer.from('fakevideo'));
+
+          // 4) Ventana abierta: envia
+          writeFileSync(ESTADO, JSON.stringify({ ultimo_mensaje_5095: new Date(Date.now() - 3600000).toISOString(), receta_id: 'gambas-al-ajillo' }, null, 2));
+          calls = [];
+          {
+            const r = await wa.enviarBorradorWhatsApp({ videoRuta: VIDEO, caption: 'CAPTION TEST', archivoEstado: ESTADO });
+            const media = calls.filter((x) => x.url.includes('graph.facebook.com') && x.url.endsWith('/media')).length;
+            const msg = calls.filter((x) => x.url.includes('graph.facebook.com') && x.url.endsWith('/messages')).length;
+            check('Ventana abierta: envia (enviado true + messageId)', r.enviado === true && r.messageId === 'wamid.ENVIADO', JSON.stringify({ enviado: r.enviado, id: r.messageId }));
+            check('Ventana abierta: llama WhatsApp mock (media + messages)', media === 1 && msg === 1, 'media=' + media + ' messages=' + msg);
+            check('Ventana abierta: no usa plantilla', calls.filter((x) => /template/i.test(x.url) || /template/i.test(x.body)).length === 0);
+          }
+
+          // 5) Ventana cerrada (sin dato): NO envia, deja pendiente
+          writeFileSync(ESTADO, JSON.stringify({ receta_id: 'gambas-al-ajillo', respuesta: 'SI', recibida: '2026-12-27T10:00:00.000Z' }, null, 2));
+          calls = [];
+          {
+            const r = await wa.enviarBorradorWhatsApp({ videoRuta: VIDEO, caption: 'CAPTION TEST', archivoEstado: ESTADO });
+            const wapp = calls.filter((x) => x.url.includes('graph.facebook.com')).length;
+            const tg = calls.filter((x) => x.url.includes('api.telegram.org/sendMessage')).length;
+            const st = JSON.parse(readFileSync(ESTADO, 'utf-8'));
+            check('Ventana cerrada (sin dato): NO envia WhatsApp', r.enviado === false && r.pendiente === true && r.motivo === 'sin_ultimo_mensaje_5095' && wapp === 0, JSON.stringify({ enviado: r.enviado, pendiente: r.pendiente, motivo: r.motivo, wapp: wapp }));
+            check('Ventana cerrada: deja pendiente en estado (preserva datos)', !!(st.pendiente && st.pendiente.receta_id === 'gambas-al-ajillo' && st.respuesta === 'SI' && st.recibida === '2026-12-27T10:00:00.000Z'), JSON.stringify(st.pendiente));
+            check('Ventana cerrada: avisa por Telegram', tg >= 1 && r.aviso && r.aviso.canal === 'telegram', JSON.stringify(r.aviso));
+          }
+
+          // 6) Ventana vencida (>24h): NO envia
+          writeFileSync(ESTADO, JSON.stringify({ ultimo_mensaje_5095: new Date(Date.now() - 25 * 3600 * 1000).toISOString(), receta_id: 'merluza-al-horno' }, null, 2));
+          calls = [];
+          {
+            const r = await wa.enviarBorradorWhatsApp({ videoRuta: VIDEO, caption: 'C2', archivoEstado: ESTADO });
+            const wapp = calls.filter((x) => x.url.includes('graph.facebook.com')).length;
+            check('Ventana vencida >24h: NO envia WhatsApp', r.enviado === false && r.motivo === 'ventana_vencida' && wapp === 0, JSON.stringify({ enviado: r.enviado, motivo: r.motivo, horas: r.ventana && r.ventana.horas_desde, wapp: wapp }));
+          }
+
+          // 7) Pendiente + ventana abierta: la proxima corrida envia
+          writeFileSync(ESTADO, JSON.stringify({ ultimo_mensaje_5095: new Date(Date.now() - 60000).toISOString(), receta_id: 'gambas-al-ajillo', pendiente: { receta_id: 'gambas-al-ajillo', creado: '2026-12-28T10:00:00.000Z' } }, null, 2));
+          calls = [];
+          {
+            const r = await wa.enviarBorradorWhatsApp({ videoRuta: VIDEO, caption: 'C3', archivoEstado: ESTADO, pendientePrevio: true });
+            const st = JSON.parse(readFileSync(ESTADO, 'utf-8'));
+            check('Pendiente + ventana abierta: envia y marca trasPendiente', r.enviado === true && r.trasPendiente === true && r.messageId === 'wamid.ENVIADO', JSON.stringify({ enviado: r.enviado, trasPendiente: r.trasPendiente }));
+            check('Pendiente + ventana abierta: limpia pendiente y preserva estado', st.pendiente === undefined && !!st.ultimo_mensaje_5095 && st.receta_id === 'gambas-al-ajillo', JSON.stringify({ pendiente: st.pendiente, u: st.ultimo_mensaje_5095 }));
+          }
+
+          console.log('');
+          console.log(ok ? 'RESULTADO GLOBAL: TODO OK' : 'RESULTADO GLOBAL: HAY FALLAS');
+          process.exit(ok ? 0 : 1);
+          NODE
+          node /tmp/test-ventana.mjs
