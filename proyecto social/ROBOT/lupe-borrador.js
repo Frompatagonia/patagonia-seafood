@@ -9,6 +9,11 @@
  * Si falta GROQ_API_KEY: usa un guion de respaldo local y lo informa en resultado-lupe.json
  * ("falta": "GROQ_API_KEY").
  *
+ * [2026-12-28] Ventana 24h: si estado-whatsapp.json NO tiene un mensaje del 5095 de las
+ * últimas 24 horas, enviarBorradorWhatsApp() NO manda WhatsApp: deja el borrador PENDIENTE
+ * y avisa por Telegram/mail. Si la corrida anterior dejó un pendiente y ahora la ventana
+ * está abierta, esta corrida lo envía (se informa trasPendiente).
+ *
  * Uso: node "proyecto social/ROBOT/lupe-borrador.js" [id-receta]
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from 'node:fs';
@@ -22,6 +27,15 @@ const ROOT = join(process.cwd(), 'proyecto social');
 const OUT = join(ROOT, 'ROBOT', 'salida');
 const RES = join(ROOT, 'ROBOT', 'resultado-lupe.json');
 const LOGO = join(ROOT, 'INSUMOS', 'logo.png');
+
+// ¿La corrida anterior dejó un borrador PENDIENTE por ventana WhatsApp cerrada?
+let pendientePrevio = false;
+try {
+  if (existsSync(RES)) {
+    const prev = JSON.parse(readFileSync(RES, 'utf-8'));
+    pendientePrevio = !!(prev && prev.whatsapp && prev.whatsapp.pendiente === true);
+  }
+} catch { pendientePrevio = false; }
 
 const RECETAS = [
   { id: 'gambas-al-ajillo', producto: 'gambas peladas', plato: 'gambas al ajillo', utensilio: 'sartén', vino: 'Torrontés de Salta' },
@@ -84,9 +98,15 @@ try {
   console.log('[LUPE] Video OK:', videoRuta, res.pasos.video_bytes, 'bytes');
 
   const caption = `${receta.plato.toUpperCase()} - FROM PATAGONIA SEAFOOD\n\n${guion}\n\n${config.cierre_fijo || 'Probalas, son de From Patagonia Seafood.'}\n\n[BORRADOR - responde SI o NO]`;
-  const wa = await enviarBorradorWhatsApp({ videoRuta, caption });
+  const wa = await enviarBorradorWhatsApp({ videoRuta, caption, pendientePrevio });
   res.whatsapp = wa;
-  console.log('[LUPE] Borrador enviado por WhatsApp:', wa.messageId || '(sin id)');
+  if (wa && wa.enviado) {
+    console.log('[LUPE] Borrador enviado por WhatsApp:', wa.messageId || '(sin id)', wa.trasPendiente ? '(era el pendiente de la corrida anterior)' : '');
+  } else if (wa && wa.pendiente) {
+    console.log('[LUPE] Ventana WhatsApp 24h CERRADA (' + wa.motivo + '). Borrador PENDIENTE en cola: NO se envio WhatsApp.');
+  } else {
+    console.log('[LUPE] WhatsApp sin envio:', JSON.stringify(wa));
+  }
 
   res.ok = true;
   guardar();
