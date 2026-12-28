@@ -1,10 +1,24 @@
 [
   {
     "fecha": "2026-12-28",
+    "titulo": "Monitoreo Satelital de Buques Pesqueros",
+    "fuente": "MAGyP",
+    "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
+    "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "Desembarques de Capturas Marítimas (2026)",
+    "fuente": "MAGyP",
+    "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
+    "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
+  },
+  {
+    "fecha": "2026-12-28",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 27.DIC.2026 22:11HS."
+    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 28.DIC.2026 09:51HS."
   },
   {
     "fecha": "2026-12-28",
@@ -29,10 +43,45 @@
   },
   {
     "fecha": "2026-12-28",
+    "titulo": "Langostino en Chubut: la flota volvió al mar y las descargas superan las 47.000 toneladas",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/langostino-en-chubut-la-flota-volvio-al-mar-y-las-descargas-superan-las-47000-toneladas/",
+    "resumen": "El complejo langostinero chubutense retomó a pleno la actividad tras el receso navideño. La flota opera sobre dos concentraciones del recurso situadas a escasa distancia de Puerto Rawson, con buenos rendimientos y predominio de tallas comerciales L1 y L2."
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "Corvina rubia: Argentina y Uruguay acordaron los cupos de captura para 2027",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/corvina-rubia-argentina-y-uruguay-acordaron-los-cupos-de-captura-para-2027/",
+    "resumen": "Ambos países conservarán los volúmenes de captura establecidos para 2026. La medida contempla una distribución equitativa del recurso y una reserva administrativa de hasta 4.000 toneladas."
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "La pesquería de centolla patagónica recibe una evaluación favorable para su recertificación MSC",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/la-pesqueria-de-centolla-patagonica-recibe-una-evaluacion-favorable-para-su-recertificacion-msc/",
+    "resumen": "El informe elaborado por la Organización Internacional Agropecuaria recomienda renovar la certificación de pesca sostenible obtenida en 2022 por Bentónicos de Argentina, Centomar y Crustáceos del Sur. La evaluación destaca los avances en el manejo del recurso y establece una nueva condición vinculada a la revisión de los estudios científicos."
+  },
+  {
+    "fecha": "2026-12-28",
     "titulo": "¡Feliz Año 2027 para todos nuestros amigos!",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/feliz-ano-2027-para-todos-nuestros-amigos/",
     "resumen": "El equipo de Revista Puerto se toma vacaciones hasta el próximo lunes 22 de enero. Nuestros mejores deseos para el año que comienza."
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "Somalia approves new board for state-owned fisheries company",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWXZpbWVPWDgzZ2hFM1NBM0Z2WHhMUm9QczMxNXVRSExRVlRmUUN2RzhOTzVtZy1ld29TMW44MzF4R0U2NFNDa1VIU2EzanpJUk9kYkxfX1lUQXVuQWNGTjk4WmNDMmVfSUtMWkRIQTBhaUpjVFhlMU9UT3VZUldvU3ppb19yOG9lX0FRZ3E4Tk9FMjRDNHFFdzlhZw?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQWXZpbWVPWDgzZ2hFM1NBM0Z2WHhMUm9QczMxNXVRSExRVlRmUUN2RzhOTzVtZy1ld29TMW44MzF4R0U2NFNDa1VIU2EzanpJUk9kYkxfX1lUQXVuQWNGTjk4WmNDMmVfSUtMWkRIQTBhaUpjVFhlMU9UT3VZUldvU3ppb19yOG9lX0FRZ3E4Tk9FMjRDNHFFdzlhZw?oc=5\" target=\"_blank\">Somalia approves new board for state-owned fisheries company</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "Andfjord Salmon reports continued strong performance after completing Phase 1 of Kvalnes farm",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlJaVVVXTF9xVm1wV3JZdGRIRVlUb2dNY0V3cV9PR0wzbjA4Rk05SGpWa2tHTy1ja1NuQnpYNE1kUGdMV25mLVd0SXNidmpzWlNXSDZaLWNpU1dKMENocHJnVDdrNmdFMWdLNGNvb0hUZXVyVE1lYWpGMGdEb1JhNHdRWF9DdHdwYWNtMXNNUXlUcjQyUU1GWkhzcUdWTEQteUoyVWxpbTdSbE5UTmdpRjln?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNNlJaVVVXTF9xVm1wV3JZdGRIRVlUb2dNY0V3cV9PR0wzbjA4Rk05SGpWa2tHTy1ja1NuQnpYNE1kUGdMV25mLVd0SXNidmpzWlNXSDZaLWNpU1dKMENocHJnVDdrNmdFMWdLNGNvb0hUZXVyVE1lYWpGMGdEb1JhNHdRWF9DdHdwYWNtMXNNUXlUcjQyUU1GWkhzcUdWTEQteUoyVWxpbTdSbE5UTmdpRjln?oc=5\" target=\"_blank\">Andfjord Salmon reports continued strong performance after completing Phase 1 of Kvalnes farm</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-27",
@@ -316,20 +365,6 @@
   },
   {
     "fecha": "2026-12-23",
-    "titulo": "Monitoreo Satelital de Buques Pesqueros",
-    "fuente": "MAGyP",
-    "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
-    "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "Desembarques de Capturas Marítimas (2026)",
-    "fuente": "MAGyP",
-    "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
-    "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
-  },
-  {
-    "fecha": "2026-12-23",
     "titulo": "Reducen en 20.000 toneladas la captura permisible de merluza en la Zona Común de Pesca",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/reducen-en-20-000-toneladas-la-captura-permisible-de-merluza-en-la-zona-comun-de-pesca/",
@@ -439,20 +474,6 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOYW12azdDbl9wOHhxTDBqRF9qTWVFU0VJbi04M1FscmVyRVlRcHFIdWJiNzI0VldCOXhCWnNna2VIRnVMcGlmcUJHVG5uZjJyRGU4NjBNM3VRR0RpdVVyT3BMNEVjN05WOTItZ2I1Z2psTlZ2alpsSlhFdDU3Q19BM3hzYzlxblQzdkJ5S0pSVll1MnpQT0dtcFVnWnVGRlppOUxtYzJUYm5ULURBbHZsVGhUS2ZwdmN1VFlzQ21ZVUx5dGdsWnJYd0VmXzlDUQ?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxOYW12azdDbl9wOHhxTDBqRF9qTWVFU0VJbi04M1FscmVyRVlRcHFIdWJiNzI0VldCOXhCWnNna2VIRnVMcGlmcUJHVG5uZjJyRGU4NjBNM3VRR0RpdVVyT3BMNEVjN05WOTItZ2I1Z2psTlZ2alpsSlhFdDU3Q19BM3hzYzlxblQzdkJ5S0pSVll1MnpQT0dtcFVnWnVGRlppOUxtYzJUYm5ULURBbHZsVGhUS2ZwdmN1VFlzQ21ZVUx5dGdsWnJYd0VmXzlDUQ?oc=5\" target=\"_blank\">University of Rhode Island rolls out aquaculture skills course for second straight year</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "Irish seafood stakeholders call for bluefin quota amid boiling frustrations with EU fisheries management",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOVA1TE1PR3AzMkdJQ1J0NWdhVzhvR0tXbzBYVUUzZnJuOERXM3Foc3dkNGlmRnBWQWE3OFpGaXZBOEJucjd3ZWVGZmtkYmI3R2VvaDMyTjk4dF9BRkpzbXFjdWljOG9RRlFvNm5DOEFoNFE2b3Vka2xCV0IzRkxocW1WRjQzWTQ1MDBMYXlmNnpTUXlLd3EwQ1c0aC1XSzFhY0d2ZEVTV2EyYkVJM3RndlpoWEZsSk00Y00xVkp2ejNkUGVZMWRUaXdzNWZfMkl3WTVrR2hn?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOVA1TE1PR3AzMkdJQ1J0NWdhVzhvR0tXbzBYVUUzZnJuOERXM3Foc3dkNGlmRnBWQWE3OFpGaXZBOEJucjd3ZWVGZmtkYmI3R2VvaDMyTjk4dF9BRkpzbXFjdWljOG9RRlFvNm5DOEFoNFE2b3Vka2xCV0IzRkxocW1WRjQzWTQ1MDBMYXlmNnpTUXlLd3EwQ1c0aC1XSzFhY0d2ZEVTV2EyYkVJM3RndlpoWEZsSk00Y00xVkp2ejNkUGVZMWRUaXdzNWZfMkl3WTVrR2hn?oc=5\" target=\"_blank\">Irish seafood stakeholders call for bluefin quota amid boiling frustrations with EU fisheries management</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "Turbot Prices at Råfisklaget",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42dDJmcmFwamkyZjJ5cDBwSWw4TmkxWVJhUm9xdGk0X0tCX0ZfTlozUUU0Ul9CUGhRUG90OHV0anJqX2VHM0VfaGhJUkdBRmlVUzFRMG5aYlkzOGptTE9KUlRBRjlKSWpTY2Q5eQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE42dDJmcmFwamkyZjJ5cDBwSWw4TmkxWVJhUm9xdGk0X0tCX0ZfTlozUUU0Ul9CUGhRUG90OHV0anJqX2VHM0VfaGhJUkdBRmlVUzFRMG5aYlkzOGptTE9KUlRBRjlKSWpTY2Q5eQ?oc=5\" target=\"_blank\">Turbot Prices at Råfisklaget</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-22",
@@ -673,20 +694,6 @@
   },
   {
     "fecha": "2026-12-17",
-    "titulo": "CAPIP pide postergar la paritaria de la estiba de Rawson hasta el cierre de la zafra",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/capip-pide-postergar-la-paritaria-de-la-estiba-de-rawson-hasta-el-cierre-de-la-zafra/",
-    "resumen": "Una cuota mutual y las condiciones para su implementación están en el centro del desacuerdo. La industria advierte que los compromisos comerciales de la temporada fueron asumidos sobre estructuras de costos previamente definidas."
-  },
-  {
-    "fecha": "2026-12-17",
-    "titulo": "Langostino en Chubut: Rawson sumó 10.214 toneladas en una semana",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/langostino-en-chubut-rawson-sumo-10-214-toneladas-en-una-semana/",
-    "resumen": "La temporada provincial 2026/2027 registra una marcada aceleración durante diciembre. El promedio diario de desembarques aumentó un 38% en la última semana y el volumen ingresado a la terminal chubutense desde noviembre se estima en 31.400 toneladas."
-  },
-  {
-    "fecha": "2026-12-17",
     "titulo": "Calamar argentino: qué dejó el taller de Vigo y cuáles serán los próximos pasos",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/calamar-argentino-que-dejo-el-taller-de-vigo-y-cuales-seran-los-proximos-pasos/",
@@ -712,13 +719,6 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/prefectura-fijo-un-regimen-de-dotacion-de-guardia-y-seguridad/",
     "resumen": "Alcanza a los buques durante su permanencia en el puerto de Mar del Plata, los cuales fondeados en rada o interior deberán mantener a bordo la dotación de seguridad fijada en su certificado nacional de dotación mínima de seguridad conforme la Ordenanza 3/09."
-  },
-  {
-    "fecha": "2026-12-16",
-    "titulo": "Newsan inaugura una planta en Ushuaia y proyecta producir 4.000 toneladas de mejillones",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/newsan-inaugura-una-planta-en-ushuaia-y-proyecta-producir-4-000-toneladas-de-mejillones/",
-    "resumen": "La inversión de USD 1,5 millones se suma al desarrollo de Puerto Almanza, donde funcionan más de 120 líneas de cultivo y trabajan más de 50 personas. López Cazorla acompañó la nueva etapa industrial, mientras Tierra del Fuego impulsa gestiones comerciales para introducir sus moluscos en Egipto y Medio Oriente."
   },
   {
     "fecha": "2026-12-16",
