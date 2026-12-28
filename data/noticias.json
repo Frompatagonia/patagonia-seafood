@@ -1,17 +1,45 @@
 [
   {
-    "fecha": "2026-12-27",
+    "fecha": "2026-12-28",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 27.DIC.2026 18:51HS."
+    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 27.DIC.2026 22:11HS."
   },
   {
-    "fecha": "2026-12-27",
+    "fecha": "2026-12-28",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "La escasez de anchoveta disparó los costos de la acuicultura mientras Ecuador consolidó su liderazgo en el mercado del camarón",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/la-escasez-de-anchoveta-disparo-los-costos-de-la-acuicultura-mientras-ecuador-consolido-su-liderazgo-en-el-mercado-del-camaron/",
+    "resumen": "El aceite de pescado triplicó su precio en un año y la producción peruana perdida de harina y aceite se valuó en USD 2.100 millones. El salmón del Atlántico sostuvo la demanda internacional y las exportaciones ecuatorianas de camarón se encaminan a superar los 1,6 millones de toneladas."
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "La FAO advierte que el 64% de los stocks de pequeños pelágicos evaluados en África occidental están sobreexplotados",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/la-fao-advierte-que-el-64-de-los-stocks-de-pequenos-pelagicos-evaluados-en-africa-occidental-estan-sobreexplotados/",
+    "resumen": "Las capturas alcanzaron su mayor volumen desde 1990, impulsadas por el extraordinario crecimiento de la pesca de jurel en Angola. Cuatro poblaciones presentan signos de agotamiento biológico. Los científicos recomiendan fuertes reducciones de las capturas y planes de recuperación para las especies más comprometidas."
+  },
+  {
+    "fecha": "2026-12-28",
+    "titulo": "¡Feliz Año 2027 para todos nuestros amigos!",
+    "fuente": "Revista Puerto",
+    "url": "https://revistapuerto.com.ar/2026/12/feliz-ano-2027-para-todos-nuestros-amigos/",
+    "resumen": "El equipo de Revista Puerto se toma vacaciones hasta el próximo lunes 22 de enero. Nuestros mejores deseos para el año que comienza."
+  },
+  {
+    "fecha": "2026-12-27",
+    "titulo": "El puerto de Mar del Plata se toma un descanso entre las fiestas y el inicio de la temporada de calamar",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/el-puerto-de-mar-del-plata-se-toma-un-descanso-entre-las-fiestas-y-el-inicio-de-la-temporada-de-calamar/",
+    "resumen": "Con la flota pesquera prácticamente en su totalidad amarrada, los muelles transitan los últimos días del año con escasa actividad. Algunas reparaciones, el descanso de las tripulaciones y los preparativos de los poteros para la primera marea de 2027 dominan la escena portuaria."
   },
   {
     "fecha": "2026-12-26",
@@ -694,27 +722,6 @@
   },
   {
     "fecha": "2026-12-16",
-    "titulo": "El INIDEP ultima la formación de 36 futuros observadores a bordo",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/el-inidep-ultima-la-formacion-de-36-futuros-observadores-a-bordo/",
-    "resumen": "Con 36 participantes y más de 30 días de capacitación intensiva, el Instituto Nacional de Investigación y Desarrollo Pesquero (INIDEP) transita la etapa final del curso de formación de Observadores a Bordo de Buques Comerciales correspondiente a 2026. Una de las principales innovaciones de esta edición fue la incorporación de maquetas a escala y ejercicios [...]"
-  },
-  {
-    "fecha": "2026-12-16",
-    "titulo": "Dos pesqueras obtuvieron el sello Alimentos Argentinos",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/dos-pesqueras-obtuvieron-el-sello-alimentos-argentinos/",
-    "resumen": "El reconocimiento alcanza al langostino y al calamar congelados y permitirá a ambas pesqueras acceder a un reintegro adicional del 0,5% sobre las exportaciones de los productos certificados."
-  },
-  {
-    "fecha": "2026-12-16",
-    "titulo": "Prefectura amplió las facultades de ABS para inspeccionar y certificar buques de bandera argentina",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/prefectura-amplio-las-facultades-de-abs-para-inspeccionar-y-certificar-buques-de-bandera-argentina/",
-    "resumen": "El nuevo convenio elimina restricciones sobre la vigencia de los certificados estatutarios y habilita a la sociedad de clasificación a realizar inspecciones a bordo de embarcaciones que operen en jurisdicción nacional."
-  },
-  {
-    "fecha": "2026-12-16",
     "titulo": "Sostenidos rendimientos de langostino en la temporada de Rawson",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/sostenidos-rendimientos-de-langostino-en-la-temporada-de-rawson/",
@@ -845,12 +852,5 @@
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/el-preforo-pescar-pondra-a-los-trabajadores-en-el-centro-del-debate/",
     "resumen": "En su tercera edición, que se realizará del 3 al 5 de marzo de 2027 en Puerto Madryn, incorporará por primera vez una jornada especialmente destinada a los obreros. Consumos problemáticos, salud mental, educación financiera y capacitación serán algunos de los ejes de una propuesta."
-  },
-  {
-    "fecha": "2026-12-09",
-    "titulo": "Primera etapa de la campaña de evaluación de especies costeras",
-    "fuente": "Revista Puerto",
-    "url": "https://revistapuerto.com.ar/2026/12/primera-etapa-de-la-campana-de-evaluacion-de-especies-costeras/",
-    "resumen": "El INIDEP la puso en marcha la semana pasada a bordo del BIP “Eduardo Holmberg”. Concluye antes de Navidad y barrerá el área común de pesca con Uruguay y el frente marítimo para analizar la abundancia de corvina rubia, pescadilla, gatuzo, pez palo, lenguado entre otros. Caída de las descargas generales."
   }
 ]
