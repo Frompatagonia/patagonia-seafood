@@ -2,6 +2,11 @@ name: Diagnostico token WhatsApp (temporal - solo lectura)
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - recuperado-proyecto-social
+    paths:
+      - '.github/workflows/diagnostico-whatsapp-token.yml'
 
 permissions:
   contents: read
