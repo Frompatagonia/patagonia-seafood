@@ -10,6 +10,10 @@
  * [FIX 2026-12-26] guardarRespuestaWhatsApp() tenía un `await` dentro de una función
  * sincrónica -> SyntaxError que rompía TODO el módulo. Queda async y con writeFileSync importado.
  * También se cambió el upload de media a Blob (Node 20 / undici no acepta ReadStream en FormData).
+ *
+ * [FIX 2026-12-28] graphFetch(): `...opts` iba DESPUÉS de `headers` y pisaba el Authorization
+ * cuando el llamador pasaba headers (Content-Type) -> Meta respondía 401 code 190
+ * "Authentication Error" en POST /messages. Ahora `...opts` va primero y `headers` se fusiona al final.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 
@@ -30,8 +34,8 @@ if (!WHATSAPP_PHONE_NUMBER_ID) {
 async function graphFetch(path, opts = {}) {
   const url = `${BASE_URL}/${path}`;
   const res = await fetch(url, {
-    headers: { Authorization: `Bearer ${WHATSAPP_TOKEN}`, ...(opts.headers || {}) },
-    ...opts
+    ...opts,
+    headers: { Authorization: `Bearer ${WHATSAPP_TOKEN}`, ...(opts.headers || {}) }
   });
   const texto = await res.text();
   let json;
