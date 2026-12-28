@@ -17,6 +17,13 @@
 //  - Una vez validados firma + remitente, SIEMPRE se responde 200 a Meta; si GitHub falla
 //    se registra en console.error (sin exponer tokens) y no se le devuelve error a Meta.
 //  - repository_dispatch a robot-publicar con client_payload { respuesta, modo: 'prueba' }.
+//
+// [FIX 2026-12-28 b] Ventana de 24 h de WhatsApp (mensajes libres, sin plantilla paga):
+//  - TODO mensaje recibido del numero terminado en 5095 (HOLA, SI, NO o cualquier otro)
+//    actualiza `ultimo_mensaje_5095` en estado-whatsapp.json, preservando el resto de los datos.
+//  - HOLA u otro texto: solo renueva la ventana; NO dispara publicacion/dispatch.
+//  - SI / NO: renueva la ventana + respuesta + recibida y dispara el dispatch (modo prueba).
+//  - Otro numero: se ignora sin escribir nada.
 // ============================================
 
 const STATE_PATH = 'proyecto social/ROBOT/estado-whatsapp.json';
@@ -88,25 +95,33 @@ async function recibirMensaje(request, env) {
 
   const mensaje = extraerMensajeWhatsApp(json);
 
-  // Solo SI / NO, y solo desde el numero autorizado (terminacion 5095).
+  // Otro numero (o evento sin mensaje): se ignora sin escribir nada en GitHub.
   if (!mensaje || !esNumeroAutorizado(mensaje.from)) {
     return new Response('Ignorado', { status: 200 });
   }
 
   const texto = mensaje.texto;
-  if (texto !== 'SI' && texto !== 'NO') {
-    return new Response('Ignorado', { status: 200 });
+  const esRespuesta = texto === 'SI' || texto === 'NO';
+  const ahora = new Date().toISOString();
+
+  // Cualquier mensaje del 5095 (HOLA, SI, NO u otro) renueva la ventana de 24 h.
+  const cambios = { ultimo_mensaje_5095: ahora };
+  if (esRespuesta) {
+    cambios.respuesta = texto;
+    cambios.recibida = ahora;
   }
 
   try {
-    await escribirEstadoGitHub(env, texto);
-    await dispatchGitHub(env, texto);
+    await actualizarEstadoGitHub(env, cambios);
+    if (esRespuesta) {
+      await dispatchGitHub(env, texto);
+    }
   } catch (err) {
     // Despues de firma valida, Meta siempre recibe 200 (si no, reintenta en loop).
     console.error('[webhook] error avisando a GitHub:', String((err && err.message) || err));
   }
 
-  return new Response('OK', { status: 200 });
+  return new Response(esRespuesta ? 'OK' : 'Ignorado', { status: 200 });
 }
 
 /** Autorizado = numero del remitente (solo digitos) termina en 5095. */
@@ -164,34 +179,35 @@ function pathSeguro() {
   return STATE_PATH.split('/').map(encodeURIComponent).join('/');
 }
 
-async function escribirEstadoGitHub(env, respuesta) {
+/**
+ * Lee estado-whatsapp.json en GitHub, fusiona `cambios` sobre lo que ya existe
+ * (sin pisar datos previos: receta_id, respuesta anterior, pendiente, etc.) y lo guarda.
+ */
+async function actualizarEstadoGitHub(env, cambios) {
   const repo = env.GITHUB_REPO;
   const branch = env.GH_BRANCH || DEFAULT_BRANCH;
   const url = `https://api.github.com/repos/${repo}/contents/${pathSeguro()}`;
 
   let sha = null;
-  let recetaId = null;
+  let actual = {};
   const getRes = await fetch(`${url}?ref=${encodeURIComponent(branch)}`, {
     headers: {
       Authorization: `token ${env.GH_PAT}`,
       'User-Agent': 'whatsapp-webhook'
     }
   });
-  if (getRes.ok) {
+  if (getRes.status === 200) {
     const getJson = await getRes.json();
-    sha = getJson.sha;
+    sha = getJson.sha || null;
     try {
-      const actual = JSON.parse(Buffer.from(getJson.content, 'base64').toString('utf-8'));
-      recetaId = actual.receta_id || null;
-    } catch { /* ignorar */ }
+      actual = JSON.parse(Buffer.from(getJson.content || '', 'base64').toString('utf-8')) || {};
+    } catch { actual = {}; }
+  } else if (getRes.status !== 404) {
+    console.error('[webhook] estado GitHub GET HTTP', getRes.status);
   }
 
-  const payload = {
-    respuesta,
-    receta_id: recetaId,
-    recibida: new Date().toISOString()
-  };
-  const content = Buffer.from(JSON.stringify(payload, null, 2)).toString('base64');
+  const nuevo = { ...actual, ...cambios };
+  const content = Buffer.from(JSON.stringify(nuevo, null, 2) + '\n', 'utf-8').toString('base64');
 
   const putRes = await fetch(url, {
     method: 'PUT',
@@ -201,7 +217,7 @@ async function escribirEstadoGitHub(env, respuesta) {
       'Content-Type': 'application/json'
     },
     body: JSON.stringify({
-      message: `Estado WhatsApp: ${respuesta}`,
+      message: 'Estado WhatsApp: ' + (cambios.respuesta || 'ventana 24h'),
       content,
       sha,
       branch
