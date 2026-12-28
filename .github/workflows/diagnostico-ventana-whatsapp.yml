@@ -167,11 +167,11 @@ jobs:
           {
             const r = await wa.enviarBorradorWhatsApp({ videoRuta: VIDEO, caption: 'CAPTION TEST', archivoEstado: ESTADO });
             const wapp = calls.filter((x) => x.url.includes('graph.facebook.com')).length;
-            const tg = calls.filter((x) => x.url.includes('api.telegram.org/sendMessage')).length;
+            const tg = calls.filter((x) => x.url.includes('api.telegram.org') && x.url.includes('/sendMessage')).length;
             const st = JSON.parse(readFileSync(ESTADO, 'utf-8'));
             check('Ventana cerrada (sin dato): NO envia WhatsApp', r.enviado === false && r.pendiente === true && r.motivo === 'sin_ultimo_mensaje_5095' && wapp === 0, JSON.stringify({ enviado: r.enviado, pendiente: r.pendiente, motivo: r.motivo, wapp: wapp }));
             check('Ventana cerrada: deja pendiente en estado (preserva datos)', !!(st.pendiente && st.pendiente.receta_id === 'gambas-al-ajillo' && st.respuesta === 'SI' && st.recibida === '2026-12-27T10:00:00.000Z'), JSON.stringify(st.pendiente));
-            check('Ventana cerrada: avisa por Telegram', tg >= 1 && r.aviso && r.aviso.canal === 'telegram', JSON.stringify(r.aviso));
+            check('Ventana cerrada: avisa por Telegram', tg >= 1 && r.aviso && r.aviso.canal === 'telegram', JSON.stringify(r.aviso) + ' tg=' + tg);
           }
 
           // 6) Ventana vencida (>24h): NO envia
