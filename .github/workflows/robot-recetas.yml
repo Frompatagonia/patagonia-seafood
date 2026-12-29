@@ -65,6 +65,7 @@ jobs:
       - name: Generar borrador (NO publica)
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           WHATSAPP_TOKEN: ${{ secrets.WHATSAPP_TOKEN }}
           WHATSAPP_PHONE_NUMBER_ID: ${{ secrets.WHATSAPP_PHONE_NUMBER_ID }}
           WHATSAPP_NUMERO_DESTINO: ${{ secrets.WHATSAPP_NUMERO_DESTINO }}
@@ -73,6 +74,15 @@ jobs:
           GH_REPO: ${{ secrets.GH_REPO }}
           GH_PAT: ${{ secrets.GH_PAT }}
           GH_BRANCH: recuperado-proyecto-social
+          # Aviso de pendiente (lib/notificar.js): si falta alguna, cae a mail o a log sin romper.
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          ZOHO_CLIENT_ID: ${{ secrets.ZOHO_CLIENT_ID }}
+          ZOHO_CLIENT_SECRET: ${{ secrets.ZOHO_CLIENT_SECRET }}
+          ZOHO_REFRESH_TOKEN: ${{ secrets.ZOHO_REFRESH_TOKEN }}
+          ZOHO_ACCOUNT_ID: ${{ secrets.ZOHO_ACCOUNT_ID }}
+          ZOHO_FROM: ${{ secrets.ZOHO_FROM }}
+          AVISO_MAIL: ${{ secrets.AVISO_MAIL }}
         run: node "proyecto social/ROBOT/lupe-borrador.js" ${{ github.event.inputs.receta }}
 
       - name: Guardar resultado
