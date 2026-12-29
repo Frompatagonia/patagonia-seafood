@@ -1,7 +1,7 @@
 // ============================================
 // WEBHOOK WHATSAPP CLOUD API (Cloudflare Worker)
 // PROYECTO SOCIAL - From Patagonia Seafood
-// Expone POST /webhook/whatsapp
+// Expone GET/POST /webhook/whatsapp
 // 100% nube, cero PC, cero comandos a mano
 //
 // [FIX 2026-12-26]
@@ -11,12 +11,11 @@
 //  - Buffer: sigue usandose; requiere compatibility_flags = ["nodejs_compat"] en wrangler.toml.
 //
 // [FIX 2026-12-28] Endurecido para produccion:
-//  - Solo se procesan mensajes de texto "SI" o "NO" enviados DESDE el numero destino
-//    terminado en 5095. Cualquier otro numero o mensaje se ignora y se responde 200 igual.
+//  - Solo se procesan mensajes recibidos DESDE el numero destino terminado en 5095.
+//    Cualquier otro numero o mensaje se ignora y se responde 200 igual.
 //  - Si falta WHATSAPP_APP_SECRET (POST) o WHATSAPP_VERIFY_TOKEN (GET), falla cerrado.
 //  - Una vez validados firma + remitente, SIEMPRE se responde 200 a Meta; si GitHub falla
 //    se registra en console.error (sin exponer tokens) y no se le devuelve error a Meta.
-//  - repository_dispatch a robot-publicar con client_payload { respuesta, modo: 'prueba' }.
 //
 // [FIX 2026-12-28 b] Ventana de 24 h de WhatsApp (mensajes libres, sin plantilla paga):
 //  - TODO mensaje recibido del numero terminado en 5095 (HOLA, SI, NO o cualquier otro)
@@ -24,15 +23,24 @@
 //  - HOLA u otro texto: solo renueva la ventana; NO dispara publicacion/dispatch.
 //  - SI / NO: renueva la ventana + respuesta + recibida y dispara el dispatch (modo prueba).
 //  - Otro numero: se ignora sin escribir nada.
+//
+// [FIX 2026-12-29] Revision completa webhook + ventana 24 h:
+//  - Dispatch: se usa workflow_dispatch sobre robot-publicar.yml con ref = rama
+//    (recuperado-proyecto-social). repository_dispatch solo corre workflows que existan en la
+//    rama default (main) y main NO se toca, asi que no servia para esta rama.
+//  - PUT de estado: si el archivo no existe (sha null) se omite "sha" en el body
+//    (antes se mandaba sha:null y GitHub podia rechazarlo con 422).
+//  - Guardas: si faltan GITHUB_REPO / GH_PAT se registra el error y se responde 200 igual.
 // ============================================
 
 const STATE_PATH = 'proyecto social/ROBOT/estado-whatsapp.json';
 const DEFAULT_BRANCH = 'recuperado-proyecto-social';
 const NUMERO_AUTORIZADO_SUFIJO = '5095';
-const DISPATCH_EVENT = 'whatsapp-respuesta';
+const DISPATCH_WORKFLOW = 'robot-publicar.yml';
+const RESPUESTAS_VALIDAS = ['SI', 'NO'];
 
 export default {
-  async fetch(request, env, ctx) {
+  async fetch(request, env) {
     const url = new URL(request.url);
 
     if (url.pathname !== '/webhook/whatsapp') {
@@ -95,17 +103,21 @@ async function recibirMensaje(request, env) {
 
   const mensaje = extraerMensajeWhatsApp(json);
 
-  // Otro numero (o evento sin mensaje): se ignora sin escribir nada en GitHub.
+  // Otro numero (o evento sin mensaje: statuses, delivery, etc.): 200, NO escribe estado, NO despacha.
   if (!mensaje || !esNumeroAutorizado(mensaje.from)) {
-    return new Response('Ignorado', { status: 200 });
+    return new Response('OK', { status: 200 });
   }
 
-  const texto = mensaje.texto;
-  const esRespuesta = texto === 'SI' || texto === 'NO';
+  const texto = String(mensaje.texto || '').trim().toUpperCase();
+  const esRespuesta = RESPUESTAS_VALIDAS.includes(texto);
   const ahora = new Date().toISOString();
 
-  // Cualquier mensaje del 5095 (HOLA, SI, NO u otro) renueva la ventana de 24 h.
-  const cambios = { ultimo_mensaje_5095: ahora };
+  // Todo mensaje del 5095 (HOLA, SI, NO o cualquier texto/foto) renueva la ventana de 24 h.
+  const cambios = {
+    ultimo_mensaje_5095: ahora,
+    ultimo_texto_5095: texto || null
+  };
+
   if (esRespuesta) {
     cambios.respuesta = texto;
     cambios.recibida = ahora;
@@ -113,18 +125,22 @@ async function recibirMensaje(request, env) {
 
   try {
     await actualizarEstadoGitHub(env, cambios);
-    if (esRespuesta) {
-      await dispatchGitHub(env, texto);
-    }
-  } catch (err) {
-    // Despues de firma valida, Meta siempre recibe 200 (si no, reintenta en loop).
-    console.error('[webhook] error avisando a GitHub:', String((err && err.message) || err));
+  } catch (e) {
+    console.error('[webhook] error actualizando estado:', String((e && e.message) || e));
   }
 
-  return new Response(esRespuesta ? 'OK' : 'Ignorado', { status: 200 });
+  if (esRespuesta) {
+    try {
+      await dispatchGitHub(env, texto);
+    } catch (e) {
+      console.error('[webhook] error en dispatch:', String((e && e.message) || e));
+    }
+  }
+
+  // A Meta siempre 200 una vez validados firma + remitente.
+  return new Response('OK', { status: 200 });
 }
 
-/** Autorizado = numero del remitente (solo digitos) termina en 5095. */
 function esNumeroAutorizado(from) {
   const digitos = String(from || '').replace(/\D/g, '');
   return digitos.length >= 4 && digitos.endsWith(NUMERO_AUTORIZADO_SUFIJO);
@@ -186,6 +202,10 @@ function pathSeguro() {
 async function actualizarEstadoGitHub(env, cambios) {
   const repo = env.GITHUB_REPO;
   const branch = env.GH_BRANCH || DEFAULT_BRANCH;
+  if (!repo || !env.GH_PAT) {
+    console.error('[webhook] faltan GITHUB_REPO o GH_PAT: no se actualiza el estado');
+    return;
+  }
   const url = `https://api.github.com/repos/${repo}/contents/${pathSeguro()}`;
 
   let sha = null;
@@ -209,6 +229,13 @@ async function actualizarEstadoGitHub(env, cambios) {
   const nuevo = { ...actual, ...cambios };
   const content = Buffer.from(JSON.stringify(nuevo, null, 2) + '\n', 'utf-8').toString('base64');
 
+  const bodyPut = {
+    message: 'Estado WhatsApp: ' + (cambios.respuesta || 'ventana 24h'),
+    content,
+    branch
+  };
+  if (sha) bodyPut.sha = sha;
+
   const putRes = await fetch(url, {
     method: 'PUT',
     headers: {
@@ -216,12 +243,7 @@ async function actualizarEstadoGitHub(env, cambios) {
       'User-Agent': 'whatsapp-webhook',
       'Content-Type': 'application/json'
     },
-    body: JSON.stringify({
-      message: 'Estado WhatsApp: ' + (cambios.respuesta || 'ventana 24h'),
-      content,
-      sha,
-      branch
-    })
+    body: JSON.stringify(bodyPut)
   });
   if (!putRes.ok) {
     console.error('[webhook] estado GitHub HTTP', putRes.status);
@@ -230,7 +252,12 @@ async function actualizarEstadoGitHub(env, cambios) {
 
 async function dispatchGitHub(env, respuesta) {
   const repo = env.GITHUB_REPO;
-  const url = `https://api.github.com/repos/${repo}/dispatches`;
+  const branch = env.GH_BRANCH || DEFAULT_BRANCH;
+  if (!repo || !env.GH_PAT) {
+    console.error('[webhook] faltan GITHUB_REPO o GH_PAT: no se dispara el workflow');
+    return;
+  }
+  const url = `https://api.github.com/repos/${repo}/actions/workflows/${DISPATCH_WORKFLOW}/dispatches`;
 
   const res = await fetch(url, {
     method: 'POST',
@@ -241,8 +268,8 @@ async function dispatchGitHub(env, respuesta) {
       'User-Agent': 'whatsapp-webhook'
     },
     body: JSON.stringify({
-      event_type: DISPATCH_EVENT,
-      client_payload: { respuesta, modo: 'prueba' }
+      ref: branch,
+      inputs: { respuesta, modo: 'prueba', origen: 'whatsapp' }
     })
   });
   if (!res.ok) {
