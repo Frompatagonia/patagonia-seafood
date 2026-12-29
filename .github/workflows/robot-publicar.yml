@@ -1,27 +1,57 @@
 name: Robot Publicar (receptor WhatsApp - MODO PRUEBA)
 
+# Recibe el disparo del webhook de WhatsApp.
+# El webhook hace workflow_dispatch a robot-publicar.yml con ref = recuperado-proyecto-social
+# (repository_dispatch solo corre workflows que existan en la rama default main, y main NO se toca).
+# Se deja tambien repository_dispatch por compatibilidad.
+
 on:
   repository_dispatch:
     types: [whatsapp-respuesta]
   workflow_dispatch:
+    inputs:
+      respuesta:
+        description: 'Respuesta recibida (SI / NO / HOLA)'
+        required: false
+        default: ''
+        type: string
+      modo:
+        description: 'Modo de ejecucion (en esta etapa siempre prueba)'
+        required: false
+        default: 'prueba'
+        type: string
+      origen:
+        description: 'Origen del disparo (whatsapp)'
+        required: false
+        default: 'whatsapp'
+        type: string
 
 permissions:
   contents: read
+
+concurrency:
+  group: robot-publicar-prueba
+  cancel-in-progress: false
 
 jobs:
   prueba:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Checkout
+      - name: Checkout (rama recuperado-proyecto-social)
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
+          ref: recuperado-proyecto-social
 
       - name: Datos del evento
         run: |
           echo "evento: ${{ github.event_name }}"
-          echo "respuesta del webhook: ${{ github.event.client_payload.respuesta }}"
+          echo "ref del disparo: ${{ github.ref_name }}"
+          echo "rama de trabajo: recuperado-proyecto-social"
+          echo "respuesta: ${{ github.event.client_payload.respuesta || github.event.inputs.respuesta }}"
+          echo "modo: ${{ github.event.client_payload.modo || github.event.inputs.modo || 'prueba' }}"
+          echo "origen: ${{ github.event.client_payload.origen || github.event.inputs.origen || 'whatsapp' }}"
 
       - name: Leer estado WhatsApp
         run: |
@@ -31,5 +61,7 @@ jobs:
             echo "SIN ARCHIVO: proyecto social/ROBOT/estado-whatsapp.json"
           fi
 
-      - name: Modo prueba (NO publica)
-        run: echo "MODO PRUEBA: no se publica nada en Instagram ni en Facebook."
+      - name: Modo prueba (NO publica en Instagram ni en Facebook)
+        run: |
+          echo "MODO PRUEBA: no se publica nada en Instagram ni en Facebook."
+          echo "Este workflow NO recibe credenciales de Meta/Instagram/Facebook y NO ejecuta ningun script de publicacion."
