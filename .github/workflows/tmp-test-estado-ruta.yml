@@ -1,0 +1,27 @@
+# TEMPORAL - solo corre el test dry-run de la ruta de estado-whatsapp.js. Se borra al terminar.
+name: TMP test ruta estado-whatsapp
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/tmp-test-estado-ruta.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Dry-run test ruta estado-whatsapp (fetch mockeado, sin secrets)
+        run: node "proyecto social/ROBOT/test-estado-whatsapp-ruta.mjs"
