@@ -7,6 +7,7 @@
   "scripts": {
     "start": "node robot-recetas.js",
     "borrador": "node lupe-borrador.js",
+    "test:whatsapp": "node test-whatsapp-ventana.mjs",
     "receta:gambas": "node robot-recetas.js gambas-al-ajillo",
     "receta:langostinos": "node robot-recetas.js langostinos-al-ajillo",
     "receta:pasta": "node robot-recetas.js pasta-con-merluza",
@@ -25,6 +26,7 @@
     "Guion: GROQ_API_KEY en variables de entorno / GitHub Secrets. Sin esa clave se usa un guion de respaldo local.",
     "Foto: Pollinations (sin clave). Voz: Edge TTS con node-edge-tts (sin clave), voz femenina en español es-AR-ElenaNeural.",
     "Las claves van en variables de entorno / GitHub Secrets, NUNCA en el código: GROQ_API_KEY, WHATSAPP_TOKEN, WHATSAPP_PHONE_NUMBER_ID, FACEBOOK_ACCESS_TOKEN, INSTAGRAM_ACCESS_TOKEN",
+    "Tests dry-run (sin red real ni secrets): npm run test:whatsapp",
     "La foto de referencia de Lupe debe guardarse en proyecto social/INSUMOS/lupe-referencia.jpg"
   ]
 }
