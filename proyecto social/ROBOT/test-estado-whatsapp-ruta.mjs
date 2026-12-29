@@ -68,9 +68,11 @@ const M = await import('./lib/estado-whatsapp.js');
 check('T1 pathSeguro() conserva las barras y escapa el espacio', M.pathSeguro() === 'proyecto%20social/ROBOT/estado-whatsapp.json', M.pathSeguro());
 check('T1 pathSeguro() no genera %2F', !M.pathSeguro().includes('%2F'));
 
-// T2: el codigo fuente ya no usa encodeURIComponent(STATE_PATH)
+// T2: el codigo fuente ya no arma la URL con encodeURIComponent(STATE_PATH)
+// (se busca el patron real del bug: /contents/${encodeURIComponent(STATE_PATH)})
 const src = readFileSync(fileURLToPath(new URL('./lib/estado-whatsapp.js', import.meta.url)), 'utf-8');
-check('T2 fuente sin encodeURIComponent(STATE_PATH)', !src.includes('encodeURIComponent(STATE_PATH)'));
+check('T2 fuente sin /contents/${encodeURIComponent(STATE_PATH)}', !src.includes('/contents/${encodeURIComponent(STATE_PATH)}'));
+check('T2 fuente usa pathSeguro() en contents', (src.match(/\/contents\/\$\{pathSeguro\(\)\}/g) || []).length === 2, 'apariciones=' + (src.match(/\/contents\/\$\{pathSeguro\(\)\}/g) || []).length);
 
 // T3: leerEstado() cuando el archivo no existe (404) -> null y URL correcta
 reset();
