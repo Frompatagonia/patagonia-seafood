@@ -14,13 +14,20 @@
  * y avisa por Telegram/mail. Si la corrida anterior dejó un pendiente y ahora la ventana
  * está abierta, esta corrida lo envía (se informa trasPendiente).
  *
+ * [2026-12-29] Revisión ventana 24h:
+ *  - El pendiente de la corrida anterior se detecta en resultado-lupe.json (whatsapp.pendiente)
+ *    y TAMBIÉN en estado-whatsapp.json (campo pendiente) si el archivo está en el repo.
+ *  - Se informa en resultado-lupe.json: pendiente_previo, pendiente_previo_dato y
+ *    whatsapp.trasPendiente / whatsapp.pendiente (lo que devuelve enviarBorradorWhatsApp).
+ *  - No se pisan datos del estado: los helpers de lib/whatsapp.js fusionan sobre lo existente.
+ *
  * Uso: node "proyecto social/ROBOT/lupe-borrador.js" [id-receta]
  */
 import { readFileSync, writeFileSync, existsSync, mkdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { generarGuionReceta, generarFotoReceta, descargarImagen, generarVozLupe } from './lib/openai.js';
 import { armarVideoReceta } from './lib/ffmpeg.js';
-import { enviarBorradorWhatsApp } from './lib/whatsapp.js';
+import { enviarBorradorWhatsApp, leerEstadoWhatsApp } from './lib/whatsapp.js';
 import { buscarGanchosViral } from './lib/viral-instagram.js';
 
 const ROOT = join(process.cwd(), 'proyecto social');
@@ -30,12 +37,26 @@ const LOGO = join(ROOT, 'INSUMOS', 'logo.png');
 
 // ¿La corrida anterior dejó un borrador PENDIENTE por ventana WhatsApp cerrada?
 let pendientePrevio = false;
+let pendientePrevioDato = null;
 try {
   if (existsSync(RES)) {
     const prev = JSON.parse(readFileSync(RES, 'utf-8'));
-    pendientePrevio = !!(prev && prev.whatsapp && prev.whatsapp.pendiente === true);
+    if (prev && prev.whatsapp && prev.whatsapp.pendiente === true) {
+      pendientePrevio = true;
+      pendientePrevioDato = prev.whatsapp.pendiente_dato || { motivo: prev.whatsapp.motivo || 'ventana cerrada' };
+    }
   }
 } catch { pendientePrevio = false; }
+
+try {
+  const estadoWa = leerEstadoWhatsApp();
+  if (estadoWa && estadoWa.pendiente) {
+    pendientePrevio = true;
+    pendientePrevioDato = pendientePrevioDato || estadoWa.pendiente;
+  }
+} catch (e) {
+  console.warn('[LUPE] No se pudo leer estado-whatsapp.json:', String((e && e.message) || e));
+}
 
 const RECETAS = [
   { id: 'gambas-al-ajillo', producto: 'gambas peladas', plato: 'gambas al ajillo', utensilio: 'sartén', vino: 'Torrontés de Salta' },
@@ -54,6 +75,8 @@ const res = {
   receta: null,
   pasos: {},
   whatsapp: null,
+  pendiente_previo: pendientePrevio,
+  pendiente_previo_dato: pendientePrevioDato,
   error: null
 };
 const guardar = () => writeFileSync(RES, JSON.stringify(res, null, 2) + '\n', 'utf-8');
@@ -98,6 +121,9 @@ try {
   console.log('[LUPE] Video OK:', videoRuta, res.pasos.video_bytes, 'bytes');
 
   const caption = `${receta.plato.toUpperCase()} - FROM PATAGONIA SEAFOOD\n\n${guion}\n\n${config.cierre_fijo || 'Probalas, son de From Patagonia Seafood.'}\n\n[BORRADOR - responde SI o NO]`;
+  if (pendientePrevio) {
+    console.log('[LUPE] Habia un borrador PENDIENTE de la corrida anterior:', JSON.stringify(pendientePrevioDato));
+  }
   const wa = await enviarBorradorWhatsApp({ videoRuta, caption, pendientePrevio });
   res.whatsapp = wa;
   if (wa && wa.enviado) {
