@@ -64,6 +64,20 @@ const PRODUCTS = [
   }
 ];
 
+// Fotos propias para noticias sin imagen original (rotación sin repetir).
+// Todas son .jpg existentes en el repo dentro de images/ (sin logos ni iconos).
+const NEWS_PHOTOS = [
+  'images/social/langostino.jpg',
+  'images/social/merluza.jpg',
+  'images/social/calamar.jpg',
+  'images/social/variado.jpg',
+  'images/social/elaborados.jpg',
+  'images/hero/flota-hero.jpg',
+  'images/hero/catalogo-hero.jpg',
+  'images/hero/ingreso-puerto.jpg'
+];
+
+
 function log(...parts) {
   console.log('[social]', ...parts);
 }
@@ -83,6 +97,7 @@ function loadState() {
     lastNewsPostDate: raw.lastNewsPostDate || null,
     lastProductPostDate: raw.lastProductPostDate || null,
     lastProductKey: raw.lastProductKey || null,
+    lastNewsImageIndex: Number.isInteger(raw.lastNewsImageIndex) ? raw.lastNewsImageIndex : -1,
     updatedAt: raw.updatedAt || null
   };
   return state;
@@ -247,12 +262,12 @@ async function publishFacebook(message, link) {
   }
 }
 
-async function publishInstagram(imageUrl, caption) {
+async function publishInstagram(imageUrl, caption, { allowBrandFallback = true } = {}) {
   if (NO_INSTAGRAM) return null;
   try {
     await assertPublicImage(imageUrl);
   } catch (error) {
-    if (imageUrl === NEWS_IMAGE_URL) throw error;
+    if (!allowBrandFallback || imageUrl === NEWS_IMAGE_URL) throw error;
     log('La imagen del producto todavía no es pública. Usando imagen de marca.');
     imageUrl = NEWS_IMAGE_URL;
     await assertPublicImage(imageUrl);
@@ -261,6 +276,42 @@ async function publishInstagram(imageUrl, caption) {
   await waitForContainer(container.id);
   const published = await graph(`/${IG_ID}/media_publish`, { creation_id: container.id }, 'POST');
   return published.id;
+}
+
+// Imagen original de la noticia: solo si es una URL pública terminada en .jpg o .jpeg
+function newsOriginalImage(item) {
+  const raw = typeof item.imagen === 'string' ? item.imagen.trim() : '';
+  if (!raw) return null;
+  if (!/^https?:\/\//i.test(raw)) return null;
+  const clean = raw.split('#')[0].split('?')[0];
+  if (!/\.jpe?g$/i.test(clean)) return null;
+  return raw;
+}
+
+// Próxima foto propia de la rotación (índice a guardar y URL a publicar)
+function nextNewsImage(state) {
+  const total = NEWS_PHOTOS.length;
+  const last = Number.isInteger(state.lastNewsImageIndex) ? state.lastNewsImageIndex : -1;
+  const index = total > 0 ? (last + 1) % total : -1;
+  return { index, imageUrl: index >= 0 ? SITE_URL + NEWS_PHOTOS[index] : NEWS_IMAGE_URL };
+}
+
+// Publica la noticia en Instagram: con su imagen original y, si falla, una sola vez con foto propia
+async function publishNewsInstagram(item, state) {
+  const caption = newsCaption(item, true);
+  const original = newsOriginalImage(item);
+  if (original) {
+    try {
+      const id = await publishInstagram(original, caption, { allowBrandFallback: false });
+      return { id, imagen: original };
+    } catch (error) {
+      log('La imagen original de la noticia falló, reintentando una sola vez con foto propia:', error.message);
+    }
+  }
+  const rotation = nextNewsImage(state);
+  const id = await publishInstagram(rotation.imageUrl, caption, { allowBrandFallback: false });
+  if (id && rotation.index >= 0) state.lastNewsImageIndex = rotation.index;
+  return { id, imagen: rotation.imageUrl };
 }
 
 async function publishNews(item, state) {
@@ -275,7 +326,7 @@ async function publishNews(item, state) {
   if (DRY_RUN) {
     log('DRY RUN noticia:', item.titulo);
     log(caption);
-    log('Imagen Instagram:', NEWS_IMAGE_URL);
+    log('Imagen Instagram:', newsOriginalImage(item) || (nextNewsImage(state).imageUrl + ' (foto propia de rotación)'));
     return;
   }
 
@@ -296,8 +347,10 @@ async function publishNews(item, state) {
   if (!entry.instagram) {
     log('Publicando en Instagram:', item.titulo);
     try {
-      const id = await publishInstagram(NEWS_IMAGE_URL, newsCaption(item, true));
+      const ig = await publishNewsInstagram(item, state);
+      const id = ig.id;
       entry.instagram = { id, at: new Date().toISOString() };
+      entry.imagen = ig.imagen;
       state.postedNews[key] = entry;
       state.lastNewsPostDate = entry.instagram.at;
       saveState(state);

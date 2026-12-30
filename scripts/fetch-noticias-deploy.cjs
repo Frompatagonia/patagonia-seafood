@@ -47,6 +47,45 @@ function extractTag(item, tagName) {
   return cdata ? cdata[1].trim() : value;
 }
 
+function extractAttr(tag, attrName) {
+  const match = String(tag || '').match(new RegExp(`\\b${attrName}\\s*=\\s*["']([^"']+)["']`, 'i'));
+  return match ? decodeEntities(match[1].trim()) : '';
+}
+
+function extractItemImage(item) {
+  const mediaContent = item.match(/<media:content\b[^>]*>/i);
+  if (mediaContent) {
+    const url = extractAttr(mediaContent[0], 'url');
+    if (url) return url;
+  }
+  const mediaThumbnail = item.match(/<media:thumbnail\b[^>]*>/i);
+  if (mediaThumbnail) {
+    const url = extractAttr(mediaThumbnail[0], 'url');
+    if (url) return url;
+  }
+  const enclosure = item.match(/<enclosure\b[^>]*>/i);
+  if (enclosure) {
+    const url = extractAttr(enclosure[0], 'url');
+    const type = extractAttr(enclosure[0], 'type');
+    if (url && (!type || /^image\//i.test(type))) return url;
+  }
+  const descMatch = item.match(/<description>([\s\S]*?)<\/description>/i);
+  if (descMatch) {
+    const img = descMatch[1].match(/<img\b[^>]*>/i);
+    if (img) {
+      const url = extractAttr(img[0], 'src');
+      if (url) return url;
+    }
+  }
+  return null;
+}
+
+function extractOgImage(html) {
+  const meta = String(html || '').match(/<meta[^>]+(?:property|name)\s*=\s*["']og:image["'][^>]*>/i);
+  if (!meta) return null;
+  return extractAttr(meta[0], 'content') || null;
+}
+
 function dateOnly(value) {
   const date = value ? new Date(value) : new Date();
   if (Number.isNaN(date.getTime())) {
@@ -84,7 +123,8 @@ async function fetchRSS(feed) {
           titulo: title,
           fuente: feed.source,
           url: link,
-          resumen: desc || title
+          resumen: desc || title,
+          imagen: extractItemImage(item)
         });
       }
     }
@@ -125,6 +165,7 @@ async function scrapeIngresoBuques() {
       titulo: 'Ingreso de Buques a Puerto de Mar del Plata',
       fuente: 'Pescare',
       url: 'https://pescare.com.ar/ingreso-de-buques-a-puerto/',
+      imagen: extractOgImage(html),
       resumen: rows.length > 0
         ? 'Buques programados: ' + rows.join(' | ') + '. ' + (updateMatch ? 'Actualización: ' + updateMatch[1].trim() : '')
         : 'Consulta los arribos diarios al puerto de Mar del Plata.'
@@ -154,6 +195,7 @@ async function scrapeBuquesOperando() {
       titulo: 'Buques Operando en ZEE Argentina',
       fuente: 'Pescare',
       url: 'https://pescare.com.ar/buques-operando/',
+      imagen: extractOgImage(html),
       resumen: 'Mapa interactivo de buques reportando al sistema. Áreas: ' + (zones.length > 0 ? zones.join(' / ') : 'ZEE Argentina') + '.'
     };
   } catch {
@@ -181,6 +223,7 @@ async function scrapeMonitoreo() {
       titulo: 'Monitoreo Satelital de Buques Pesqueros',
       fuente: 'MAGyP',
       url: 'https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/',
+      imagen: extractOgImage(html),
       resumen: 'Monitoreo oficial de buques reportando al sistema. Áreas: ' + (zones.length > 0 ? zones.join(' / ') : 'ZEE Argentina') + '.'
     };
   } catch {
@@ -207,6 +250,7 @@ async function scrapeDesembarques() {
       titulo: 'Desembarques de Capturas Marítimas (' + years[0] + ')',
       fuente: 'MAGyP',
       url: 'https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/',
+      imagen: extractOgImage(html),
       resumen: 'Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: ' + years.join(', ') + '.'
     };
   } catch {
