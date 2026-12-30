@@ -1,0 +1,1098 @@
+{
+  "fecha_generacion": "2026-12-30T20:53:35.073Z",
+  "tipo": "web-ciudad-pescado",
+  "total": 258,
+  "por_ciudad": [
+    {
+      "ciudad": "Tokio",
+      "terminos": [
+        {
+          "termino": "langostino Tokio",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "langostino Tokio",
+              "titulo": "Publican un análisis bioeconómico de una planta superintensiva de cultivo de langostinos - misPeces",
+              "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW5fWnl1Z0dQQ0xnSjFMdFNQU2haMWVhM3VscmpvTVF5dkZaS0Jncm1DbGptaHQ2SWhVekdacEhrb3Rzb3JjQmU2T1pXektZcDFJb2ZuUTgtR29PX1hOenNuQ1J5NHVHaW50SUdySDNzY08zYUYxWDNLQnJtYkI0elhRYzd4MGU2UmpxVXZYeG5iS25BeUpxOFAwa0pVYklIRDNCeTlMT2RCS283eVBxSjFodWtvOUhHVTBDZjlHWTY?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 25 Sep 2019 07:00:00 GMT"
+            },
+            {
+              "termino": "langostino Tokio",
+              "titulo": "Nozomi. Una calle en Tokio « - 5barricas",
+              "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3WUpXSXh4QmtZZkNaSHlaeUUtcGQ3Uko0ZVpwbUVibTc0REttNXZWVGJFVGprcFQ4MHJqUzFtOHRxR3Nibzl0TGpQZGhLcEt5S0lmYkdzb0hkLUhxSDZkMHRiMUU3SGNoc19EdDgzOA?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 08 Jul 2021 07:00:00 GMT"
+            },
+            {
+              "termino": "langostino Tokio",
+              "titulo": "El arca de la comida japonesa - El Universo",
+              "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9vZUo2cHBwdWw5Q1p1NFNmYlI3U3dHVzdVV3lXcnRDaFh4UzIzaVFEcHZaOGRGWVhYbXBUODZGUkVUaXFwdDRudUlOQzQ3TXpYRVozSU9vTF9aWnRpeDRCTkZRR0pxSG9zMHJHSlVQYW1NZ25jQ25NTkE0RdIBjwFBVV95cUxPQ1BHQkcyWk1wVS1CVUtvalZjLVBXdnVZMmlCNE9kWXAwWWloT3VlMHdxeFRCalEtbGgwd24yTGM4Q1BBVUY1Zkh5N3dSd3YwV2NLb184aWJRb2FieHBaeHo4NERGaDdtaThlaUMyUExvdnRyZ3pmZ0xieDZnSkEtXzdXVUROUzlDMkNiVVVnZw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 19 Apr 2012 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "ebi Tokio",
+          "resultados": 1,
+          "errores": [
+            "google: HTTP 429"
+          ],
+          "top": [
+            {
+              "termino": "ebi Tokio",
+              "titulo": "Breaking down my $39,000 salary in Tokyo",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356f35ff97482a9de00fde80819d67&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fbreaking-down-my-39000-salary-in-tokyo%2fvi-AA2ku1Rk&c=7456726252633484128&mkt=en-ca",
+              "fuente": "Bing News RSS",
+              "fecha": "Mon, 28 Dec 2026 10:42:40 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "merluza Tokio",
+          "resultados": 6,
+          "errores": [],
+          "top": [
+            {
+              "termino": "merluza Tokio",
+              "titulo": "Los memes por Gonzalo Bonadeo y sus 24 horas de trabajo - Radio Dos Corrientes",
+              "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY1hxRzdPM1M0S3BSM2FWVjJTMUI2ZzJrUnVqR2FiekhtaktHeV9VM2N5OFZaUXM3YjZvLUlsOFR2RUE2c3M4Q21VMjN4QU5DNHJwdHdaRWkzSDZJY2pVTUdqLVVqQXNDMGVsZnYtY1ZvMkNKQUd6bGVOb1RjMXJJT3luSUJWb1lVRWtnaGUzSWZoNU0?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 26 Jul 2021 07:00:00 GMT"
+            },
+            {
+              "termino": "merluza Tokio",
+              "titulo": "Las emotivas palabras que dedicó Tokio al Profesor en 'La Casa de Papel 5' y lo que suponen para el final - FormulaTV",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQmZ3MW1FWDNmaUtZRkU3UlBhVWRjMHdPcG5sUHFYb1d1UkJpc0RfcUdXX2pCdVFjUmRydFFoeXA2NURPbUNhMEJidHBwWGUyUmlIYlJRcUZkT19mY2Fjd0RQNk5Ddm11RmQ4Vk52Z2I0Vkk5R0tQd2FPakpHY3NiakREX2tsMU5ZRXRDSVF2dWxWNFpsaWNB?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 03 Dec 2021 08:00:00 GMT"
+            },
+            {
+              "termino": "merluza Tokio",
+              "titulo": "Comer a la española en Tokio - El Mundo",
+              "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeE9MQTRfUGRkOGw5dG8tdHYzMmcwNHZzaC02RWJMdHIzX2Zpbm9ucDNPRzFsRTdpeXhfazBTU09RMGw0ZXY3M2NPVGRHSmtXYmllcVkySHg3MHBmU3VFc3JycEJyTUY4VnFNLWxSZTVDQks0SXhBU1ZmdEI4eVdCZVN3Z1R1elRiSW9HR0JtSU1iaTgyWlptWg?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 29 Jun 2018 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "calamar Tokio",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "calamar Tokio",
+              "titulo": "“El juego del calamar: The Experience” llega a Buenos Aires - ANDigital",
+              "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQa1NCTVVPbUd4a1B4cGpDOUdjSEc5bXdQOEtweXlqYWRWRHVKazVudUhhUzhLZEI4S1NBY2dLSzNEdXNzN3hISU9BUEM1VDUya3p1RXJuTExtNnFmQTVvY1psTHlkbm1xc196bTlrajF1VWxmeDlyOFpKdlBvbXVSUERkc2FsdktCM3BTRTNfV3VjQUZvdW1LMmxB?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sun, 13 Dec 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "calamar Tokio",
+              "titulo": "El Juego del Calamar desembarca en Buenos Aires: cómo será la experiencia inspirada en la exitosa serie de Netflix - A24.com",
+              "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQm9PUVk5NzBPZVBoYnBqZEU0U0s5c05kOXFlMXpubTZCSk0takVwakVjOUpZMVFwekpNUWNWU21ib1ltLXl0eFhCaWlaNE53ZjlJeVFVTmtOQjdnd2g0RUxOUGY3b2RPeUdJNGFsZVlSd1c5a0RhVVltQnNZTzFINEQ2em1hWlhoSEk1YWpyLXRnYUZEeUlxLUpSbllQZUFFV3FWb1RGckcteFJlWEJRMVEwcEdkRllhejNpR0NSOUR0NUoteHdGanNuaWFRMGRGUDhNdGpjcDFUVTQ0TUHSAeMBQVVfeXFMTVhwaGVLYTFjOS1xWkNmVmJPazl1Y0ZfV0dFMnhmRDhfREpWdHM3Mkd5RUZLNnhjS1pvR2VjRjFHM2k5SHJKcVA4ZXZEVUpDbHdfN04ta2o0SkdoMWpFYVdxSlNsU1M1VVRsQl9lci1VczVzLVpiT3oxWkYyU0xtOXNUSE0zY2ZkZWF4YUtvN3ZDdDVYQk5RbG9zc1NPTkExQS1YVmNyWEZ4ZEZIZEwyVUJvVEpTUDdBbTNnV3oxbklFaWhjNVB0andSc1JybmNkRlZ6b08tOEMzV1NuZVlDZTc2ejA?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 11 Dec 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "calamar Tokio",
+              "titulo": "Un calamar gigante grabado en las costas de Tokio - EL PAÍS",
+              "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83MHNPa3FLMlhDXy1pcGUxd1Zwek1Nd1RCUl9VcHFaQzBnNGU4R2xwYVBYN1MwX01JWlY5NTZMV0VsdjVaeG05bldCbVhZajFsRWlaYzNOYWZ3M3JhZmFZTmJ6eW43S3cxTExiZmhER1U0TjFG0gGIAUFVX3lxTE9IUHhHNTc4aVRwd2hCSlVoNVE1c3FReVpWZzlBQjNtTGRlelI0RnFlUURBbHRYX3JQN2V5VHBtQ2llanBEQ2pWYlNDNDFEdE5YTlVhcTRzVWpGQTVKZmRDMGNRd3EwQk9FQmJ2aFMzWWZ3UVpiRW54Wm5wakJPU2NidXNTcTJ6SHA?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 30 Dec 2015 08:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "ika Tokio",
+          "resultados": 2,
+          "errores": [],
+          "top": [
+            {
+              "termino": "ika Tokio",
+              "titulo": "El fenómeno de los hand roll bars de Tokio llega a Marbella - Revista HOSTELERÍA",
+              "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORWJsX3R1QnV4cWVjYm9OYzQyUW5LRS1keUE1cVR2UGNOTWZDRmZWclBXcFBEdG1mdTFESmdtc2pyVFZDV2VqS2YwWlF2eEVuNDAxMVkyX0F5R1VTOWNBdGJZQlR3VFFWbnYtMjdMOWk1TFNING1GYjBDdnlIMWgyV1F4d0dHOTB1TTdHSFh1ZEFBRXNnUjZfSEJ0dmw4UEdSYkV4U1BCRGt6Ylk?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 01 Sep 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "ika Tokio",
+              "titulo": "Kaito Hand Roll Bar: el rincón de Madrid que trae la esencia de los hand roll bars de Tokio | Gentleman - El - Gentleman - El valor de la elegancia",
+              "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcnlmdUthZWFORVl2Mk9YYWtxVjdMaEFWei0wMVoyc0hvd2c5YVFPbGJpM2hLYW5obWU2TEdpWWJnTWVOdUlpY3RfVkhwOXJUMlgyUzBYeXU1UFl3cERVNVZMSllTWE00N25lVWEwMXV1R3ZQSUpOcFE4TjdubWNIZS1BejYzc3kxdW9pUW16RDVKZU5lcUI3VmE0Q0p1RDZDakxqdlFoWlRGeXhDaFBKS1F4Q1R4WTUxeXhEM3FmWDlva2VhM2YtRS1hajV0MlHSAdQBQVVfeXFMUElPTWlzNk1DeGkzZm11c3FVam1vb3BmSlFHVlkxUmc3d0pEYm9qSjd6TzB2a09nYzE3cnQyWm9lMW5MUWpqaTJMUktaWjB0cnNTMTdESkY2cnlzUWVCQU5WRHNsWE5TR21mZTlLbXk1Q01rSlVLTU9vaW1mdHh3OTRnN0xWSWwyUUpfblN1dmhOcmw0VkQ5dHpveWF6OHNtOFpaQ0ZSa0lMbWdaNUlBVXJvQTVzdjNYTTF5WXp0TWNLRDIwY3lLVWRzbXVLal9MQXJNai0?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 26 Feb 2025 08:00:00 GMT"
+            }
+          ]
+        }
+      ],
+      "resultados": 25
+    },
+    {
+      "ciudad": "Bangkok",
+      "terminos": [
+        {
+          "termino": "langostino Bangkok",
+          "resultados": 2,
+          "errores": [],
+          "top": [
+            {
+              "termino": "langostino Bangkok",
+              "titulo": "Dónde comer en Bangkok: de sopas picantes y ‘pad thais’ a brochetas de escorpión - EL PAÍS",
+              "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTDRBVG4wN0NmVmRRUmpNSDJiOERubURBMEJkazQ4TkpIRmotajNHMnFkWXhIOHdNQzJxeHpVaVZNWTZIZGRYOHM1UDRxNjVLcGVBREZEX3ZLU3dFOUw0bjN5UVZLOXJqTlQxdUtDV1U5Mm5BR1lLNTZjeU9HSHFMcnE4dVhBd0xtb0VmVUN6MUhuVHNOdC1ZdjNnSm1KRmFJbUhfZmFEY3FtMWxDM0xpbTdZdUpVU1VfRTFMVtIB0AFBVV95cUxPVlRqa3NTTGtIeWlZZjBFNngxbHBiUk1yVmxiRGlTYXdaWFJDSWZRbHVrdU1Sd3I2WV9BUEQzWFg3TXhJTExUdndMVWRqMGwzV2dkQy1mRnA2Yl91UG5BQkhFMy1BNG9xSXVPYVRKdTZYSVBmZVBybkxJZkRaTGhxZWFyVUlFeXd4RHdfYmZsVWVKVDFhZi1KSHdVSFl0dlBFSi0wZ2p2MDlBRGRXOGpWWjhLOEVmbmZ5d1pfWm1xNE1NZHp2WnkzelNIdWVkTktT?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 08 Sep 2022 07:00:00 GMT"
+            },
+            {
+              "termino": "langostino Bangkok",
+              "titulo": "Receta de langostinos estilo thai con verduras de Elena en MasterChef 13",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356f380f02405693e2e4aa79b1e59c&url=https%3a%2f%2fwww.rtve.es%2fplay%2fnoticias%2f20250602%2freceta-langostinos-estilo-thai-con-verduras-elena-masterchef-13%2f16603654.shtml&c=12919270594407321525&mkt=en-ca",
+              "fuente": "Bing News RSS",
+              "fecha": "Mon, 02 Jun 2025 14:52:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "shrimp Bangkok",
+          "resultados": 7,
+          "errores": [],
+          "top": [
+            {
+              "termino": "shrimp Bangkok",
+              "titulo": "Mar Andino se integra a Global Seafood Alliance y refuerza estrategia para Trucha Steelhead - Mundoacuicola",
+              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNY21HNU45cHhSOG5vOG04dnJGR1RsZWQ1b2hsTjVnYXY4bEVjWnVFa2swSS1GWklhT1VVOW1DZWVYOElXTnNBcHpMMFdhczZOSV9YWlFVeU4wMHcwMnBVX3dNUFVISDFDX0E2dFExQzEzd19UZl9qeHNxV25BVzRvX2VpWGY1RVBSTWY4bFhYZy01Q3JPX25USmpKdjlHTzFxa2c0eHhaU24tZlVBVHFVc1RHV3JCcEJEX0J0dFZrdmJ4VEk?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 01 Oct 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "shrimp Bangkok",
+              "titulo": "Shrimp Big in Bangkok Regional Meeting Sets the Stage for Better Industry Standards",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356f3908784803800f0831dfcccf57&url=https%3a%2f%2fwwf.panda.org%2fes%2f%3f149103%2fShrimp-Big-in-Bangkok-Regional-Meeting-Sets-the-Stage-for-Better-Industry-Standards&c=14012221742878619262&mkt=en-ca",
+              "fuente": "Bing News RSS",
+              "fecha": "Mon, 17 Nov 2008 16:00:00 GMT"
+            },
+            {
+              "termino": "shrimp Bangkok",
+              "titulo": "Shrimp lines at Bangkok show",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356f3908784803800f0831dfcccf57&url=https%3a%2f%2fwww.intrafish.no%2fshrimp-lines-at-bangkok-show%2f1-1-668986&c=14039969490327856175&mkt=en-ca",
+              "fuente": "Bing News RSS",
+              "fecha": "Wed, 20 Aug 2008 03:18:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "merluza Bangkok",
+          "resultados": 2,
+          "errores": [],
+          "top": [
+            {
+              "termino": "merluza Bangkok",
+              "titulo": "ONG denuncia la pesca ilegal de la merluza negra en reunión de la Cites - El Universo",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYW95UlhRSUJrc05GVkdmOXJ4RnlsLW1ETF9UVUtYVFQ2S0wwcDVDWEtkbDJkODN0QlFfejRRRkxxVUZYLVVVaGJBQWNKN3U2eVFrU1JLMlBjeFU2dnktbDVCa1BpOXRZUXpjWXd0blpTc0ZtN3kzbXZRbXJhUWRHWmRtNENKaXIzNkkwanBzdjZMUFl6bFVJR1JlQlJSTnpsTlRuTHZ6ONIBuwFBVV95cUxPX3hxdTVqbnFmU0FpdzNENENQb0ctdG1kcV9fWGVYOVI0cFlCVS14MnRNcXJ5Ul9vWmZCanVkMFFtSHdCU3NDcGphUF9BVXlrRjRZbTlycl90Qmg3VVN3Z055YW8wYnlkbXBQSndhc0U1U1hmUkRBWEJjYUVmbHhDY1Z0ZEl1dVhFSDVwSV83REk4dWcwcVJqREljNTBzUDRXbHA3VFFsaS1HZE4tNlpoM0QwSkJtSW1UcGtr?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 13 Mar 2013 07:00:00 GMT"
+            },
+            {
+              "termino": "merluza Bangkok",
+              "titulo": "Thai Retiro trae la esencia de Bangkok al barrio de Salamanca - Excelencias Gourmet",
+              "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ibnhIQzBiWHF2OGFfSU8wMkMwdmVXMm9vZzV1VUlla3RleTVBdWpiZFZYc01SQXd1OEhXdFlEcnVaOXFTU0FNVlZ6bmt3YmliRHhmMXRoSUZEY3Zmdm8td05ra2tqcWZnWURiRVNEMjdpSGhrQlAw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 26 Nov 2025 08:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "calamar Bangkok",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "calamar Bangkok",
+              "titulo": "Calamar Illex: acuerdan en España una base de datos regional sin representación argentina - Pescare",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRS1hNE0tNTMycjk2ZE9TU0hoak1FYURkYlU3NFZEV0ZWR0ptYUxQNkhKUHRHRjF3VFhlRUlVQllISnVhdF9VQ3B5QnF6bUcyeHZoaXQxaVNLRE5FcW8tUHBtWTR6UUY2VW83Sm8wQ1BTeENVcllnUDEzZE9UVXBaYkliaDB3cmdhZUU2aGNWRWtGck1BZGdwbXZHT3dUNmZhQnF1MGVLbE1EWm83eFItQndB?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 07 Oct 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar Bangkok",
+              "titulo": "El futuro del calamar no puede definirse sin la Argentina - Revista Puerto",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdlo1aGZnUVVEWnZsa1BnUHY1d1RROEVGUElDZE1GSXVoVV9mZWtBcXNXLVBwdWpmRHdDZzA1UXFiRUpGLWJqMTJxZXNGTENTREhDU2VWZTdmWmpXWjlDeTNwTXdqWnBvOTVlM2VmNlhnTk9IRElWUTNONUc4bTdFMzU5RTlYVjFLUEdBS2ZwTXRHMFFxc0FLeUY3WQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 14 Oct 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar Bangkok",
+              "titulo": "'El juego del calamar' invade Bangkok con figuras gigantes de sus muñecos antes de su estreno final - ABC",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTEtmcE9YRnF0ME1obC1jUUh6RVZfRFoyVzNJUUo1ZU12eFhkYUI0emM2T1dJa3h4ZXdsQXB1QTNudElRbm1PajdxbVloaHZSSHcyYkp0dlV6dXlqSGgwYU9RZUtQOVZsOVBLOXRyYnVOUklFZWotVy1WNHVzWkg1Z2o3ZE8wQkVDeE82b2EyWm9objNwSW4xTUJfM2plTjlBYWQxSVdYWVPSAa4BQVVfeXFMUFFkamg1OTdMNjd1a0N2blFwdFg2RVk1a21iamVqZXFYdkEweVBrTmRDN0IzS1RQdkg3dGlwY01fNTZpdG5QMXFZYS1LTHY5azcteVZ6RnIzYmJOOUlaUUZjT3Rud21jWDU2VWdyZEZ2SmF4R3VlWmhxZHNlM2RpRWNrUmRDRXY0ZzNGMVBWeVI4NjZDX3ZkNmxPX2VDNl9JdGFSMW9BdUFHQVF4NVVB?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sun, 22 Jun 2025 07:00:00 GMT"
+            }
+          ]
+        }
+      ],
+      "resultados": 19
+    },
+    {
+      "ciudad": "Nueva York",
+      "terminos": [
+        {
+          "termino": "shrimp New York",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "shrimp New York",
+              "titulo": "Jared Serna debuta en las Grandes Ligas con los Miami Marlins - Infobae",
+              "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaEVnbHBPclJKZnpSZnRWZ1N5T3plazFKd3hkVHB4QUplWEVlUUhiY1lUc21OTm1hZi1qMzYwZnJRVGJCUGlfaUNkQmhleERjLWoxMGo5VUlwMDNyY3pfTTRQYlNSVnRDY01UZkJMUTVqX3I2OGtSUlBQWUZNaWl6cG96bFNpaERmVmZZczNCOWRuNUw5VzhyZXFmcWhxSFVXRU9qc25NdTZELUJwa3V2ZlVnb9IBzgFBVV95cUxPSTZKc1lCN2dVQjRXaEhGU2gwUG5TSmp2bUNhMnlrLV9UOWxYZlVqaG9qZGYwNlNvN1JBWFFtWHRhanotQlpXZEY4RGlleS1MMzg5ZDdwam1SSWtSY2F2czlqVThrczAweDJBek5uQzJmRWdIdHhENmx5bHNLNkdmLUltS2FSNzA0M29qeWt5NDNyc2tSZGFtNUt2aW9YaFhYcnJla3FLMTFzRFYwbEFsMlJkbWJOa01oR0ZKU1YxSGdkR01mX1VPX01mdExuZw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 03 Sep 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "shrimp New York",
+              "titulo": "Belize Strives to Revive Its Multi-Million-Dollar Shrimp Industry - Bloomberg Línea",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPblh6RENlQlotM182NFR0VTFqWF9QTEpWMUFSNEJRTXhYaHhQanVmbFIzZTJEUWNVX29MRUVRZmxjdTc5ZEFjcC10VjFWd2s2QU1IanJhcHFPZUhyLXdRczh6bU9tSm1BdG9pMlBGVWJUYy14LXNPWXlLN2ZfM3JtZk9RVFpYa2tRaFhiM3pKZFJKWno5bVYtU3JFbUZnUWpTOHlYOUtfa07SAbwBQVVfeXFMUEI0LV92VDlmeFlRRlpYbHdtNEppYlRleWVuTTZwdWE3MWtsblFxelRhUHpRUFgzVmpNcTJlS3FTVkp1WWNMUU41ODJOa2Z1MUpQY0NDLW9pR2tCSTFFazEwRGRqX0VDX3ctOHFDSThWZFdSTkQ4bU4ySERTdjRUUnpTVG5BOUZNMUZieEkyQXZuU3hmR3ZEQWJfMURZdkhlUkRHMWRRc0dybl9vM2J3dE5LNjI3SE5JVWxvNlI?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 02 Feb 2023 08:00:00 GMT"
+            },
+            {
+              "termino": "shrimp New York",
+              "titulo": "Los restaurantes favoritos de las Kardashian en Nueva York - InStyle México",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYXpfUjd5OHc1MFZWcVMtOXhFN0JoOWJ4eUZNNllRR3hiRW0tdXI0VWw3QjRxYnB3TlNfVkJGd3c3UVl3aU83Z082T3lWOXlOcXZsMDlMbFk1RE9OQUcxb0RpNlBxTzd5RGxtVWU2RjVGV0hYSDJ1ZEVxYlk0OXM1ZU1DSWpWTlVUdlZQcnJLeFBDajdkbmMwM0FRdGEwbjJUVHJvWkhaTVFKQQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 23 Apr 2026 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "langostino New York",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "langostino New York",
+              "titulo": "Argentina controla la milla 200: sanciones pesqueras por $5.300 millones y cierre biológico frente a 500 barcos internacionales - La Opinión Austral",
+              "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVUV6ZzlJZTRYSE5WYlZWa2RWU0VpWkhURmpROXhuSVEzY2VyWUpfS2lmeVZ6Y1ZoWTRUZldyQlZoWjhRZVVSc0J5XzZRckRtRDNfQXZrZzhIeEhTNG16WGg1aUZqVk80a3plMDAwZ0lwRUthakFnczJjc25vaG1kTXhuVzZuWm1zdWdSTzFZTTB5R2dxUmhGSDdBa2pjNHlybnhCaFhORmVWUE5qQ1VGQUFpd1duVjNlVE9VSm8zdXJvZGhaeGtYTXk3RDVpckI1UXFQSERvMTdNYm5ITER6dnZWSFpUc2ZrRDhWOXl4SmZnT1RIc1RGQnpILXdsTFJMenYtT1d2UlNaS2c?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 21 Dec 2026 09:56:37 GMT"
+            },
+            {
+              "termino": "langostino New York",
+              "titulo": "Unaghi Sushi Bar: el menú donde cenaron Karina Milei, Bullrich y Menem - NewsDigitales",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeXRldDE4RVlRUko3Y19DbElzNmV5amVYWXlXYjRWbktWemlmZzVxWGdXU2dpTmxCYjhfSUZ6ZGN1MjhJV2RTY05jMF9nV3hzWmw1MUExWDVELWNpR1hDbHh0ZDhUVnZEc3pnTXlXUWUyQ1g3bk01ZDQxU3BfMEktTnh4N3ljNWN2amp0TFN3NnhMTC02c1VjZUtWLVJfVldRd1NJVUxldFUtOGJTRFpxblV6blhLUQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 24 Sep 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "langostino New York",
+              "titulo": "Fiesta Nacional del Langostino: estarán Soledad, La Konga, Angela Leiva y Los Auténticos Decadentes - La Nueva Provincia",
+              "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRGFkZjdBLVRMZ0ljVGdPUGYzdmVUcnBaSFhYYVJmSk9UWnBQRk5La3VuRkVDT2FZZElDSXcydjh3NzYxOGRQaklxclFfUTZhVHFkaDc1blFDRkxHSnhHcm52b3RDODktNVJxaXgzOXpULV9zcTVSbkE2aHZrNWxXVGNMV2QzVEFKeGZsMGpWcElWTEgxMXB0WDNyUGpyUVJOel9IV2VBbEZPdw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 13 Mar 2023 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "merluza New York",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "merluza New York",
+              "titulo": "Descarte pesquero: estiman que se tiraron al mar más de 92 mil toneladas de merluza - Diario El Día de La Plata",
+              "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPc0p0QnRxMDdHQkxBNzl2OXBUczkwRkVqWGYwV2tsRG5weGlrVGlVMWVHanlYVmJMbUF1NWMtVjgwcllnN3FhMll5YWZHeE1WcGMyRTMxNGh0SlFMdHZoeVFwc284ZmRSU0ZCTUF1Ni1Sb0lBSlVHTndMY3RoTmVfdmVGYTFXbnRoSzZ0MG1hSklRb21sMUFOTTZOYlNzY3FiVkNILXJGbzFJbzhFV1U1OXpnWjhya28taFZTa0J2clR1ZllsTTVNUHRsazMyTTlJcm1RczhJbEtud1hwbzdGZXJTTlkxYjdwWmFF?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 20 Nov 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "merluza New York",
+              "titulo": "Argentina controla la milla 200: sanciones pesqueras por $5.300 millones y cierre biológico frente a 500 barcos internacionales - La Opinión Austral",
+              "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPVUV6ZzlJZTRYSE5WYlZWa2RWU0VpWkhURmpROXhuSVEzY2VyWUpfS2lmeVZ6Y1ZoWTRUZldyQlZoWjhRZVVSc0J5XzZRckRtRDNfQXZrZzhIeEhTNG16WGg1aUZqVk80a3plMDAwZ0lwRUthakFnczJjc25vaG1kTXhuVzZuWm1zdWdSTzFZTTB5R2dxUmhGSDdBa2pjNHlybnhCaFhORmVWUE5qQ1VGQUFpd1duVjNlVE9VSm8zdXJvZGhaeGtYTXk3RDVpckI1UXFQSERvMTdNYm5ITER6dnZWSFpUc2ZrRDhWOXl4SmZnT1RIc1RGQnpILXdsTFJMenYtT1d2UlNaS2c?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 21 Dec 2026 09:56:37 GMT"
+            },
+            {
+              "termino": "merluza New York",
+              "titulo": "El CFP asignó merluza negra, fijó cupos de centolla y aprobó cambios en permisos - Deproa",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWW1WTjRvczJDMk5DeGZOT2NiQlZKU0xnQmIwdkZkSkdsYXA4UXlqM2FkN2pfNTkxUWY4ajVjSXBEM2dCRWpHYWk4WGVReEV6eUFTRU1uUXZDNFNqbTI4ckstcE9TckY3RUNac2dXU1N2dnBXSWU3Uk1XeDBNNzBQSWRCWTJGNDJ6V2o5UHJ5MXJZVGxCd2pBNjFtM0xVWHhtTVk2Qg?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sun, 18 Oct 2026 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "calamar New York",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "calamar New York",
+              "titulo": "Los calamares parecen ganar terreno, pero el ecosistema podría estar perdiendo - Gizmodo en Español",
+              "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUElqMVd2MDY5Mmpkbk1vbTZ4Y1FjLTBhRWRuZGJDM2tMdmlBeWpxY0lYeUJzRlp3QUN4NXpZbi0wa2pTWm9nZmEyMlduRXN3bGhmdFZTV2oyc3V1ekpMWmpRd1RMamlQT0dqVlUzNE9nWGQ3Vk9EdG9DTnJ6ZkJfOVQwYnV1d1hfN3FFQlh2VDNfWWlXM3l0WlZPTHpiLTR0S0l2VG9Oemdkb0tCLXhseQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 09 Sep 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar New York",
+              "titulo": "¿No has visto ‘El juego del calamar’? Esto es lo que no te estás perdiendo (Published 2021) - The New York Times",
+              "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOa1lqdTBwM1lUUDN5NWQtM1VqdU5SVWtna01wUDR5MS1saTJ5WmxiNlBaNTZNQ0Y3bW9STnBnNlBBNU1oUFF4aFNTd3huSzZQT3pFRWZEVVR5UVVOMlZxc0JxNkJFTnlJa1YzcE5IbHNoYmI2dFhfSkxVWW9abEtHeA?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sat, 16 Oct 2021 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar New York",
+              "titulo": "Llegan los VIP: El juego del calamar se llena de celebridades - Netflix",
+              "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSlRjWEtZd0FkVFFOV3NZb0NULWxYY1VCWFg3ZjFabFpRREROWFYtRGd5WmhYcW5paDY5eWppQ250Zi1CZVA3dmN6TnNzTDZpWGNqcW9VaVdLMnduM3ZLUmF5M0ZBTW5UaVBydUtLY2tXTS1LbFl0U3hFOFpUSFRHd2Y5aTJXb1dTZUtuMTRQNjVQTUVZYnlTY1N2bkpmYUVyNXJn?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 09 Dec 2026 08:00:00 GMT"
+            }
+          ]
+        }
+      ],
+      "resultados": 32
+    },
+    {
+      "ciudad": "Los Ángeles",
+      "terminos": [
+        {
+          "termino": "shrimp Los Angeles",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "shrimp Los Angeles",
+              "titulo": "Chris Pratt recuerda su pasado antes de su gran salto a Hollywood: “Vivía en una furgoneta en Hawái y tenía 60 dólares” - EL PAÍS",
+              "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaEZNUU53QldFQzNNR25pZHpXRkt6RTlIR0p5S0RsQko1eWtlUk1aZDJuc2xHcUZBYWlhUHNqWjVjblk5Tjh1WWFFWERzclZ6QXpRRy1Edk9rLW9YWnpoeVcyaDM4amRVdVVWWGFYOE94ZTBraks2bjhJZTlNVWUwQk9UYlRGaGNuSU1ESUFqbDdzVTU1ZGxNNVR5al9QVlp4M0pwT1ltb1dZbW9vUlV6ZlJ2VzdCVi15b3dsV3NpdVRDdzc3Ui1zcjZaNjlGUUVFcWphb2N4UTl3Um1nWUx5Nlh1eEpMemV3M29BdENn0gGCAkFVX3lxTE0zUGl5aERCc1JlNmdQcnloZ2RQVmJpTnMxWjdCQk5FU2gxLTJHcnhwU1VjdVlpWlZyY0F6MXJmN1ZIa1VtMU1BX2xwZGtJS01YTVpmbW0zanJuNC1CWll3TU04ODkxTXY2T3BrdF9FMi1hUDFGRjZQRnB4STdGMmdQVDg4OEl2a0E3dE90alZzSlRKaDc3djN3TGhzQ1hibzZrVGRFYlJ5M1FTQmEwODJ5dVI3SExLS0Y5M2haS0ktaXRUUHdhV0FjbldGcHB3dGlYNE1WeUg1SFFQVlI0Rmx6eXhfM3g4X3JlVWdPU1gyT0hfSXJJOWZTa0dnZHN0dTNTdw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 05 Nov 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "shrimp Los Angeles",
+              "titulo": "The Shrimp on the Barbie (1990) ⭐ 5.6 | Comedia - IMDb",
+              "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ua1pBVWo5cU4xM3ZaWFFBU0FJblZRTU1EYUFLUnZMX2pGQVUwV2IyelgxSnhaQTA1QzMtYjVhZFJyYTZQbk9YWVU2Z2hmRXV6Z0VDSHFB?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 12 Dec 2024 14:04:03 GMT"
+            },
+            {
+              "termino": "shrimp Los Angeles",
+              "titulo": "Santa Mónica Pier • Pacific Park • End Route 66 • Bubba Gump Shrimp • Los Ángeles • California - Howl.link",
+              "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBxMDRWVllUX0hTSzVwZ1ptNGpMVTBfSGlEZWhkOGFXUmJ1VmgtS3hjZGNiQ0Y4alRoOVVv?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 06 Oct 2025 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "langostino Los Angeles",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "langostino Los Angeles",
+              "titulo": "Los mercados del Campo de Gibraltar afrontan una Navidad con menús para todos los gustos - Cadena SER",
+              "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNODJnU2xWU2EwNjFKeEhMZ01qY2RqX1NRUTdFamRzWHVDTTE5aFRfdDNpWEVzMERJVEJpdXhZUnRVZlFkbkFjX3VnekdjLXVNUmdzd0ozd3hNckJNWUxBY2NlcndDUG14R2c1clQtcUdDLUg4c1lMeW93UFJqTTB4OGN5QmthZk9lNzdybEo5YUcxLWJUbE1qUnZyQmdnRFVJOC1VZElzZkt4NWxOZi1jUnlYNl9GOERMakFIeV9PSk0yeU55dXVicTRxd0gwcy1FMmN6Z2FnX2hWTzREM3JXSUpR0gH2AUFVX3lxTE9CeEpsbnpLZUREdTY0LU4ycEhBN2V3bENyOXhSRkJONWxULWVLZklvZzNoNW5HMURoRzBGRGttdWRLVGtNek5aOHg0a0xYdUZQNUEtY3h0MkRoNDAzNzRMVi1lX1pBSkJSbDJ6TGg1WGhndEpCeU5NeEtRaHRlRmZRUXFudXpPdENxMlJvUGtqdmduWjlzWm81WUJubl9zTXNjZFUtSW9YeTV1UVhTQXg1ZnN4TTlKUE5oVEhOaDVDUUN5bldCTm03UVFrQmlMcy1aTDA1OUVRZ1ppOFpSYUpPNnpLY0QwVEs3UVhtekVveEJRVXRtdw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 24 Dec 2026 09:32:29 GMT"
+            },
+            {
+              "termino": "langostino Los Angeles",
+              "titulo": "Cuatro condenados por intentar exportar cocaína camuflada en langostinos - La Capital",
+              "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWmM1blVwSHJEZDdpczBjV2w5bG1ncFprNXF0c1dIbUFaY3pvUlBJdEJrSDlQODZuaWRPRkhSWnU2Qk5jREpPczhNWmlsVlhIMGg2T1VwWkFhdV95UWh3Tkk4akxZLTR2czdXd2szbkZWLWx3QlB4alJXZV8xLVVINXJFeE1UYV9iWXJFWi1FRVM5b0VzRW93dTVFWHFiWGRwR1FTN1RoNG1zRzY2S281RFlIZC1GaGp5MnFB0gHAAUFVX3lxTE1xQTRxT3JzOEJZYWtGbVU4empINnhGWUpGejRHZ3M5eUFnTXFzTDg2ZVZNOWE3RVpWMFlqMlZZbGs0Q2YydENWTFpUWlozM3NHa0hJbUVuNTRpeklPQWpDa0JNaVhDem1TRHYwaVR0WHdaOURZVkdyOFdEdTRvc2tvS3BPdS11a0gxOWk1UDhrZWd4QkhYS2JOQW9FUnFlVzRod3dGeHM3SEtaRUx0YlV6RU5QX1R3S3dCdXV2cERDVg?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sun, 15 Oct 2017 07:00:00 GMT"
+            },
+            {
+              "termino": "langostino Los Angeles",
+              "titulo": "El chef Ángel León explica cómo se cuecen los langostinos en Sanlúcar de Barrameda: «Mira cómo brilla» - ABC",
+              "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMnRGMUtFQmtZT19QaXJzRTRaTUJoZlkwanR1Z1VEUmdxaWEtV1I4Vjd0dXc3UnR3X1BYbURmQ2lyLUg5bUdwN0FQeDROVXA3aG50WS1uamZBdU1TZFRzTjdXcU5iTXZRV09PTkFaN2x5cDUtSVcxUzJwd051cWY2ODgzRmNhcnFQMDdvTVlNSVo0dC02V3BydVN5NkQ0QW9Xb19sNHdGOXk3NFI1TUVWWG0zZkFlVjNWeWZWOF9TVdIBxAFBVV95cUxQZnBROFlxQzdrUjNrSjBjaGY3NFBKQThhSmhlWnpSTTg3X0NUeWtRd1BMV3FodXZwQUtEdXNKRFBORW4zRmlvNmE1bzNlbHpuNFlkNDBaX3NYMlJSNFBnODNuazhleGEyRjFSMEttc09LeGZKSzVMbHdLMzRZUXBsVFp3R0p3SmRYVnpITktveWNnS1Z6YzVZTGhyTlllMV91MmhidTdFWGh5VlhOd05CR1VBZmtwS25PWUZnZzNTejhjamJj?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 17 Dec 2024 08:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "merluza Los Angeles",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "merluza Los Angeles",
+              "titulo": "Boticaria García, doctora en Farmacia, sentencia comer este pescado: «El 100% de las merluzas tiene anisakis», pero eso no significa que debas dejar de consumirla - La Razón",
+              "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQMFJPQVFLaWlELU41Z1VRcVlGZGF2ZUFHY2g2a3BCZzg3SEN2WmxrRURmMFJjX1FFaWVUbmRnTTFRdVVyTE50cUhnczNvYk4wU2NTMnhFY2doWVN4YTNuelVYTGZXUVMyVXZ3bHQyZUFLOU9wZXdnX0ZGTzFnZ2QxVVhrX2d1ZC1lSHk2bFd4MEFIT2NNd3BFazlnd0Z6NXJXOWZkbEEtRE9ZVzVaTmQ2TlhUUXNwNU40T0tILXQxWDJscGJqbGZPUDlFaHB6a0V5NktxSWg4TU4xMm9yNTNGT1p3dWl2OEJ2N3g0SENHT3h2cElfME0xY2JrYUdnQmRMcnRhclVFVWM3UDdGYzVORThuT2FOTlJENjZrb3FFamJhdXlsZEM0ZzBSeG9OM0VLby12MElKNDNCSmlRMFF5M3NETGE2UQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 21 Aug 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "merluza Los Angeles",
+              "titulo": "Semana Santa: esto sale el kilo de merluza y otros pescados - Sitio Andino",
+              "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMjc2VDhPMTdac1NZTDltOEx5UDdJc1NyT3pLQXN5ZVE5UXZRRk1EaDFBZTNOMkF4RDYxZVR5VGhFU1U1Q2VQY2FsTVlJWDYwSlZWdVhzaEFWYjhoNlZmV3YyTDEwVVA4VDRjR21CcG1SQUhHekpQTVJzS21BWmdCMDl1bWVhWVlIYVNOXzhIYzRGbldaNGoxMTFFUWo4UE9Mck84RHl3TdIBrAFBVV95cUxONDRIYngySy10cVBDWnZKT1ZhamViRENHMFZIeHhuSzB6aDNlbzBQWmthV2YxdWFjOUJSdnJWTVB2SEhhb1o5WWN5WF9rb0dGc3hHNVBlc2dBb0tLVTdVb2FadVNpMGNkVlQwQ2RXNzdvczA1ZDRTVmw4R0gxaDJvbU1FejhIUzFUUWtFOE9pS09hTVZJRWVHblctbkpQLUQ5emxSeEh1OVVxM2xt?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 25 Mar 2024 07:00:00 GMT"
+            },
+            {
+              "termino": "merluza Los Angeles",
+              "titulo": "El renacer de la merluza con exquisitos ingredientes y sabores - TVN",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMWJzU0xRcEU4a2h6Wm84a0FQWG54M25Wa1E1OVhBZnJVM0dDM0VJbVJFSmRibkhNLTNVTllSZnpTUUhjVUVaTjNfTFI5cHpCOVdfeEU2VlNnZmRCVkRVU3Q1LW12T0kzN1JrQlpqZ2k3a3l6bWNYQ052RUoxaDZBOUVfM3lBOGlYbXNPblZVR0tXa2cySDZROTJ3SlREaTc3Ny11ZW9BS0Y0M2ZTaTl5enlZUmFIOEHSAbwBQVVfeXFMTjBLeUl4a1o2Zy14OHdpQlFZc3hCaW5qLUJrR2ZXaDM4UWNENDFIRUowUUJYOTdRLVZVVFMtaTd6YUdiRmQyTlluVVN6blBYX3g4Z0tfZ0JTYTJyeU1sNUU3Ymd1TG5DUGNaV0ctSFA2MGh5amxzdkttLW96NGVNUFg5OGFrMW5hRktMM2czMGVvWFM4bWN4akxFcnpnbk16VFplUXdwZC1VYXU0QjRuZnotTE9ESWRwdl9jcUc?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 16 Oct 2026 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "calamar Los Angeles",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "calamar Los Angeles",
+              "titulo": "Netflix retrocede con ‘El juego del calamar’ y habría cancelado el spin-off estadounidense de David Fincher - Infobae",
+              "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNUElBN1ZsZl9LdUFHLVFlOTY2NF9WWXFxdnN1N0lQZG9ScWIyWVhVVG5wSnNRY0VMMXhwSmJQbHVTSWZUV09mbl9UUEQ0ZWFRN2V6OXJOS3NOYWxKNF9MbWVzWE05TjcxLUhmc0JMcU9YRFR2b0RhYklTVGJuaV9RNXE1MGNVb1p3WmZJRlRHUUZZUHhwQmlDMjZnVzhlN0JRY0NJSlR6MmUxX3V6SnFSM2Y5Z0xwMVk1TGRzWFc3cHREZV9YdXcyM0NnaDFubnRvOGhqTEc1aXNjaWdYbjJoWkhwSkdrcHhoanY1SVdn0gGIAkFVX3lxTE9vTU9IUUdoT1JrQ2FjVGhySmlEZkN0eFpDNzdHcl9Md2kxeW12Q3JfbjY3dm43elFVR3UxbmxYNjIySk4yTUs5WWpmYVFmMU0zSk9pYzZpT2l6RkpPd2NWeEdac05FSnJrYnVDdGw2TTgyUUVnSm1KMi1ITVB0LS1WQmZNQ2k1cFdqdUFsb1B3RTJGLUtia2d3Z1A5WUp2aWhQT1BLbE5oOTJBVEJ0cnNVRHFaUElZcEg1ZFN6SFo4Z1RiQjEzMG1raF8zZDYwdmdId3RLenlhSFhHZ0tybXg1TFByaEY2ZU5YcjBENUxFTnJzbU1QRnEyTTBickdoeTBqWUxyWGpKUg?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 07 Aug 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar Los Angeles",
+              "titulo": "'El juego del calamar: América', todo lo que sabemos sobre el spin-off de David Fincher de la serie coreana de Netflix - Espinof",
+              "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPVXM0LWdqckpKa3hmeVRkRFNibno3UFQ1LWRRcjRfSk9mNUR5aG1mcjBFRzRnYU5RT25UbHJQVWpibU13S3Rma0dpUFFnZFFzUnBnV3hVVlJmckNCaWhQVHlVLXFuQkZPMFFNNzN2M1JDSjM5dS1JWXBwQ1hPWTRtRFQ1a0dUYy03SmpQYVgzUFlIU2pGWDU4VzhvQUlpd1hqOVBuRThfbUdPaWRFdjVjTl9HRFJCbjRkMjJ0OVZkM0ljZXZueVHSAcsBQVVfeXFMUG16WV9wTVRaeTBNYWk2bEp6UkVKLXZjMGtBQUNwNUxvbTRDTWd2cmUtMW54RXoyQjd2SlFHLXJTRGotT1h4RUZ4dml5VlRPdXQ1cVJCeUxSZXdzMjgxTG1LdHpieXNwVlFHYm53Z0dKanJvRW82NFk2aFYyQVc3S0tLM01NUjV6LTlBbnczSmRrT3Rnek5zRFBaZUZCUzlPNHlmV3E5QVpDd3NFRHB4U0hyTC1KbGliaDZoRXA1VXBZZ3lrWFN4LUNla28?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 07 Sep 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar Los Angeles",
+              "titulo": "¿ 'El juego del calamar' en la vida real? La competencia llega a Los Ángeles y tú puedes ser parte de ella - Los Angeles Times",
+              "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPU3o2Y0w0QWZHcFdpTWI2OWFnQVBOZ0NsVmphZWpuYjgxSWJmMDRSNVpZMVNpY1lySmtoUUJOeVltQlVUQnlxS1hqRm9NVm1iOEJhcmxWWGk5QnlqTkoxU2tjMzZaR3Y4Z1lYTUJzQ2R5ZlpaeFFFc1M3U2o4SE1abENpNVIzejNLb0NaTW4xeUU3REU1ZlBnUEJrZnQxXy1FVl9JZDkzcjI5dTVEeVBCMG12NDBMRzNYNDFpMkdnbjlmTURicDhiUk9sNGVPLVJuUlc0cGJTVDAwOWxCQkNxU2o5LWg2UlpUMGtTNERCQTBkT2xhVEQ5aWZGQ0NrZw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 25 Oct 2023 07:00:00 GMT"
+            }
+          ]
+        }
+      ],
+      "resultados": 32
+    },
+    {
+      "ciudad": "Madrid",
+      "terminos": [
+        {
+          "termino": "langostino Madrid",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "langostino Madrid",
+              "titulo": "Cataluña y la tregua de los langostinos - politico.eu",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVzFBaHNCX1V4MEtrXzM0OEM5VzRneDVMcjUyTGUxTEpRZTQzdlY5WVBLQUVUZDZuekpWX3Z4X3liSVRENlNPdTBmQWY5aldRMEpUSWhKanVZOEVpVHhCM1Z0OVE0b1NUc3VUQ1EtclRBMHJJZG1oTm1kX3ZJMkVWQ3poeXg1Yng4Uzl3X2pPdHNzTl9PQnc?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 28 Dec 2026 06:00:00 GMT"
+            },
+            {
+              "termino": "langostino Madrid",
+              "titulo": "Con cangrejo, huevo frito o gambas al ajillo: las 18 ensaladillas que justifican la escapada a Madrid - ELLE",
+              "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQndmR0pzX1BsT0pENW5keUlmcWZUbmN0STA5aVdvYURPRHN6Nk1YLXhaalJ5ajhQeFU1aXVGRUQ3V29fS3EwdXJNMkt1YVhnR2FiR0xsZ0pNNWd1TlgxcEV5b0pDdmh4eURBMVJzSVl0RFhwVVZOYkdsQkNoSms2RHRIdDhZOFk?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sat, 14 Nov 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "langostino Madrid",
+              "titulo": "Licor de langostino: Vinaròs Gastronòmic se hace con el control del aperitivo - Excelencias Gourmet",
+              "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VRTB2UkRpdHAtaGJsbjlYaTZxTENfbzM4OVRJRUhmZ1FlNXc2aDNfSXBRNVdyVVNnX2Z1QzBadl9Id294aUM2c19vQ0g5T00wei00VUVTUUNZSm9HWERBa2V3M2JlLTZ1TF9fbWIydDNtY1pqTkFCSXNBQ3BScVE?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 27 Jan 2026 08:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "merluza Madrid",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "merluza Madrid",
+              "titulo": "El restaurante gallego de Madrid que han elegido Feijóo y Rajoy: merluza de pincho, steak tartar y un menú de 89 euros - El Periódico de España",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcm50b3BrenY2QTg0RG5abXRzbUFrd25MRUFyMnJJVjNOTjBDMVRuR3owcndXXy1TZ19HcHlrajlFQ0JYaTVVZVVrYWxVVGRjekk4a2JkdTdvRXFSS1JIRXlCeXhPVExMZ3hya2ZNRW9uWU5NYkVmX3B1MUQ1bTdmTUwyVngzSFBjSW1ZNENWd2FwQm5QRWlJalN5QkZGOTlrS0JwQlBjREV5clY0aWRTSkRVa241d9IBtgFBVV95cUxOeTVnLVdod1RIWUhhdmN2UVpvcUlRMkVNR3BwYmVlQzVJTnRBWGZyWnpOQmdkZjJxcnlESHVYWTlFWWFMeC1xY2wxR2FGOUpOSnhsSm5uZDZkaWg3QTZNeHc2Q3BMTmgyZGZRUVpNN3VDV214TzJRSWV3Z3dGUFJHdE5EX1BXaGgxWFVKOU1Oejc5UkRWZjgzVGVyekhHVUZ0TTkzUHlLN0hIaTdvRXhQRlZkMWpkdw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 14 Dec 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "merluza Madrid",
+              "titulo": "Showcooking gallego llega a Madrid para saborear la merluza de Burela - Ruta Pesquera",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMmpUQk1KdS1BbGo0NGE2bFlzbkdMYjJaSXlaOUk1NDBGTGFsc2QwMmN1ZWN5X3h6UUlTMDZwU2hvdDRvTVRlNG9PZUkzaEpQaXpfSFJPRkp4Vko0d0N6eUlNa1RwQ29tOUVWUFlwSDZyZGFWT3ZDRDA5UnlldGc1dUVMUGhGdTdOR2w5bmJGdkdsaVlIaDlrWXl6TW1QdXdO?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 23 Oct 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "merluza Madrid",
+              "titulo": "Un showcooking en Madrid mostró la versatilidad de la merluza de Burela - El Progreso de Lugo",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkhPazlwMlIyV3V0VXZ5bFpKQ1lkVWdXWUhGb1c3TV9TbWtSMm9oWU9wWmU4RHMzVkN1MWlGXzdwU29sQmV1WXdQVUYxbW5nVktqSnc5c0NCVENIZW9CMG01c3NaU1U4WmhFVFhOcFptM0R1Z08zeEdoV3hTZmkyUURXc0lmNmw0ZmdqSjllNldQT1AyZzRHWFZoWVI3NVhpNGVSNlpoMnFMdlNyd09sUnhYUC1yd9IBuwFBVV95cUxQTU1JeEk2N1NpanpGYVQ1WV9Cajd1WDBMRHp3bzNNc0hYNzdyRHczTU5kRmdJU04tMHFDbTJtYjdfTzA0UURWbVRWQmU0emJ1NDZTRnRpNzcwU1JNZXR4a2x6QjFORTFlMXdwSTc0YlNPZjE3SFJucnNHSHNualluWU5KN3dNV1duZlo3Mkd4M1JLX1gzTHUyTC01OWw5dWtLOVhfampETGt0VTNHZndTV1hwenV2UGdydHln?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 21 Oct 2026 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "calamar Madrid",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "calamar Madrid",
+              "titulo": "A vueltas con el bocata de calamares: seis versiones con un punto distinto que probar en Madrid - EL PAÍS",
+              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTVF6SDlTbW8ya2MwNEZzUmJXcEpEQnY2Q2ZGVENuRXZRQnpZLVFSNlMxRl9IbVg5NEV4M1IwcWFhM0lieXdYS1R0anRySUhaZHRneW1zbG9GZzJhZHl5MWtIeEFaNnNZS1VUN3dkbWZ4VWE3NXJiaHdQeFlSck50TWFiaXh0YXQyWGxBNFhINUhaMzh5Ujh4ZnhaeENkWmI0cXM3UjhqeFdQQnVCMUJ1azIwZjV4VlhBVWFveVAxdENzTjJGQjZjN2cteHIwc1VqLWdpQ3NCOEHSAewBQVVfeXFMTmlvS3FyRzNuTHo5NnljMGhfTV81NWRUMV92ZTVRRU9IYjJ5VXhnU1JJelQxX3hvSUxWa0xaRlNXUEt0QldLRVFlRXdUVUQ5REdjZ01IdU1hTGVlNjVBNW9ZbS1vWkltQU5XMXlWWDl3QWhrWmFab090dHpSM3MyblhvamdYR09acTRKMWtNUGtycmI2S2FZZlNWQjVjdHZhWElEaDNDUUwyOURSSVZDZWdoMFFPWjl0WXM5YlZFd0FVdVFuby11NUNRemlZLWw4OFlyMkdQSHQzVmlLUWpnM1JmNVgwV2pFUUVQWE4?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 03 Dec 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "calamar Madrid",
+              "titulo": "Arnau Subías: Nos estafan si compramos en Madrid un bocadillo de calamares que tiene tiras o anillas grandes y cuesta tres euros - Diari ARA",
+              "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQam5hb3BROGRoUG9xdDFoVFZIMFlkMEhwX1gyZWRfR0FaX2V0UmhXZUs5R05hYXVyM3I3NFNQamQ2bmtVSVRLRHYzaUxpWklvcl9WQXRiTjJYdzFlNnRlT2d6SmZzazktNDRkbmFNOUl4UWEyR0xpdmItU3BES2RpdllXRncwaWs2amRMaVFiZUVEajFYYlE?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 24 Dec 2026 10:23:00 GMT"
+            },
+            {
+              "termino": "calamar Madrid",
+              "titulo": "Bocadillo de calamares en Madrid: 8 lugares castizos únicos - Noticias del Vino",
+              "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcldKZmE5bzVqWktJbGFxWHR3anhGNU90ZnBjdk5YMWptdTltNTBiZVl5OERpRmozRHl0RzRIZ0FpaHdCZnJ0QjZ1d2NjY2hkUEg3R18wM2JWZ1BoLTI3NEFGT2gwOHQyQ3dicW1fUTlZc1NLTWY4ejJuRWZENzZqT24xcDM5NnZpZE1VLS04aXhPaS1tWk1QeVQtVQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 30 Dec 2026 08:47:03 GMT"
+            }
+          ]
+        }
+      ],
+      "resultados": 24
+    },
+    {
+      "ciudad": "Roma",
+      "terminos": [
+        {
+          "termino": "langostino Roma",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "langostino Roma",
+              "titulo": "La costumbre que debemos evitar al comer langostinos, según los urólogos - Directo al Paladar",
+              "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWGgxeVg2dGdXWlJ3OHVjTnlEOGNzbEVSZWtLbUsyY3h0LVc5SVBsRll2QVpBSVduS21VTVVxYmloYVlXXzNUXy0wVFU1NWZrU3R3QVlKVnB0S01IRjloWWE2UGQyR2t3anpLQ2NPSFV4RHU2ZFFSak5Vckl4SjVRREVvX0RwbFNtS1JuYTAtdkt0aTZDalJXcExkNUNsa3Bw0gGmAUFVX3lxTFBlTFVRbXBRWUpuVFJSTXVZa1M0bHNPWmNWRWotUnA1b0wySnQtdlVpYWhpWnYwaEVKTDlZZ0hwUTVEaHh6eWdGZVVFRk5PelJIRlc1OUVJRGIwMDlzMkFGQTRodUNzVjhZdU41cVljTTc0Nmh5YXdxcmhGaXlwR25Bb2kySmI5LS1WS0QyNkxjT044cnhOQ1ZCRXJDUnY5Wk1Mb2pkZ1E?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sat, 05 Dec 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "langostino Roma",
+              "titulo": "Aldi lanzó ayer 16 de noviembre medio kilo de langostinos ya cocidos y envasados por poco más de 3 euros - Directo al Paladar",
+              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVWJHNnV3UG9pSkZVTDBpWVp2c3BFTlhRX29VSTB0VGV4eDB0OWpzbFMwY3NkT3h6N080S3ZtMWpPTExfY2FLeGE0Qm4tVnBzUm9RejNtVm13WEFuV1V0T1VCNUFRRXZsOHdCZlVjbXlFbmlPZThtVlAtU2ticnRzU3hYVHBLMVJyVFRyd3JnakZxd2NzWG50Y0F5Wm5zVVlSelBiQ01ZS2owX0NrcHFXVWRQeHMtcWVtY0paMU1OTmxDT2vSAcgBQVVfeXFMUHc3SDBtbktFWnhEUDhyVGFPRTV0Q0I5QnBKcU8xUTZpQjBFR0RLRjEtTFFFeUt1SUpDRndKOHNtdnJZVnZPWDhuQzdkMEY0MGxDYThrbVk4YVNuTjZmQ3FGU1ZMdjMzUG1CMmFncnBvLXdwSHpFaERqYmVUcThwUV9UOG5RTkR5b0t1N1RNMWJyTEo0S3ZwVzBtc0ozNmxhbHhhRDlsZE5Sck1zcWtUVDV5NjE1c0ZjeExtZU0xU3BGTEh6TmN4alQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 17 Nov 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "langostino Roma",
+              "titulo": "Vacaciones por la Antigua Roma: de turismo gastronómico por el norte de África - Cadena SER",
+              "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMnFQZ2VHaFJ1TkJXb2piYUlTWUc1eVNqRGFlTTV2Qzc0TTh0R3luNGtvVkVDNUFreE1wbjlmcDlOVk5Eb3lIdmYwZU9jR0NxNXJWMk1BYUR0R25QS3pfRko3cHVWS1Q1OE01SDNpYkRqd2JfUUZvNmV2Qk1qS3V0Q0JzVVlKVE5keWpreVAxR21KS2tGdlZQUTN5eTdYbC00TklqVWNpU01ncFhtQ18yLUdmbmdhSi1MV2J0VkQxWUxqeE0zNE1LWm5DR0NucFnSAeMBQVVfeXFMTXBwLTRrUGxHWWlDcndaM2Rhd3FOdVVTckllaVJyV0pkY015VFdpbnd1Rnh1SVB2YXR1bjRNQ0xjY2pTUTE4MGxCdy0waUJaRmFqQTNvX1BvMXhqc2NiZkFIMk44bElUMUw5aExibGNqWlVwZTd5WEFzMFdNYmhoZ0YzTldiUmphUWFjeTNjM25abXdoNnFfYmowX3o4aC1OZ0x4OE5EVmdxbTVQNTNTbHVfVFp2WEJRMnNrZ0g1eXhoaU5HY2JfaURyWHp6b2tacEhKMC1Qb1hOaVJrRFBLbV9TMDQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 20 Aug 2026 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "gamberi Roma",
+          "resultados": 10,
+          "errores": [],
+          "top": [
+            {
+              "termino": "gamberi Roma",
+              "titulo": "Un nuevo documento pone en duda el origen de la carbonara: ¿invento estadounidense o receta tradicional del Trastevere? - Infobae",
+              "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPZC13QjlKZWxTeWphd3dra3Y4UHJjSW5vOWNrTlYyNnFfWmNETGhfb2hxcWxNSVE5ZExYc0hrbzA3NlZDTlpZaVRaWXdCdnhXREFQd2NDM3h6M2NLTkhmSDkzcWx1eTFFbHBVbzhKQy1iUENBZk56NGRtSFpBZ1NULWxGeDlDUU1BTmNrSjFCZ0pFdlF6cVczTDVlb216TWdHVVItZjBKVWVxaFRXMWN6aG5LLWlaNjBSYm9BUk53dGg1eXg3bEF3dW1EbVZsbXFVX2d6amQwa293YW5jcVZxUXB5LUNBVU5hZFhXSm1zaE3SAYsCQVVfeXFMTmw3SDA4c2JvZEZxTjJMMnhOS1hHX25jNlZrV2tJb0ZwaTRCdzk3MnVhcENRMXQ0NmRLVEpZTjViQV9FbGk0c2tadHF1UUU5Nzc1R0lFeERIME9jMUlFZEt1QTQ3WFpyeVpDbFBub2xkUDk1eGhOQ0dUQjlsbEx0QXZNS0JXMVRZN3NBU2ZyQ0lxSW9Mck5uV0wxR0l5cGVRZ1Itc1J4WmpvZEtueXRnVmFESWxUdWdfWHBIVDVnYjJFdENWMnhfY1A3UVFtX2g0dkt3U3M4V25mNlE1U0ZzTnhUc3cySV9IY205ck0tTGhEV3g1SndPbHU4YVdfcXZGWlJEU3l5YkhHa0xv?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 04 Feb 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "gamberi Roma",
+              "titulo": "Las pizzerías más bonitas en la CDMX - thehappening.com",
+              "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUb0FQTGRKM0ZKbS10VmxDbEd2TUM4Qkd2Z2pSeFZSQzIxeUdGM2luU1RnaXBJMDdqTEtYOE9tQUpDY0RTSW5hVVJQNjA4VVd6MG5nUGozcjN6Szky?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 10 Aug 2021 07:00:00 GMT"
+            },
+            {
+              "termino": "gamberi Roma",
+              "titulo": "A Roma apre un ristorante con bottega dedicato a gamberi rossi, scampi e caviale",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356f43160f4093863ab6e2170da313&url=https%3a%2f%2fwww.msn.com%2fit-it%2fcibo-e-bevande%2fricette%2fa-roma-apre-un-ristorante-con-bottega-dedicato-a-gamberi-rossi-scampi-e-caviale%2far-AA1ZQ4UP&c=239592835724150965&mkt=en-ca",
+              "fuente": "Bing News RSS",
+              "fecha": "Tue, 31 Mar 2026 08:29:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "merluza Roma",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "merluza Roma",
+              "titulo": "Los pescaderos coinciden: el pescado que no puede faltar en la mesa de Navidad es la merluza, suave y con poca grasa - Radio Mitre",
+              "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNVE5BZ3JfVGZIaGRmSnZIRWFETlNDOTY3anA5ckZJaV9RQThoMzJIS2RRMFBsRnY2Vk1LZ2VmaTc4anE2d0pyeGRXajh0ZjB2My1jdUVEYWVCSUE4a183emJ0cnItekVOVDdrUUY5VFptSlc1cFdaZHJGcU1YeGtINjVKQm9VU0NxTkNEUlAtOWNZMjVPRUxBM1EwVmJIeUNyMFhxWUtEMDd2bjhHcGNwLUszUnNOQzRyUnM4ZHFBZkZFQjlkYW1vN2pRTC01czhkT2FDSzFGZUhEeVFMbXJpUWlWWmlkemJkN3VGZVdNVjdlUGFSQnFyM0xFMA?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 25 Dec 2026 11:37:20 GMT"
+            },
+            {
+              "termino": "merluza Roma",
+              "titulo": "Andrés Madrigal, chef madrileño: “Noviembre es el mes estratégico para comprar merluza. Os aconsejo comprar ahora y congelar para las fiestas” - Directo al Paladar",
+              "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPWGtReVpTUUpsUnhmY2tFV2dHZG1wenBwLTU0UzE4QWZoMkpEb3NTd182YUlVbjR3Z25VanphMVdRMm9GMVJQa0RULTh4NFhaN3g2X1hINXd6alczU0loeHAzcklna3RqcXhkaVRJMWdJdm5GaGtCekFFcmMyQ1FJRWxob2hNZXJ6LTBTWGpsVjhoV1BtYnVRbldyLUtYNUZvdHZPSHFkZHBVX1hDbTV5c3I5ZFZnNFVUY280VWtOTFNhaHRfNGUta1dYc2FHOE9CVU1rSnNCaUJJTzFLM3Bxd092SDgwUm5ZT2MyV29ORHd2TnNyMk5pNkhRWXlmUG81YXdwTFcxQy1vaHo0QVlwV9IBlgJBVV95cUxOSmhJcGtPTWItQ3lIYms2TGYtcEVyNE9Pd3RwR1JDeU9zMTNGY1dPT3h5YmZmcDA4RHliQ0xqUEwxZU42TTczazFTYWpJbnhZNmtyZmdwNXRTRzd5SVptMmVvNDJpS3RLUlk5RExCQ1FiYW5MT3ZCVlhDT1ZLNVRwdXdETURoTDNLcE94MWswaDJLeWNuV0FmMk16ZEZldXlHWmhsblNBTlVqdW5OcE50ZGVjSTYzSF9GaUVFZ2c4MmtnT2dBSVJ0VkFmTVZMaFBFak8tN1RDSEE5U05zb2dTZkFrRkFiblRDZlVtdWN4eS1ZT1hUU2pXOXc1MkI1dkFfa0JiYy1ZLWltZjV5cEotS3QycktDZw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 03 Nov 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "merluza Roma",
+              "titulo": "Luis Planas aborda con el economista jefe de la FAO el impacto del conflicto en Oriente Medio en la seguridad alimentaria - Industrias pesqueras",
+              "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZjZ0dGIzejBBb2NvRlBPSXA5YWd3VXdia0haalhFbnV3MW1VV01ZT1RVeHRzMGZwTU9DQ3JsZHJONW95dzJweWRHaVBSNXNBNGhJdzRRMkFNbkJyc2h6Z292WlFPRm5MRmNXNFlnUmNzOF92c1BmRDBQZ1Vuanp1YUJoTGJlZw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 12 Jun 2026 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "calamar Roma",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "calamar Roma",
+              "titulo": "Cómo hacer calamares veganos a la romana: una versión innovadora de un aperitivo clásico - Infobae",
+              "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQWg4TzFDNEZaLVFsV3BrcFpJNjRKeHpQTE10UllVd2ticTA2RTdsQnNNNlZkR3IxN2liMjBuRTA5WkQweHhDLUpranRmTmVCbGxtQWo0REwtcmNHM0hRMzlNaXh2SjloNVJYWFVzQ1JBY25LUUdQbDFMTERTTHBERDJGVktPNXFCVF9JNVJvOWE3QVNSM05QdXRPSUJGaDlSTUJySXpCaTRxSDFfMkluZ0UxMDdDcTZ2VHV3UXF2UEpvM0Fyb1MxRFln0gHkAUFVX3lxTE1kOVd3dmx0MEhOWTJrUmIyVTV3SldCMWdiWXRCdjMwTmpLRmhOekkzdWpyNmdWaDM0OFpWbjB4OUwzSl9OY0Q1Qmk5LUtGZzZyTGM3X2lueWdCVVpGSHQzNHlXd0JqMDBVVTRvbTRURjNaeXZKa3E2ME1nQWlLR1dKNUw1QWFlcDd2a0p5S0ZoNXUxZDVYZnpKTmRWdlg2RkNmZnFId21wU0tOU2FKN0JqYkhwb3k0UTJrMDhjZVhxMnQ0dkROajVQNEY3RkxMU1g2d2p1aDBXVzU1WXdoWG1JMXJPRw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 15 Jan 2025 08:00:00 GMT"
+            },
+            {
+              "termino": "calamar Roma",
+              "titulo": "Focaccia 2 - Pizza 0: un bocadillo italiano especial por San Isidro y un katsu sando que viaja a Génova - timeout.es",
+              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNanlwZVJ6bG1hekZZOWhiLXRyRU9DMnFxNkt6Nl81QWlMT1UtZzhDMktLeHNPRkZDZGxoNzdORUVudjlKeGNmTm1wSlF1MmxNNnEzVUEzWHFqZkVCT1E4ckRNbTQ4SFJuemF2Y2lHLV9faHQtRFB1UE45WE1tR2tRdlBwNWpRWThFQ2hoQmhpVXRzLU5DSFkwTmhITHoyWUZlaXVxUElJaDZSb045c2U0WmJjYThFLUdMdG1sX1RteFdCRXkyM1JrbEluaVdvOS1iQktpWkJXMmk?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 13 May 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar Roma",
+              "titulo": "Los 10 errores que endurecen tus calamares a la romana - La Vanguardia",
+              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOLWhjeHQyT0RPZjgyOTNKOGdOSnRNMDcwRHdYY1pOal9zUGIzak4zT1VWeUpILWpINXdrNlJ1MUZFUDZJSmNhUkxRbEx4b0ZpWnhlU0hLNWRyeWNuUnkyeThxSEsyYmRYZVhDbDJoSWJQaDRPWG1wZmFLMGtVY0lYb2d1RHRNWDBycGR5VEE4RzhZTVZ2Qko0NUllMnlxdG00ajdSU2pqbHlsclFPQW9tNmpPVURhd1pTNEtNN1hGZ0pGcE1aQ0VDVGx6Wk_SAdoBQVVfeXFMUF90OFJxWDNmM3lrUXJGZjdSUWdrSm5aT09LaE9lTzV3UnZIN3Q2dFJCWWNBMEJBZlpkV0g3WlZkdjl2WmxVTmtPaTR3WTVhZDVQS3VjdGU5cVN3MlBISDdwWE1xVUxqd202M0VjTUFDdmZjWjkxV0VzQnRyekV6R2lWVXR0RWVRaGJfRTBCV05mYkM0WTRGQVh0NlZsc0w1WVlVblU2REljVlBDMkc4WExSaWJWLU5fcklCVjZ2U3JrY0lMZlRnZHppLThYcWwzMlk4RkRnMlZvNHc?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 09 Jan 2020 08:00:00 GMT"
+            }
+          ]
+        }
+      ],
+      "resultados": 34
+    },
+    {
+      "ciudad": "París",
+      "terminos": [
+        {
+          "termino": "langostino París",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "langostino París",
+              "titulo": "Argentina fue a buscar más mercado para su pesca en París: el langostino, en el centro de la estrategia - Deproa",
+              "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNXlZX1dWUnJkWEJDY09KdXVFMGtfeloxdHY0ckRmRmUxS3FsR1VIVzhQeFFRbFJQUmJoMlJzLVZmSHlsZUFNelpQTzVVaTFIWms3MzhxVTBOSVdQWVpnbWM2Um9jVW9LVTNjNDUtTkl5ZVpjQlc0NldxR1lZSW1mckdtNXU2c29GY1BYSG1WS29QRlEyQnB0ODNwemctclJIcEFqbGc0WVdvSWpoaDlaZ2tYTllYaWExNndhYjRsTTZDZGs?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sat, 03 Oct 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "langostino París",
+              "titulo": "Argentina Week París: una oportunidad para mostrarse a Europa y llegar a Milei - Revista Puerto",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU3hDWHc5b2hRdEh1ZUtaRXg4MDhfMVdySmV1UTVUZUtScV9PMGM3S3NOYU9EdEJ3LUpCbFZhcGluVUZMR3hubHVfRV83Z2VrQ0FTdDU5V0xhUzAwckJwNklkcHVTNjBWWGZyNTFUVDZQQ0pNcjdSS2o5NHpwUTF4SkR1M2JNVzhtaW05Wm0yVUxEUUhRQTRMNl9QbTlhYkE3NkNza1JZVTFxVDMyWWExeWJrbDlxQQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 03 Sep 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "langostino París",
+              "titulo": "Karina Milei encabezó en París una ronda de negocios para impulsar las exportaciones argentinas de langostinos y vieiras - Perfil",
+              "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPcEtudkYySUtqZER6dzdDYkNlZm1SWlAtRkJRT01ob29mUmptQmZ0Qjl3VF9CRXZ2OWtwaGlCWGxUSV9LNzB6VUdHWmcxT2sydDlQLWdSS3pJem44eUZ3TzFrc3oxWk1MZVJBMUQzYWM4Y2REa196OXlUcTJDbXlKaGxJLXVfX2ZvZjUyN2NOOGpFWU1qai0yTEhyNTZsb09pODQ2a2p0RWtWRVJPX0xCeFItMjZkWDlSZG0wWE9HYmc1a2pvQ0NHbUJPM0hWUUpTbW4wak5OX0dJTDU0SENuTzJIMHJSZFYwa1l1NmpWNmpjemViUGxDaWRaZw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 02 Oct 2026 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "crevette París",
+          "resultados": 1,
+          "errores": [],
+          "top": [
+            {
+              "termino": "crevette París",
+              "titulo": "Moon Fusion, increíble cocina de fusión italo-japonesa del equipo Mugung - Sortir à Paris",
+              "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVkpwMkFGT3lZOEJhcGVuUUs3ZFktdUZrZXhhV2p6VXd6OGFtMktXZm9Gc05tU2hOYlZQbEpKeHQ1cW11RFI5RTB4bTYtTTRxWVVmaVRwU3F4ZFI2U1EyNkp5emo0RUJNa3QtY3NtR25HNWsxQjFVMXBWcGxDV1RuOWxzQXVvUnBfZk9vYUdZNEk0dGJfWDV1U2NfaDFPM2JPREVFcjNXcHdwZFZVYnRTcndKVFEyVEZLQUhkTUwxU3kwNWRvOHBxT09hOFlSVzZDbk5nclpYMkJnVTZnSHd6R2tVZk82RGM?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sat, 14 Sep 2024 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "merluza París",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "merluza París",
+              "titulo": "Santa Cruz busca más descargas de merluza y negocia ventas en Vigo - Pescare",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZnVITk1TZUdtU3lvTGxJbzVzeEhDTnZEakdzY3dxQXFEek4yRjVGaFhMaGpxNm5pRFZqempqekV6SzVRVTM5UTkxdHBCZWR2aWVOUHg2UnJMTE14c21jcDdsZzZNWWZqQnNtOXNiZ3p5NVBvTDh4M2ZRdUZ3WWRZQS1HYlV1TlhWVEtuUnF1UTBGclBm?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 08 Oct 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "merluza París",
+              "titulo": "Lisandro Ciarlotti llevará los productos del mar argentino a Europa - Diario La Capital de Mar del Plata",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWNDUDVna2dsaWNWdGZMMEJEZk9xd1ZhQ0RfcTVnMmNUcElZSHF2eF80bDJpcGoybVlUYjhKXzhZZ3ZJVXNtYjh2NHFfWWVDYWhKVnVBLTRTeGhlZXNfcVFPMnN0Q292SlNvRkNTM01NeU0tOEpRaVBWUHBSQ0lpdU1tUHpaeVh5bTBtdnIxaWszT2pRd2FJM3VyZHVfUQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 29 Sep 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "merluza París",
+              "titulo": "Langostino, merluza y centolla: qué busca Europa y qué oportunidad tiene Santa Cruz - El Rompehielos",
+              "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPeC1GNmRmTEhYTTN3ckd4aUIwQmZoRzd4dlRjVkJLZVI3Z2tGMGJzaDJTTlhSVHh3V2s3U1BtZDkxQmxiNDd3RzNTZnhjbE9YcGRjQm1fWkpjRmVEVHNnc3FQY1BoUE12M21XaFRaamgxWS1QVy1nSzBHQ2VpZHJfekdtM3BIUTVfanRlN1ZrcjJOQWhkdW9CMmRPS2JfNEFuUjRPeVo5cVRMSUdpdWhR?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 20 Oct 2026 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "calamar París",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "calamar París",
+              "titulo": "Lisandro Ciarlotti llevará los productos del mar argentino a Europa - Diario La Capital de Mar del Plata",
+              "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcWNDUDVna2dsaWNWdGZMMEJEZk9xd1ZhQ0RfcTVnMmNUcElZSHF2eF80bDJpcGoybVlUYjhKXzhZZ3ZJVXNtYjh2NHFfWWVDYWhKVnVBLTRTeGhlZXNfcVFPMnN0Q292SlNvRkNTM01NeU0tOEpRaVBWUHBSQ0lpdU1tUHpaeVh5bTBtdnIxaWszT2pRd2FJM3VyZHVfUQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 29 Sep 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar París",
+              "titulo": "Pesqueras argentinas vendieron USD 9 millones en París - Pesca Chubut",
+              "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUmE3NmJOQXlGS21oZlc0MnJtMTc2UFdZemFhVDFtVnpfenFteDZjWmNjYURRMVgtZDZaOW9ha3ZIVngxMFVObjJmaS1ybGl4WE1RVmlScmpHdzRKU25wcDhTLXhxZUZ4S2xXa2pMU1U1MEpGM0xDQnY4c20tZkRlNXJnUFE?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 09 Nov 2026 13:10:28 GMT"
+            },
+            {
+              "termino": "calamar París",
+              "titulo": "El truco para unos calamares a la romana más crujientes y jugosos del chef Arnau París - Lecturas",
+              "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcGpuNGNtNVBReDdRdEFMU3p6c0VtM3l4Q0FPQUgtYUVaR2RwVFZUcEQyN0VTemhmUTB3VDFjbXRkUEtPZEMzQy1oVzh0TFlXV0d4V1R2U1QwZzRlZmp6LWlva0tjWmZEY1lwak9STFJVQkZNaUpzNkg2dWZObFMwM2txQzg3SjZrdl9laHp2Wk1zVGFTRE9Nb2RDQ2FXRWR5cUppcVcxc1RIckRLeGVPRjVITThZRmFqQ3luOHBNR1JiY1RRYWEtMQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sat, 19 Sep 2026 07:00:00 GMT"
+            }
+          ]
+        }
+      ],
+      "resultados": 25
+    },
+    {
+      "ciudad": "Londres",
+      "terminos": [
+        {
+          "termino": "shrimp London",
+          "resultados": 4,
+          "errores": [],
+          "top": [
+            {
+              "termino": "shrimp London",
+              "titulo": "Johnny Depp dined at this legendary restaurant in Seville - Tapas Magazine",
+              "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRTZtUmR1NFZ4bkZyRHNxRkM2QV9RcFd3NVd1SW5XOUUtU3NuQTZrMEl4cTF0dnhtMEdGa292d2U1c3RvUTlYMy1uUUM3a2wwaUpSTVlaam9xQUFxemNEdnZaSmdGR3B2UFVSYUZFdjhhQ2tJa0ZzY2dyRnh4WHg4dVUwVzBWM0t0QklJZV9EWjlXUEJT?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 13 Nov 2024 08:00:00 GMT"
+            },
+            {
+              "termino": "shrimp London",
+              "titulo": "London, Brixton Welcomes Fast-Growing Seafood Brand Shrimp & Co As UK Expansion Steps Up A Gear",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356f48b9e049d5b3a8e7d74852b039&url=https%3a%2f%2fwww.travelandtourworld.com%2fnews%2farticle%2flondon-brixton-welcomes-fast-growing-seafood-brand-shrimp-co-as-uk-expansion-steps-up-a-gear%2f&c=18424196993891764528&mkt=en-ca",
+              "fuente": "Bing News RSS",
+              "fecha": "Tue, 07 Apr 2026 17:24:00 GMT"
+            },
+            {
+              "termino": "shrimp London",
+              "titulo": "Protesters dressed as shrimp storm Lidl's London offices",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356f48b9e049d5b3a8e7d74852b039&url=https%3a%2f%2fwww.london-now.co.uk%2fnews%2f26404186.protesters-dressed-shrimp-storm-lidls-london-offices%2f&c=10753732840843860491&mkt=en-ca",
+              "fuente": "Bing News RSS",
+              "fecha": "Thu, 23 Jul 2026 08:30:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "langostino London",
+          "resultados": 4,
+          "errores": [],
+          "top": [
+            {
+              "termino": "langostino London",
+              "titulo": "La otra cara del langostino industrial que importa España: manglares destruidos en Ecuador y sufrimiento animal en Indonesia - Infobae",
+              "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPanhKTVlUdXNwS2xfLWZUODZ2aEFCM0d0cGFqSWxMR0NHb1hYaVlXZ0hOUnB0a0c0a25GcjUtU2VBR0NqOHR5MVhuRndxUi1Cc3RycUhuck5wUGxPRm1yaGxTRW1yM3Zra0oyN0JQLUVEUlhKSGI0cnZiVEpoV19xSGcwc2xYMmx2V3pTR2FwaHRnb2N3VG8ycGY4Zl8tekpSWF9LUDVQMEFMOC0ta1k5VGRWcWVXQllta3dRNjdOZkhFTHFMa3dieHRjZWsyRUgySEJ1QmMySVBiQVVDWDc0RXR5czZuQkEzbnBiZ205NExUVTlUVWF6Tzl30gGUAkFVX3lxTE9VODU0dVpYbFhiMWRjeDJySlRzZVUyRG5uN1JOdlIzdXdYdVZ1clBlZUF0bERNbjdpWWxidldMQTNOdk9ldmgwZnA4ZEpOd2RXVTBOcXg1TFJxcU56eWMwbGJsQ0E5OTBmZ2VRR09zSl9taUNKNEM1VUdOdndheF9QTzlBS1BvYUdYUUhtX0UzaTN1TTdxWFBTUEJmcFUyVEQzWWlkY3VJcmQ5Z01vNDE0UjZLc3E5c1FTSXR0dllYUUJmSHJGdzItMEZ3MjBCQnBQYnpNYWhRSjZHanctcm92b0ViS1kxd0JUejZ5Vy1xZVpGTVpZTThFNklDMnh0WTh1ZndpZnpBRTdnUzJodnZRV1p2ZQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 15 Jul 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "langostino London",
+              "titulo": "Reino Unido prohibirá en 2030 cocer gambas o langostinos vivos: \"No es un método de sacrificio aceptable\" - La Razón",
+              "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaS1tb0Rob0NfdkNzZUdKY0d3WmZNdGZabkVZTnI0OEZkbmpmTDlCOS16Y3IyaWt1dWtNY3ZqWlJmMmJmNHVSZ1BsUjRYOEp4dlZwLUQ1VWtDdHdEZ3J2d1VEakRjQ18xSHNzNFROb0xWWnI0TTQ0SHM3c2x5NS16OG1WN0hZSHlfdFlPbm16b3F5ajItRjVJQVhfRWJkWE4tTmdrbktaa1RwcVQ4R3ptMk9WMGJSLWVyLThFLW1UVFJTbGxqclVNYW54bi1neGlPV2l0X1hZMkgyTnlLMFc0LVBJQUJsMm1MWmhwbzlLbk9LVDR2aVV3TGNFRGJFZ9IBkgJBVV95cUxQLW5qcHA0bjhEbnV0Mkh0cGJ3a1dBZ0NZVnBlSHRyb2pJRWptQmloVFJFRUFGakhlYWluWFpTZzZ3bU9VcFh2V0lwVlQtZjJjMl9WS3hhZ1BhOTh5MGFJQ1p3NTlsWDNJUlZ5cGtMLVR6R2JWMGthVU9sUlNDd3ZzQ21qeDk5ZFNLeWZYSnZqUXhiNWwxYVpDVjVQY1ZmcUhRYWp0Q0JVbTVyVkVtUHpfOWUyR19PeEF1eVc3WFVRZ3M3bjFxbkFwX2tLOFNzalg3M1l5SXpGRWlfQjhEdF8tVjN0OUkyeEFrTHU3Q1BIeWc3aXYyT01WeE5OcDNDN0JTZGdpcnQyMjM1am0wdmZIa1Nn?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sat, 03 Jan 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "langostino London",
+              "titulo": "Encuentran restos de cocaína y ketamina en gambas en Reino Unido - Diario AS",
+              "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9RR2wzOUFSeXlsM1gxSVNfT3dSSnREN1N6MkVEMl9idUZiTEJ3b0xYTXp6VWxDcFZlUko5VXJKMWdPNzEtRVNkVnVlcVBoVWxqdHFWNGdxYTV1Z3hJLXRmd0JQY1BLX24tb0sweVhUWTJkVm5uMHhSZNIBfkFVX3lxTE1qMVBEQ1RPOVV3WEVvajNjWDlwZ0xMb0h1SE4wS1F0S0FQU001clUycUk4TFRLMTh4NVFfVlhPVVBpdFNJbV9HZm1jaXpZclViR25DaERLeE43dk1VclRLNDQ3YUluN2RtVWFiZ25BYkxwVHpoV1ZTNTlYLWRDUQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 07 May 2019 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "merluza London",
+          "resultados": 4,
+          "errores": [],
+          "top": [
+            {
+              "termino": "merluza London",
+              "titulo": "Guerra Rusia-Ucrania: En Mar del Plata debieron bajar 200 toneladas de merluza de un barco que iba a Kiev - Clarin.com",
+              "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOenFJbjF1ZlJzLWdQRF9QNnF2QjgtTXFuZHJvWHBVWmZ4RThJZjJHT0xYR1I4ei1wdlNEYmlJQnczVXNjZGRBcnZZazY1U0hyOEhkamxMVk1QRmVnZFR1T1k3Y3BiYXR2OHpjVk1JRmljUFFFb0VJcl9pRVBwWHhoeS1ONjJ1ckM1QWVsVkFmc29Ib1BxNi1SRVdiblYyNl9KVzhNUW5zQVV4ZHY0bEk0YzRfUE5qN3huVXFETTg3Y3ZLc2xHY0l1c0lSV0XSAdIBQVVfeXFMT1ZfdXZON1hkT0pZbUlJTGRVWUZST3pVT0Y5VXZudDhHbks3allTQzJ1c2NvNklIaVRsMlRUaF9uUkVjN3V0TXU0SFR2MElBNkhNVmVyYi1yUnRNbG5IRXBsUVMySEZUQWpyZmxfWU5MVnlIdDBaaFRtRDczSW1oWVNTN3dzSERRSF85d0hCSUlhVmtZdnZnc0lBdTJYakFFRmx5eHo0WkpyOEZxRUZXczQ1dnNYOGY3UTBDcm9STEF0X3E1a2NzM0xFMkx1SUI5YkF3?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 03 Mar 2022 08:00:00 GMT"
+            },
+            {
+              "termino": "merluza London",
+              "titulo": "200 toneladas de merluza argentina quedaron sin exportar por la guerra - Diario Hoy En la noticia",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcVFBcEY3UXpsMi1PeEZ4TzBCZ2pnZGhmUnlaUkhGRzZjSmNIVXI0b1otWmtveElUdEtHLWFzd3hscGxvZ1lVZm1qcWQyY1Vzc0JYbWNaTVcyRTUtMHFaUjRfOGxxS1QwZGlfLTRPY29PWjdqWDhRMUE0dzhBT2RfSGMwVVlSODJBUGM3Zm1odWxKVWJTNVJ4YnBBdHN3cUFXOTUwbzhWTVFnSW10Ty15TkgzNXhLUdIBuwFBVV95cUxNT2xiR2tMbEhvTVB2NVpGRkp5MWw0MDAyVkx6MVhVNk04UXZJZ242YmxPNFhJZGpvQ3Vqc3NyVGtSa3RUbTBydkVKSS15dG1PeVJvMUZINTllQ3hpbXlhTE91MDNQemp0eUtsTk9VSVBURVk4aHdxS2U5eWZ1N1lWYlMwZngtSWJJbjY2MWIxMnJGbU9HUHVELVVjV21TYUpkc3JvZTVadl9tZllrQ1dPSVF5SDdCTF9IeG9B?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 04 Mar 2022 08:00:00 GMT"
+            },
+            {
+              "termino": "merluza London",
+              "titulo": "Ikea abre su primer restaurante independiente. Ya se pueden disfrutar sus icónicas albóndigas sin pasar por la tienda - Bebés y Más",
+              "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONTdiVmZmaUtBMW55Q3lpOWhjUXRsT3dQSTVXX2FkRjRFUzlpSlRIMHNRSURTb0JrYndNY2ZtWUV3Qjk1RGdGUGxaN1JHWGFoRkgzVnlnWmFxTDVSQUloOVJaZHFZMGlxWGYwYW5RazdJWkNmNk1SU1A2dFY3ZHlOMkdVNVBZT0lOM3IwdVBCUkFQUHFSckxCb3dlWnA0bHA2YzllYU13ZG1tZ1dGV0JrN1ozc2c0VTd0dE9OaV9ZNldvaC00NjNkUGh0OGJhVnZqcm400gHYAUFVX3lxTE5PaVViOTlZbV9ITnVadXZ5N0VxaXNqZ0pkdlp6OWNrSzR6amxPdzNEVEhxYmpPVGx6QnVOMHQ3b3NIMmZkbEsxUERfdlNKeG1WRmlxS1I1YmtQd3o5bmVBeTRGN0ZIZkFlTjA1YjRqSEs5XzI4QTcyNlkwVjlwM1c3dkwxc0xtRi1iRXJHYnlUN3p3RFJzcEdGMGNsNUNlSklBNzNOZjBZdDUySjFBSHQyVFpSVXVjZVhaSXFQMUc2WlA5Y2xfS3o0azhYY1d4empJdjJhLTgyRg?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 04 Nov 2024 08:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "calamar London",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "calamar London",
+              "titulo": "\"Nadie llega a la cima siendo uno más\": la lección de uno de los directivos más poderosos del mundo sobre por qué el talento no es suficiente - HOLA",
+              "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaExiUDh4U25IaWFkMG5mbV9Ecmd3bFNrVjZiT2w3c0NLMGc3WmY5dENVczdMQXZXLVNqVGkwTnRTT1lBZl92eExnajVhMkhVa0VnMmtYVUFWVFZKN3p1djEyNjdyenhyTUtMcjlCa3ZTT3Fxc3FMWENLaGp6aV9JZ0dpOVFHNUZfRWR6R0pLcmhDdnlvSlZtMVZKTlJtOUdTRHJCMUl4Y1U?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 15 Apr 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar London",
+              "titulo": "Puerto: un nuevo portacontenedores opera en Mar del Plata - Qué digital",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQeWF4a2k0ai1KSGNhZmJrYWpTM3ljaGxldDAydExNNEFzejRtUndKQ0dXVW9vLWVXVlpBU2ZrdWtHNGtydzd6eklScmZibFlRWFJOckZtaDFFakpFUWRra3ZFeGk1TmZCaXlUSmF6S1lMUzRieTd0dDhqVGxVdF9TTXd0TjE0VUEwdktRc0Z3MUVYZ2Uxb2o40gGcAUFVX3lxTE93YVExeDRDazgxWXNvZkkwdG5wSUNJMDE1OXJjTGNjREkxemFfbWVibzVKOWRzb2ZXT0JnbUtuZDdNNHU4UVlMbGU4T0Q1aTNxUEwwZWY3Z3Q4ck50ZFRNcUI0OF9jQVNoMEt0cjZJek5Nc3B6NjItYjFFb2hfdjVTSFNrdGplaDlUeGdRYWMySncxUXJwNnpRVUZfNQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 12 Jun 2020 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar London",
+              "titulo": "Toda la emoción, nada de horror»: Sobrevivimos a la experiencia londinense del juego del calamar. - Secret London",
+              "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE54ZEJlc2s3NG9UT24zLU5TYzViS1AzR0hfN0pjd0N3OHMzbnNBZC1DTThNZy1JYWNacVFHQUdfdS1JdGcyTzlNUEVtTXNhOWZHQm53d1VWazV2N2NDXzc4NmtjS1NMMmpTc1NGQm56YUNndw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 05 Jun 2025 07:00:00 GMT"
+            }
+          ]
+        }
+      ],
+      "resultados": 20
+    },
+    {
+      "ciudad": "Buenos Aires",
+      "terminos": [
+        {
+          "termino": "langostino Buenos Aires",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "langostino Buenos Aires",
+              "titulo": "Dos grupos indios eligen caminos distintos para quedarse con el langostino de Chubut - LA17",
+              "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNV3FDZVZfdVhrV1dtYWhrX0ZmeXlYNU5yVnNBaWRmYlYyblNJY1M2Y2Y0TGNraDBNWFJkOXJTYlRUUWJjOXpkeHc2ODEzR1FUY3BFZ2N2NUZhUWFIVGxXMEZEb05nNkY4bVFiSG80WWdOdEhoNmFlVm1HODVIRElzYmZ4QVNiYno4OGtLbTA1MDFSWU96dkxPVFYybnpSSDZ6Z0ZWZGNDanpFRHk0QTBHQUpKN0tyeVpyRmc?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 28 Dec 2026 11:04:00 GMT"
+            },
+            {
+              "termino": "langostino Buenos Aires",
+              "titulo": "Cuotificación del langostino: “Acá todo el mundo sabe lo que por derecho le toca” - Revista Puerto",
+              "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaDlfTTV4b3pqeHZGX25TVHhndDV6djBMOE91RWdBZzBfaTNpaFdtNHV4a2JJNVQzRjM2YTNIZi1GM2tTRVVaNFlCcnJjRFgtN0lSUGVJM2h3aWdxZ1ptY2JaMVk0ZDc3VWFCUlV3ZGV5eXg1RmlWbEExQnZiU0FiT2M1dW5NYjB0YmxsT1dkRHh2d2U1TGYxTFM3eWRKZE55VXpvNER3SjV1TEdGRHhJUmNKT3UzWFk?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 27 Nov 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "langostino Buenos Aires",
+              "titulo": "Acta CFP Nº 21/2026: definiciones sobre langostino, merluza y nuevos buques poteros - Pescare",
+              "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZ1VjRlNBZmMwWG5NNnJodXl5UF9ENWtwOHRQWVpKR3l1UmpYTnhBUUlqMTVGMi1ZY2NXS0J6Z1J4UE16NWhlX1BfQ0h1dGV4Z1cyQWl2Z0hvS2ItOFJZYWZ0dDVvbUJWT2VlNlUwRFNXYUkxdzdOSlhKYVZ0WFFjQzEzVzlKS1gxQjlLMVpjXzZoU0dMd0xHSDFYU3NadUxMMlFfQg?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 07 Aug 2026 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "merluza Buenos Aires",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "merluza Buenos Aires",
+              "titulo": "CAABPA pide redistribuir cuotas de merluza y Buenos Aires reclama prioridad para fresqueros - Pescare",
+              "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0NQMFNrRkZTajFtbG1lbUVVQ19Tb2FNOEFISXAyRF9XUXR2V2toWWNPRHZ1QzZ4ak9QOEEzVlpXMlJnZXg4eUVKbDJsdTlqa1oxZXdIcWRwYVJ4Tm01RlVkZGJPNUJIbWFDdVM0RHF4eC1YUFNUR0M5R3JOZG5qNTVrWURGR3NGOF9ndUtwRTl3Mll1OGZNdU9jbGxMdW9xQ3FvaFlYekNGVUd4dUFJVndocENvZw?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 18 Sep 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "merluza Buenos Aires",
+              "titulo": "Buenos Aires Pesca pese a sus antecedentes usufructuará cuota social de merluza de Chubut por trece años - Revista Puerto",
+              "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNSno4MEdfUW03M2dOdGNjWkI3cXMxbHNpZVcyZzdwMnVrV194T0F2MmVmRWkwTTVUN2VPajFjSkxfc3M4RU9SallaRlh6ajJWNHA0NXJPaEVqUndjbW1lbEhaZU1DYlBrQTJJVlliMHdsY0tiZ3pBNlBEMDA3R21DT3FiZFdTV3A4ZjZacllSVC1CdlJvemZPVmtJYXpMVUY2YVhqOVFyYUljOV9DR2Uxd19zeWhpeElORmNlVEVlWjktcEczTWhqWEx3T2h5MklyLXhXeWZKOC1pUQ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 01 Sep 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "merluza Buenos Aires",
+              "titulo": "El proyecto nacional sobre cuotas de merluza alerta a la cadena pesquera - Página|12",
+              "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMzQxSVJuLUJNUnl1WXpWNEtqem9KRlBXZUFiQlZfa0ptZFUzaktoR0N5NEZIYk8xU2dyQU1PNWpMd05NSHQybml6V09HSzUzS2g0RDRyTDBNRlJ1QjFTQnFLTGFWVXJGYTNsVk0zQm9lVmJycnl6eUxWWF9RUVNpRGpkcEcwN2JRWENxLUpTZVQ0WEZsVTZWcmJsMjZuODhHS2NLNlVFVV9tbTJsX1B4Y3Fn?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 29 Apr 2026 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "calamar Buenos Aires",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "calamar Buenos Aires",
+              "titulo": "Salen a la venta las entradas para El juego del calamar: la experiencia inmersiva llega a Buenos Aires por sólo 4 semanas y te pone en la piel de los personajes de la serie - Buenos Aires Secreta",
+              "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9PREoxaXhxQVBDZHk1RWJ6UVN5UGRvX0YzNmxBa1ZkN2NHSXQtSHA5eERMTVA3Qzl2WlZYYUFPMEtmRHMwTlJ1ak0tV2thM2oxZmtVemJpejNoVUppSHpYVDhZWW9MSnlrcHpUOA?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Wed, 16 Dec 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "calamar Buenos Aires",
+              "titulo": "El Juego del Calamar llega a Buenos Aires con una experiencia real: cuándo es, dónde y cuánto salen las entradas - TyC Sports",
+              "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaE9yUmFlZDRlaG9HVFJXZzZqWWI4bGhmLVpTVXczbWhETTgxWkxZTThBMkJCaG5ubVFKTnNOdl9iZUw3QzhiVnEyMVZObWhwNkdkRUVURWk1NWZFcE84NGVhMEZMNVUxRGsyV2tDU19PYV90blYya1FNeFBPS1l4ODQ5U0RCVkVQeE50Y2doVlcyT0tiU1o3NmxnT28tZW1nRjhQZENCWUtVNGFUWW1wZzRuNC1KX19ueEh3a2NGT3RBcmhTX3k5ZExYR2Jka0hLalhrTHZVaVotR2NtNTNUWFdKQUhrY2Z3QzhHclhR?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 14 Dec 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "calamar Buenos Aires",
+              "titulo": "\"El Juego del Calamar: The Experience\" de Netflix llega a Buenos Aires: dónde será, cuándo y cómo conseguir en... - Exitoina",
+              "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOOEQtNmczazdqU2xmVjlBMS1WYnR3dzNJTmdsbEVhSE4wUTFfN1N4c3ZSdnZfYUVhS01hdUo2c0FrYmZ5c05sekNzWTJ0WlZkbkpLcndOUzBWWmxQQTlZSnNYR1lyU0xrbHVRX3doTkJJM0lRb3lOQ1VzSjFSdVB5dFFzajVnVEYtR1QybVc5dHZZcFYxNC1JdmZ2eTE1MkIyNHZYcFJSSXU3cC1vcy1tbXdtYWJ6N3RtRjRYcjJNS1ktMk5XazNsZjVfZWljeXA5Tng0aFZjRDEzUDg4Q1ctYjRVdm04S2dtWHFMakdLa2TSAfYBQVVfeXFMTlp3MDRjY2RjMU5uOENJU3h4YzU1SFdTWkt2eWFTZjJUNVBHY3VqeW5IdHl5ZFJNbDJWbllDRlZ1VDdiUGlmM0I3alc3enlaY2hmVk5MUFlRWkVScWgyWG84UUQwd0QxLWIzYVY1aTV1ZVZzdDJaUlhZMkk3Q0F5c2lVLUxxdFRXbXNNMnZVdUxpblBkTkJtMXZGUm5MVUdtdTZ1UmRKWHRSNmlkRnhvYjFOR0JhT0RpNlgzZDlWYVVaN3hLcmhGamczQmpIU1c4WWUxZTBpWVZHa1l6ZVdDWTNqdWlpLXA0ejhLaVpGUVVrMENjcWl3?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sat, 12 Dec 2026 08:00:00 GMT"
+            }
+          ]
+        }
+      ],
+      "resultados": 24
+    },
+    {
+      "ciudad": "Moscú",
+      "terminos": [
+        {
+          "termino": "langostino Moscú",
+          "resultados": 6,
+          "errores": [],
+          "top": [
+            {
+              "termino": "langostino Moscú",
+              "titulo": "Rusia expresó “solidaridad” con Venezuela y pidió a EE. UU. que informe dónde está Maduro - Diario Crónica, Comodoro",
+              "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSC1YWmdzQ3pFV0dWWVFCVkV0WlRnbExIWlNOTTBrMTRnbkZaSFBnaFdIdnN1ZUxVV0kybUp6dkduSWx5R3hHY3VvVFFycDAwdjFDVjZqT2RLS3R2Y0NmX2lyQ2lzelo3Q3lhTVFJOHpHMW82dHpNTWhPZXh2Q3JaeUJCYWgzQmlQYWU0SV9JY2k5c19NVTYxa21hT256Y3dObGNzX3p4aXQzYXZ6TEhqZ0NpU1ZvVHg3TE9NQUQ5Mll6cUhzclVfbGhWZjd4TjAzWUVsTjJCaGhQeWdGenVZ0gHKAUFVX3lxTE1FY2otak1OUGtsbk1YSXE4dHgtd0NYeTRZUXZpV0dBczlHcVk1MWI4ZGtDYXVpaVhyM3JyTUhsWmhLQ01pN0R0M2N4aVNuNTU5eEhzQThXS1BKZDkzZ1psVmVUTUVKcFdTamdrU1l4WUZLa3JIUUlZTHJ3Q3JQT0ROTWVxaVEtSU4xYlVucEdOWDBUbVNuZFE5T2gyVERudEU0cEktQlRSVGFwYmkzOGFhZTRHSlowTmpvWktOTjRMTlFpQ0wtMzd2dmc?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sat, 03 Jan 2026 08:00:00 GMT"
+            },
+            {
+              "termino": "langostino Moscú",
+              "titulo": "Los chefs españoles coinciden: “Una buena ensaladilla rusa no tiene atún, sino gambas enteras o anguila ahumad - Diario AS",
+              "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQUpLcXFYYXNZSDZ2VFF2VFJVRFN5YWQzNXgyTkJUX21iSFFBUmFCYXZ6TFQ3UWt5cllaUDNaNUd6RFVEUnVvM1V6N0hLMjNidExCTHQxbzZfSVRRejVXNklhSWJ4UW5jRWtURF9qRmZvdG9IYVBWNVg4SmxqMFFWMU5hUkxaUzVzZ1hrdHE3ZXJFYlg0NzVaUXBXT0MtbWZEcVRJUTNVZ3c2ZXZmaGpMWVh5dXQyVm1MLWE4dXo0VGVCYmVvdVNxcjIxTWgyWkxhTVV3enRBeklSZ1J3NVlzT1NiWXnSAfgBQVVfeXFMTkp3SVFxZFhTbUdrNnNWQlFHYXd5enEzTzZSMVNXU3BkenhseXBDdGVuWGt4MXZYeUpraHF1WHB3UDd1QmdwUWZTR01uS3pfMmZVV0xNV2xMb1ZURG5SRFlvSkx6cG45c3EyODdxdTV3d2E2QzZDUzg0enZYcXdxY21wZnE2R2NObzIzZGZUMXRFa0xWdDRrNFhJZTNPOW83bkE0ZWNXeFhnT0FzR2Q1dXVRNnZDbDViM0lHeWZuQWZBc05QelhqZVMwVWdza2VYVFVyNzUwYkpEOWwtRzBKTUxvR2N2anRQLWMyLWZ0R3NIZGYyRW5JeV8?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Mon, 16 Mar 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "langostino Moscú",
+              "titulo": "Un hallazgo desorienta a los expertos: encuentran cocaína en gambas de agua dulce en Inglaterra - Infobae",
+              "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPMzNsamQ0WlpqTk5DN0FhWTJkQno4VXdSMXhTN3hDZk81eWx0MXA3dkhOV0o5cUVHakF3aFhpSDMyam9ad0JDOVk1aFB3WkhIVURlWXB5X1ZVUFF2N1c3bW1sSWlfaWpHMUl4cjkyMjljM2NMZmVCRlB4TVdMVzVQRDFZSTltRWZlaE1SZ0xETE55ZEt2OTFzUjk3bnpVb1B3aWZlMlVLNUluNnhOeVZ6bDJTaGhWM25UYUdpd3JCenhjMGxUaWdjN3lJUTIzNE1vNUdDWVIzOU0zYkQ50gH3AUFVX3lxTFBxd1ZmcWpiVEt5OWEtby1aMGZQYlhlQmZaclA2aXNPRmtabDhrNWIwQUtwUXVvcmVWYl9SaHJLS29nQ1BHMDhsUVZhc3d0MHZiZDBSOWFDNnR1bmVZc2Y2SGNGQ0NZVGxYRHJjbTNSQ3RJVzBYRUN5SGl6TmFCd0R1RUNOSUtJTk5hMEJlajdpYVNLaEVpNUp5TzhhNS10M1NWZWJnSGhUMWRpZUhHZGhCaFpkM2NUQWlHZ0tmUVF0OWtvNnNsWk94bG1wVldaZzVPQzkzUTRtUlhWOHEySUttQm55NEFfLXI2WUJjejVxeDVjRjNfamc?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 02 May 2019 07:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "shrimp Moscow",
+          "resultados": 1,
+          "errores": [],
+          "top": [
+            {
+              "termino": "shrimp Moscow",
+              "titulo": "A shrimp farm will appear in the Moscow region",
+              "link": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b356f4d67a4446a9d70573b110d6b8e&url=https%3a%2f%2fwww.akm.ru%2feng%2fnews%2fa-shrimp-farm-will-appear-in-the-moscow-region%2f&c=4987594790557174067&mkt=en-ca",
+              "fuente": "Bing News RSS",
+              "fecha": "Thu, 02 Feb 2023 08:01:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "merluza Moscú",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "merluza Moscú",
+              "titulo": "La Unión Europea aprobó un nuevo paquete de sanciones contra Rusia tras intensas negociaciones - Radio Mitre",
+              "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOdDFoQl9QSHY2eklJSlp6TC00VVN4VUI2SHc1MXRRbENaam9kdjItX29vcC0wOW9OSTNzRWdQWW1WTEZhYzVfbE5qRWRXNUN3YTd2ZjdTbE0zYm12VGFyVmZZMUxRX29kQ0dQR1NFMk12emdTSWx1RV9FSVcxQXFaQU9HLUo4T1BKbXl4UzJCYUI2M1BaaUxfeXdSUTRrNGhZQW9yZjVyZnZmYmRtZWJKNDhYdzdyN2ZVbE1kTWsydWVzZ0I5ZUhaV0ZYRjVoajdL?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 23 Jul 2026 07:00:00 GMT"
+            },
+            {
+              "termino": "merluza Moscú",
+              "titulo": "Más empresas habilitadas para exportar a Rusia - Pescare",
+              "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB1SVg3d2xaV0tIOXNXcTVieVJrdEJrQUVCU0I0ZHJVdDFsZE5PekNYWDNOVllvUVpkUHkwZ2w1U1R1RF9CSUVFLTl2OWxDUldhZjVPRVZuUU42Y3JyZVpvYUVQbVZPd1FkdHJCVmF2V0NSOFFiamE4N0hB?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 08 Feb 2018 08:00:00 GMT"
+            },
+            {
+              "termino": "merluza Moscú",
+              "titulo": "Otro episodio de descoordinación: Putin dijo que se va a crear una central nuclear en la Argentina y Faurie lo negó - Infobae",
+              "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMV9YbjdJZXFyMFhhWC1iM0pwU29DRXZOSS1YZEs3LVZEaWFoMUdGWW5DYkdGSEZ0aklHQ2hBOHc4am4ydk5QWW9sN05ZWGVzcDBpM25DOFVaa01lc1FnSGROeUJMc3JVSTlWTnBidjNHWkk4R0laUW1rNDVjM0trN3BUTmV3T2JnV0lVTHE0UUdHZ1NQLU1lNV9lcFBKb3FmeEo0TWxuRmVXOEJmTDQzTnJCWndZY2MzWUZpQmlpRzdEd1R1QjdjNTVxdFVhaUhuVndpbnhORFh5dnRpS21j0gH6AUFVX3lxTE9Ma0ItVndyV0VMNGpKYm1YR2UzOUpQRWx0V3dRU2NHTkZlT2xHQVFFWktSS2hsQy15YTNyT3NTSWNyb1l5ajFkY085R1hzSEJobTFyd1VKZXdfQkRLalQyYWU4TTQzZ2R1UW5RQkZzMGFnRDFTanNDemhTSVk3RU1WZ2p6RUJQNkU3ZDZta0hGWjNSdEFlVUx3enlYX1pjZENjMjYyZk02dWgxclBmanRCQkRBUG8wQUpHeHBRTkN3YkdhRGZzZjhwd3RhMWlELXluODZVSHZ2ZDlNVWFOSkYtY2dtaW1QNmhzRlNKQVktVTZFWGpKYmM1dGc?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Sat, 01 Dec 2018 08:00:00 GMT"
+            }
+          ]
+        },
+        {
+          "termino": "calamar Moscú",
+          "resultados": 8,
+          "errores": [],
+          "top": [
+            {
+              "termino": "calamar Moscú",
+              "titulo": "La Casa de Papel tendrá su versión coreana: qué actor de El juego del calamar será Berlín - Infobae",
+              "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSWtQTVBKM01iS2ppTE1KN3VlY0t1bW5VeFZXUWtUSXdPMksyZDJSOThFN3BDOEszS19Ga2RyX1dTRGduUmtKVHZGZ3NPMURDZV85QURRWnFRRjlHUzRXdzlUTlBFcmR4MGxhQllZakdEb3JYeURac0JhY3BMR1l0VkNYdElJdDA3LTN1cWJsUld6cGNNcDI2SWNXeEJSSHpCSkRfQVc2d0JjRUhNb1psTzRuNThVVktqa0tjblFwWW9oZzhON0NCaTQ4YkV5OW1lVHZhOV9XTUHSAfMBQVVfeXFMTmlIUEY1THJNTVUzVnlFWW93T2hVRmVDRWo4Mm1iOU9MNEMzZlpSMmw3clN0TXduNkM3N3dHVFR6Y0VUSnR5VUtTMGMwOEYtVFMya3FJWTJyWEZ1eDQ1U0ZMU0ozQ012WWQwRU5iVzZuQzF0OFNJSk1Yd0pQNnRSaHVfeVpfNVhTNWd2SHhhMjhfZUZuc2pvR1BDcUpSRjc1Vkl2akZibi1ZMHFmZmM2bThYenEybUlaY3puN3ZSdnRacFRSSU92OVBDOHByQ051bGxjbmxhUzBOcWV1YWJfTnNycThReVdrYlhtVkd2M3puSjdJ?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Thu, 07 Oct 2021 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar Moscú",
+              "titulo": "Empezó la temporada de auroras boreales en Canadá - Diario Hoy En la noticia",
+              "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZWsxSllCX09XNmhBQzhzY0JjYUVFbUQxRDl6VEhpd0pUZmtvRmpWbkRiVUV6b1NOSEJtSjFkMC13ODFmdHQ5VlpWdU9UWEZpVm9yS0NPWkdGSkwxMmdPM2cta21fak1zQ1BnTDRGX1R2U1M3bms0UnFYQUtUbHJ4bzZtQy1BMHh2NXJBazB5Qi1SQW9JOWQ40gGcAUFVX3lxTE50bHRCNVFLbElxUmlrWHI2cGdFS2pnUTlFdjNjRTFnNkt4ajBJcTRUcC1zWmJadjRKUVc0Sk9OYVJGUnNHWVQ1Y3BpUm4tU1Y1TXJoUU5LWEpwNkVUSHZGSFZKUGpvWkZmbWxseG85QzNWMlBfalBaZE91eUFSdzdVcHRPaW9FNWNlVjdrY2dLSUFtSC01aHRYbV93VA?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Tue, 12 Oct 2021 07:00:00 GMT"
+            },
+            {
+              "termino": "calamar Moscú",
+              "titulo": "Uno de los agresores del croata condujo junto a Alejandro Fabbri un programa radial de Platense - Clarin.com",
+              "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbzI3WUNZczZyMUlMNEZiVDRLUXRJSndiOWtzMmlXTWpZRXE5UXlfNGZjTkk2NHpPVUNRTWV0OEVTbzFGbjdnV0toMzFhUWN6eFNING1KbGc4YTN5NS14bi1QQ0dXTTM4N2swbHNzcUFxdkxRdGkwTktoZUZKbDMtMHV3UVNiMkQ1Zng3QzFtZmpSMHFxYUt5TThTZDdFd2dLZEE0RC1remk1MlZXRjhjeUczZ1E2XzlzbjVCd3RR?oc=5",
+              "fuente": "Google News RSS",
+              "fecha": "Fri, 22 Jun 2018 07:00:00 GMT"
+            }
+          ]
+        }
+      ],
+      "resultados": 23
+    }
+  ]
+}

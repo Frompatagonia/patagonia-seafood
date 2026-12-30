@@ -1,10 +1,10 @@
 {
-  "fecha": "2026-12-26T20:08:55.644Z",
+  "fecha": "2026-12-30T20:52:59.420Z",
   "modo": "web abierto (Google News RSS + Bing News RSS) - SIN API de Instagram / SIN Meta",
   "virales_48h": {
     "ok": true,
     "busquedas": 12,
-    "top_impacto": 90,
+    "top_impacto": 89,
     "errores": 0,
     "sin_hashtags": 0,
     "primer_error": null,
@@ -13,10 +13,10 @@
   "reels_ciudad_pescado": {
     "ok": true,
     "busquedas": 39,
-    "reels_encontrados": 262,
+    "reels_encontrados": 258,
     "top3": 10,
-    "errores": 0,
-    "primer_error": null,
+    "errores": 1,
+    "primer_error": "google: HTTP 429",
     "error": null
   },
   "import_errors": {}

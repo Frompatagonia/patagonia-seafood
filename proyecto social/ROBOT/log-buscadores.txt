@@ -1,5 +1,5 @@
-[BUSCADORES] 48h web OK. Resultados: 90 consultas: 12
-[BUSCADORES] Ciudad/pescado web OK. Resultados: 262 ciudades con resultados: 10
+[BUSCADORES] 48h web OK. Resultados: 89 consultas: 12
+[BUSCADORES] Ciudad/pescado web OK. Resultados: 258 ciudades con resultados: 10
 [BUSCADORES] Resultado guardado en: /home/runner/work/patagonia-seafood/patagonia-seafood/proyecto social/ROBOT/resultado-buscadores.json
 
 exit=0
