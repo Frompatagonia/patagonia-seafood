@@ -1,31 +1,45 @@
 [
   {
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/monitoreo/",
     "resumen": "Monitoreo oficial de buques reportando al sistema. Áreas: Zona Rinc&oacute;n (Res. CFP N&ordm; 27/2009 y posteriores)."
   },
   {
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "titulo": "Desembarques de Capturas Marítimas (2026)",
     "fuente": "MAGyP",
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
   },
   {
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "resumen": "Buques programados: BP CAPESANTE - 08:00. Actualización: 29.DIC.2026 08:31HS."
+    "resumen": "Buques programados: BP CAPESANTE - 08:00. Actualización: 30.DIC.2026 07:31HS."
   },
   {
-    "fecha": "2026-12-29",
+    "fecha": "2026-12-30",
     "titulo": "Buques Operando en ZEE Argentina",
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/buques-operando/",
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "Santa Cruz cedió a Chubut casi el 40% de su cupo de langostino por merluza",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/santa-cruz-cedio-a-chubut-casi-el-40-de-su-cupo-de-langostino-por-merluza/",
+    "resumen": "El balance oficial de 2026 confirmó el intercambio de 1.700 toneladas de langostino por 7.650 de merluza común con Chubut. La operación amplió en un 43,1% la disponibilidad inicial de merluza de la provincia para abastecer a su industria pesquera."
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "Pricing Analysis: 2026 Most Read",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OemMzQUJvQ1VsMC1uVWxzVnBUSlVkVTM5TTlRRktqOGstTm1GTkxWdVVUUExscnVGMDY2UEtKR1ZMS0xDQVRFRnR4cW9SXzQ3YktDMGtTT2JfdkF0TU9uSzlUclNPWGlPN1o0TGZzYmg3RjlY?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5OemMzQUJvQ1VsMC1uVWxzVnBUSlVkVTM5TTlRRktqOGstTm1GTkxWdVVUUExscnVGMDY2UEtKR1ZMS0xDQVRFRnR4cW9SXzQ3YktDMGtTT2JfdkF0TU9uSzlUclNPWGlPN1o0TGZzYmg3RjlY?oc=5\" target=\"_blank\">Pricing Analysis: 2026 Most Read</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
     "fecha": "2026-12-29",
@@ -504,13 +518,6 @@
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPekZ0SlhYS0FUQ1AxTGV6ZVJrcDlBaDI5OXB5VVlSTXdsM190aUVSTGJIWGYzaWZMbjdLTnk0VlpsemJrUTdxa1Z2UE8zelNmdGVjd3JuNDU2Rlg0bXJpNTZhU1ZqXy1JZ1dxU0JETDRDRVZvM1ZuLWd3d2VzVkVoTHpDaUxZMUs4dWswVVI5aUVxMm9jeFIxQ3J5RlI?oc=5\" target=\"_blank\">Proximar completes its restructure following financial issues</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
   },
   {
-    "fecha": "2026-12-23",
-    "titulo": "EU, UK secure billions in fishing opportunities via 2027 bilateral deal",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHpUR1NuV0JaZWhhNi12YndzNExITXhuV01vcHRKcEROZkpWVVlyLWRDc0NFdjhMTUlpZi1kdFh4VXBrSzZLLXFvaTUtVFVpUHBGUnhHWDhETjBKWDFyN3dZZUIzY25pOTctZVFRN05PbzVCcHNxOC1WbHZsdkxXejBQOGdCZmI4SlNYQWhpX2txSUM3ZEJMU3lqaFc4V2pWQ3FTRWVnVWs?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOHpUR1NuV0JaZWhhNi12YndzNExITXhuV01vcHRKcEROZkpWVVlyLWRDc0NFdjhMTUlpZi1kdFh4VXBrSzZLLXFvaTUtVFVpUHBGUnhHWDhETjBKWDFyN3dZZUIzY25pOTctZVFRN05PbzVCcHNxOC1WbHZsdkxXejBQOGdCZmI4SlNYQWhpX2txSUM3ZEJMU3lqaFc4V2pWQ3FTRWVnVWs?oc=5\" target=\"_blank\">EU, UK secure billions in fishing opportunities via 2027 bilateral deal</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
     "fecha": "2026-12-22",
     "titulo": "Conarpesa cierra 2026 con el mejor año productivo de su historia, según Álvarez Castellano",
     "fuente": "Pescare",
@@ -656,13 +663,6 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/acta-cfp-nro-33-2026-el-fonape-supero-los-54-663-millones-y-el-cfp-insto-acelerar-las-transferencias/",
     "resumen": "En la última distribución del año se asignaron otros $1.827 millones. La recaudación acumulada creció un 21,5% nominal respecto de diciembre de 2025, con más de $22.142 millones asignados a las cinco provincias marítimas durante el ejercicio."
-  },
-  {
-    "fecha": "2026-12-18",
-    "titulo": "Amplían la zona de pesca para la apertura anticipada del calamar",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/amplian-la-zona-de-pesca-para-la-apertura-anticipada-del-calamar/",
-    "resumen": "La temporada 2027 se iniciará el 8 de enero en toda la franja de la Zona Económica Exclusiva Argentina comprendida entre los paralelos 44° y 48° Sur. La medida busca favorecer el aprovechamiento del recurso por parte de la flota nacional."
   },
   {
     "fecha": "2026-12-18",
