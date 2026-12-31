@@ -1,5 +1,21 @@
 [
   {
+    "fecha": "2026-12-31",
+    "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
+    "imagen": null,
+    "resumen": "Buques programados: BP DON RAIMUNDO - 05:00. Actualización: 30.DIC.2026 19:31HS."
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "Buques Operando en ZEE Argentina",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/buques-operando/",
+    "imagen": null,
+    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
     "fecha": "2026-12-30",
     "titulo": "Monitoreo Satelital de Buques Pesqueros",
     "fuente": "MAGyP",
@@ -14,22 +30,6 @@
     "url": "https://www.magyp.gob.ar/sitio/areas/pesca_maritima/desembarques/",
     "imagen": null,
     "resumen": "Estadísticas oficiales de desembarques por especie, flota y puerto. Datos disponibles: 2026, 2025, 2024, 2023, 2022, 2021, 2020."
-  },
-  {
-    "fecha": "2026-12-30",
-    "titulo": "Ingreso de Buques a Puerto de Mar del Plata",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
-    "imagen": null,
-    "resumen": "Buques programados: BP DON RAIMUNDO - 05:00. Actualización: 30.DIC.2026 19:31HS."
-  },
-  {
-    "fecha": "2026-12-30",
-    "titulo": "Buques Operando en ZEE Argentina",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/buques-operando/",
-    "imagen": null,
-    "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
   },
   {
     "fecha": "2026-12-30",
@@ -114,7 +114,8 @@
     "titulo": "Verisk CargoNet warns of increased cargo theft during holiday season",
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcTdDTko3aUFmLVcwbG81RnJacmgybzAwX1JHLXFTcHcyZ3Z4UG9MTUZ0d0ptLWk2aXJ4ZzYxcDdHem9nOVVTeUdIREdZREtDRE9XU1FWRDFxTGp6ZDZ0WFZWVWdzTjlQMTlvZXZBY2F6dXo4bjFIZlpiVFByTWRHSUNtTHJnX2hvYUh1TC0xNkFGbnA0NHRxUHJXekk3SW1oTjM5VGln?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNcTdDTko3aUFmLVcwbG81RnJacmgybzAwX1JHLXFTcHcyZ3Z4UG9MTUZ0d0ptLWk2aXJ4ZzYxcDdHem9nOVVTeUdIREdZREtDRE9XU1FWRDFxTGp6ZDZ0WFZWVWdzTjlQMTlvZXZBY2F6dXo4bjFIZlpiVFByTWRHSUNtTHJnX2hvYUh1TC0xNkFGbnA0NHRxUHJXekk3SW1oTjM5VGln?oc=5\" target=\"_blank\">Verisk CargoNet warns of increased cargo theft during holiday season</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxNcTdDTko3aUFmLVcwbG81RnJacmgybzAwX1JHLXFTcHcyZ3Z4UG9MTUZ0d0ptLWk2aXJ4ZzYxcDdHem9nOVVTeUdIREdZREtDRE9XU1FWRDFxTGp6ZDZ0WFZWVWdzTjlQMTlvZXZBY2F6dXo4bjFIZlpiVFByTWRHSUNtTHJnX2hvYUh1TC0xNkFGbnA0NHRxUHJXekk3SW1oTjM5VGln?oc=5\" target=\"_blank\">Verisk CargoNet warns of increased cargo theft during holiday season</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>",
+    "imagen": null
   },
   {
     "fecha": "2026-12-29",
