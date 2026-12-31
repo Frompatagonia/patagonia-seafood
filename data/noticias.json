@@ -5,7 +5,7 @@
     "fuente": "Pescare",
     "url": "https://pescare.com.ar/ingreso-de-buques-a-puerto/",
     "imagen": null,
-    "resumen": "Buques programados: BP DON RAIMUNDO - 05:00. Actualización: 30.DIC.2026 19:31HS."
+    "resumen": "Buques programados: NO SE REGISTRAN INGRESOS A PUERTO - 00:00. Actualización: 31.DIC.2026 14:21HS."
   },
   {
     "fecha": "2026-12-31",
@@ -14,6 +14,46 @@
     "url": "https://pescare.com.ar/buques-operando/",
     "imagen": null,
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "La pesca argentina despide 2026 con el mayor volumen de desembarques en 18 años",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/la-pesca-argentina-despide-2026-con-el-mayor-volumen-de-desembarques-en-18-anos/",
+    "resumen": "Los desembarques nacionales rondan las 888.000 toneladas. La recuperación del langostino y el crecimiento de la merluza común impulsaron la actividad. Mar del Plata recibió 46.833 toneladas menos que en 2025. Excluido el calamar, la diferencia se reduce a apenas 1.279 toneladas.",
+    "imagen": "https://pescare.com.ar/wp-content/uploads/2026/12/Don-Raimundo-ingreso-MDP-31DIC26.webp"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "Santa Cruz anunció que siete nuevos poteros tendrán asiento en sus puertos",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/santa-cruz-anuncio-que-siete-nuevos-poteros-tendran-asiento-en-sus-puertos/",
+    "resumen": "Seis operarán desde Puerto Deseado y uno desde Caleta Paula. Los armadores deberán desembarcar el 51% de sus capturas en terminales santacruceñas.",
+    "imagen": "https://pescare.com.ar/wp-content/uploads/2026/12/Potero-completo-ingresando-a-Deseado-2026.webp"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "Prefectura ajusta las tasas y aranceles de la matrícula naval",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/prefectura-ajusta-las-tasas-y-aranceles-de-la-matricula-naval/",
+    "resumen": "La actualización del 61,9% regirá desde el 1 de enero de 2027 e incrementará los costos fijos de la flota pesquera nacional. Los valores permanecían sin cambios desde enero de 2025.",
+    "imagen": "https://pescare.com.ar/wp-content/uploads/2026/12/Flota-mayor-nocturna-OCT26.webp"
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "Canada continues string of investments in small craft harbors",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3BNSkNRUWZHdTZUamx2NWpXUWdZcmNlMEFuX0g5VzRPT0Q0bTRWVF9TZUFuaVhrNXdjNktEbklLWm5reUx5MDFZcHkxUjI5bXI2UTFZdXQyckFBTmZiM1VXQzZwOGlyUjh5TlprUlFIREdhQTNvOGUxUVQ1SDRodDVZa0lrRVRodDZfUm1RNVNjSDlpaUdfX1dRTk0?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNV3BNSkNRUWZHdTZUamx2NWpXUWdZcmNlMEFuX0g5VzRPT0Q0bTRWVF9TZUFuaVhrNXdjNktEbklLWm5reUx5MDFZcHkxUjI5bXI2UTFZdXQyckFBTmZiM1VXQzZwOGlyUjh5TlprUlFIREdhQTNvOGUxUVQ1SDRodDVZa0lrRVRodDZfUm1RNVNjSDlpaUdfX1dRTk0?oc=5\" target=\"_blank\">Canada continues string of investments in small craft harbors</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>",
+    "imagen": null
+  },
+  {
+    "fecha": "2026-12-31",
+    "titulo": "States file more lawsuits over Trump administration’s offshore wind lease buyouts",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQR3R2N25TTkNmd1JYU0NoWDhzSGJ6WTZ1TXFmQlA5NWFsa2pXczdvdWdvWERUQThaVG01OGF6dEZ2V0Q5YlF5RkUxMlFSOE8zZXR4WkRFOVVTUW8temNWQnYxcEMyWHFOUXFROC1sTGFmV2ZyTEw1N3ZWeHFnaVEwZDNsUm44ZjhRSi1YMkhCZnU4eGVWV2tVcGg4X0VyeFpfMlJoekJYTlNwSnVBN0c0QmEtLVVsT2M?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQR3R2N25TTkNmd1JYU0NoWDhzSGJ6WTZ1TXFmQlA5NWFsa2pXczdvdWdvWERUQThaVG01OGF6dEZ2V0Q5YlF5RkUxMlFSOE8zZXR4WkRFOVVTUW8temNWQnYxcEMyWHFOUXFROC1sTGFmV2ZyTEw1N3ZWeHFnaVEwZDNsUm44ZjhRSi1YMkhCZnU4eGVWV2tVcGg4X0VyeFpfMlJoekJYTlNwSnVBN0c0QmEtLVVsT2M?oc=5\" target=\"_blank\">States file more lawsuits over Trump administration’s offshore wind lease buyouts</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>",
+    "imagen": null
   },
   {
     "fecha": "2026-12-30",
@@ -61,6 +101,14 @@
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OemMzQUJvQ1VsMC1uVWxzVnBUSlVkVTM5TTlRRktqOGstTm1GTkxWdVVUUExscnVGMDY2UEtKR1ZMS0xDQVRFRnR4cW9SXzQ3YktDMGtTT2JfdkF0TU9uSzlUclNPWGlPN1o0TGZzYmg3RjlY?oc=5",
     "resumen": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE5OemMzQUJvQ1VsMC1uVWxzVnBUSlVkVTM5TTlRRktqOGstTm1GTkxWdVVUUExscnVGMDY2UEtKR1ZMS0xDQVRFRnR4cW9SXzQ3YktDMGtTT2JfdkF0TU9uSzlUclNPWGlPN1o0TGZzYmg3RjlY?oc=5\" target=\"_blank\">Pricing Analysis: 2026 Most Read</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>",
+    "imagen": null
+  },
+  {
+    "fecha": "2026-12-30",
+    "titulo": "Ontario-based Springhills Fish scaling trout production though investment firm’s Made in Canada program",
+    "fuente": "SeafoodSource News",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ0gxWmRxd2J0UDRZUlNFQmVIYng4VWc0eExlZ3hiem1RNkh1ZTVCdV9Sd1RacERkMDBfU2NxMzg2Y3pDT2tQNU1yU1ZlUzlxN3I4ZnFjVFBianB6eW5CdXBPY2RyZXVZNGx2ZDdlU2NPS3UtaHVXakFLR3BJRFFJQWZJeUtaRmVZMDlZdlFNMkloeW9iN05sNXp1WXdNVUxhWVlxUlJfeGZmU0ZlMGwzUS01cklkNmNZM1Q2UGgzQ2k0dTRYejlVdzBfa3lWckFOWWNmbg?oc=5",
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ0gxWmRxd2J0UDRZUlNFQmVIYng4VWc0eExlZ3hiem1RNkh1ZTVCdV9Sd1RacERkMDBfU2NxMzg2Y3pDT2tQNU1yU1ZlUzlxN3I4ZnFjVFBianB6eW5CdXBPY2RyZXVZNGx2ZDdlU2NPS3UtaHVXakFLR3BJRFFJQWZJeUtaRmVZMDlZdlFNMkloeW9iN05sNXp1WXdNVUxhWVlxUlJfeGZmU0ZlMGwzUS01cklkNmNZM1Q2UGgzQ2k0dTRYejlVdzBfa3lWckFOWWNmbg?oc=5\" target=\"_blank\">Ontario-based Springhills Fish scaling trout production though investment firm’s Made in Canada program</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>",
     "imagen": null
   },
   {
@@ -549,28 +597,6 @@
     "imagen": null
   },
   {
-    "fecha": "2026-12-23",
-    "titulo": "US Congress authorizes FDA to destroy seafood denied port entry",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3R3R3RHVFdXV2NCSk9CcG9HdnE1OWR2RW01NWFqQmhOWGt0UThsWWw5U0tUN25Ob19CTzlyNHdQQTc1T0g0X1lEcFp4TmQxZjVpMTM5RXpRSGh0SUVxOXlDekxXSVVWcnFQUTNYWVNUQk5Qa1RXaUNRdm4zcTRCT3VzX08wU0tPcTBHTmdnSW5va09uRHI2a1Q5Nk54ZTQ?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOa3R3R3RHVFdXV2NCSk9CcG9HdnE1OWR2RW01NWFqQmhOWGt0UThsWWw5U0tUN25Ob19CTzlyNHdQQTc1T0g0X1lEcFp4TmQxZjVpMTM5RXpRSGh0SUVxOXlDekxXSVVWcnFQUTNYWVNUQk5Qa1RXaUNRdm4zcTRCT3VzX08wU0tPcTBHTmdnSW5va09uRHI2a1Q5Nk54ZTQ?oc=5\" target=\"_blank\">US Congress authorizes FDA to destroy seafood denied port entry</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>",
-    "imagen": null
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "Indonesia reportedly planning to draft regulations to ban all shrimp imports",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdklianpyQmd3eWNiVnRPRFdOZDlsUnI1NTUyQzhsOG91bFZONUVvV1NiWW1SdHJ1UGVQOXdrNElMbzFCaW1wZ28xaW01YXNmY2VXU3hVUk81Yzctb0lncEtHdzY1djctR25UVE5TNUJTSXlHQ1lQX1ZyRW10Y0trNlNwd1gwRFRUY3RfblVEb1loMlBWaVp1WFl6WGJ3NmVxTXBmS3h5WUlzWlFfaURUNw?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNdklianpyQmd3eWNiVnRPRFdOZDlsUnI1NTUyQzhsOG91bFZONUVvV1NiWW1SdHJ1UGVQOXdrNElMbzFCaW1wZ28xaW01YXNmY2VXU3hVUk81Yzctb0lncEtHdzY1djctR25UVE5TNUJTSXlHQ1lQX1ZyRW10Y0trNlNwd1gwRFRUY3RfblVEb1loMlBWaVp1WFl6WGJ3NmVxTXBmS3h5WUlzWlFfaURUNw?oc=5\" target=\"_blank\">Indonesia reportedly planning to draft regulations to ban all shrimp imports</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
-    "fecha": "2026-12-23",
-    "titulo": "Proximar completes its restructure following financial issues",
-    "fuente": "SeafoodSource News",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekZ0SlhYS0FUQ1AxTGV6ZVJrcDlBaDI5OXB5VVlSTXdsM190aUVSTGJIWGYzaWZMbjdLTnk0VlpsemJrUTdxa1Z2UE8zelNmdGVjd3JuNDU2Rlg0bXJpNTZhU1ZqXy1JZ1dxU0JETDRDRVZvM1ZuLWd3d2VzVkVoTHpDaUxZMUs4dWswVVI5aUVxMm9jeFIxQ3J5RlI?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxPekZ0SlhYS0FUQ1AxTGV6ZVJrcDlBaDI5OXB5VVlSTXdsM190aUVSTGJIWGYzaWZMbjdLTnk0VlpsemJrUTdxa1Z2UE8zelNmdGVjd3JuNDU2Rlg0bXJpNTZhU1ZqXy1JZ1dxU0JETDRDRVZvM1ZuLWd3d2VzVkVoTHpDaUxZMUs4dWswVVI5aUVxMm9jeFIxQ3J5RlI?oc=5\" target=\"_blank\">Proximar completes its restructure following financial issues</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
-  },
-  {
     "fecha": "2026-12-22",
     "titulo": "Conarpesa cierra 2026 con el mejor año productivo de su historia, según Álvarez Castellano",
     "fuente": "Pescare",
@@ -668,14 +694,6 @@
   },
   {
     "fecha": "2026-12-21",
-    "titulo": "Accidente a bordo del potero chino Run Da 25 obliga a una evacuación sanitaria en Puerto Madryn",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/accidente-a-bordo-del-potero-chino-run-da-25-obliga-a-una-evacuacion-sanitaria-en-puerto-madryn/",
-    "resumen": "La rotura de un cabo durante las maniobras de pesca provocó serias lesiones en el rostro de un tripulante chino de 39 años. El pesquero interrumpió sus operaciones en aguas internacionales y solicitó asistencia a las autoridades marítimas argentinas.",
-    "imagen": "https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Run-Da-25-Rada-bandera-reducida.webp"
-  },
-  {
-    "fecha": "2026-12-21",
     "titulo": "Propuesta oficial de cuotificación del langostino",
     "fuente": "Revista Puerto",
     "url": "https://revistapuerto.com.ar/2026/12/propuesta-oficial-de-cuotificacion-del-langostino/",
@@ -705,22 +723,6 @@
     "url": "https://revistapuerto.com.ar/2026/12/bacigalupo-deja-de-ser-el-director-del-inidep/",
     "resumen": "Anunció que termina el año y vuelve a la actividad privada. Lo reemplazaría Ramón Basanta, director de Administración. La gestión deja un programa de campañas cumplidas pero con cada vez menos marineros a bordo de los barcos a pesar de las gestiones realizadas.",
     "imagen": null
-  },
-  {
-    "fecha": "2026-12-19",
-    "titulo": "Conarpesa recibió su nuevo potero a 22 días de la apertura de la temporada de calamar",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/conarpesa-recibio-su-nuevo-potero-a-22-dias-de-la-apertura-de-la-temporada-de-calamar/",
-    "resumen": "El Ocean Venture II arribó al puerto de Buenos Aires tras recorrer más de 10.600 millas náuticas y será rebautizado Puerto Madryn 1995. La compañía procura completar su incorporación a la bandera argentina para comenzar a pescar el 8 de enero, aunque la programación portuaria consigna una salida prevista para el 30 de ese mes.",
-    "imagen": "https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Ocean-Venture-II-17DIC26.webp"
-  },
-  {
-    "fecha": "2026-12-19",
-    "titulo": "Prefectura recibió la certificación ISO 9001 tras un año de avances en protección portuaria",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/prefectura-recibio-la-certificacion-iso-9001-tras-un-ano-de-avances-en-proteccion-portuaria/",
-    "resumen": "La Dirección de Policía Judicial, Protección Marítima y Puertos, conducida por el prefecto general Luis Alberto Gularte, culmina un año de importantes realizaciones con el reconocimiento internacional de su sistema de gestión de calidad, el fortalecimiento de la cooperación policial y la formación de profesionales de los cinco continentes.",
-    "imagen": "https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Luis-Gularte-IRAM-DIC26.webp"
   },
   {
     "fecha": "2026-12-18",
