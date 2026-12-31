@@ -1040,11 +1040,25 @@
         "at": "2026-12-30T22:36:55.870Z"
       },
       "imagen": "https://www.frompatagoniaseafood.com.ar/images/social/langostino.jpg"
+    },
+    "https://pescare.com.ar/la-pesca-argentina-despide-2026-con-el-mayor-volumen-de-desembarques-en-18-anos/": {
+      "title": "La pesca argentina despide 2026 con el mayor volumen de desembarques en 18 años",
+      "date": "2026-12-31",
+      "url": "https://pescare.com.ar/la-pesca-argentina-despide-2026-con-el-mayor-volumen-de-desembarques-en-18-anos/",
+      "facebook": {
+        "id": "1208224315713852_122144466135420852",
+        "at": "2026-12-31T19:19:08.376Z"
+      },
+      "instagram": {
+        "id": "18143524915630779",
+        "at": "2026-12-31T19:19:18.531Z"
+      },
+      "imagen": "https://www.frompatagoniaseafood.com.ar/images/social/merluza.jpg"
     }
   },
-  "lastNewsPostDate": "2026-12-30T22:36:55.870Z",
+  "lastNewsPostDate": "2026-12-31T19:19:18.531Z",
   "lastProductPostDate": "2026-12-31T11:47:56.156Z",
   "lastProductKey": "variado",
-  "lastNewsImageIndex": 0,
-  "updatedAt": "2026-12-31T11:47:56.156Z"
+  "lastNewsImageIndex": 1,
+  "updatedAt": "2026-12-31T19:19:18.531Z"
 }
