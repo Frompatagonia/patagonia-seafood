@@ -16,6 +16,14 @@
     "resumen": "Mapa interactivo de buques reportando al sistema. Áreas: Zona Común de Pesca (ARG-URU) / Zona de Veda Permanente de Juveniles de Merluza."
   },
   {
+    "fecha": "2027-01-01",
+    "titulo": "Entre dos nostalgias. Los hombres que reciben el Año Nuevo en el mar",
+    "fuente": "Pescare",
+    "url": "https://pescare.com.ar/entre-dos-nostalgias-los-hombres-que-reciben-el-ano-nuevo-en-el-mar/",
+    "resumen": "Tres de los cuatro buques dedicados a la captura de vieira patagónica comenzaron 2027 en el mar. Dos de sus tripulaciones también pasaron allí la Nochebuena y la Navidad. Una mirada a la intimidad de quienes eligieron una profesión que los mantiene lejos de aquello que más quieren.",
+    "imagen": "https://pescare.com.ar/wp-content/uploads/2027/01/Miss-Tide-a-minutos-de-zarpar-28DIC26.webp"
+  },
+  {
     "fecha": "2026-12-31",
     "titulo": "La pesca argentina despide 2026 con el mayor volumen de desembarques en 18 años",
     "fuente": "Pescare",
@@ -148,7 +156,8 @@
     "titulo": "Hayashikane Sangyo buys eel wholesaler Harada Hozumi Shoten",
     "fuente": "SeafoodSource News",
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTU9SUEhDcUJGeWZiOE5hYm94OGJTV0RLQVJ2QlFuT0ZYSHoxZVNHelFlbEFSLWdGRVdxYWQ0WVRlcTdtYnRoXy1jSEk4VlVQNUhOckxua19vc2MtcE9oMl9sbGxoV2ZoMFRiRjFZWnVtaHlpTy11Yml5djFIVWtxZEFDbHhZMGVKZURuemc3MnJ2MnZ6UG5sTHhR?oc=5",
-    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQTU9SUEhDcUJGeWZiOE5hYm94OGJTV0RLQVJ2QlFuT0ZYSHoxZVNHelFlbEFSLWdGRVdxYWQ0WVRlcTdtYnRoXy1jSEk4VlVQNUhOckxua19vc2MtcE9oMl9sbGxoV2ZoMFRiRjFZWnVtaHlpTy11Yml5djFIVWtxZEFDbHhZMGVKZURuemc3MnJ2MnZ6UG5sTHhR?oc=5\" target=\"_blank\">Hayashikane Sangyo buys eel wholesaler Harada Hozumi Shoten</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>"
+    "resumen": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQTU9SUEhDcUJGeWZiOE5hYm94OGJTV0RLQVJ2QlFuT0ZYSHoxZVNHelFlbEFSLWdGRVdxYWQ0WVRlcTdtYnRoXy1jSEk4VlVQNUhOckxua19vc2MtcE9oMl9sbGxoV2ZoMFRiRjFZWnVtaHlpTy11Yml5djFIVWtxZEFDbHhZMGVKZURuemc3MnJ2MnZ6UG5sTHhR?oc=5\" target=\"_blank\">Hayashikane Sangyo buys eel wholesaler Harada Hozumi Shoten</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">SeafoodSource</font>",
+    "imagen": null
   },
   {
     "fecha": "2026-12-29",
@@ -683,14 +692,6 @@
     "url": "https://pescare.com.ar/la-merluza-del-golfo-san-matias-alcanza-su-mayor-biomasa-desde-2004/",
     "resumen": "La campaña REDE26 estimó 145.342 toneladas, 12,5 veces el mínimo registrado en 2022. Los resultados respaldan las medidas de conservación adoptadas por Río Negro y ofrecen fundamentos científicos para proyectar la recomposición de su actividad pesquera.",
     "imagen": "https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-Mar-Argentino-REDE26.webp"
-  },
-  {
-    "fecha": "2026-12-21",
-    "titulo": "Controlaron un principio de incendio a bordo del BP El Marisco II en Mar del Plata",
-    "fuente": "Pescare",
-    "url": "https://pescare.com.ar/controlaron-un-principio-de-incendio-a-bordo-del-el-marisco-ii-en-mar-del-plata/",
-    "resumen": "El foco ígneo se registró en la sala de máquinas del fresquero, amarrado en la sección 12 del Espigón 3. La embarcación se encuentra en reparaciones para renovar su Certificado Nacional de Seguridad de la Navegación.",
-    "imagen": "https://pescare.com.ar/wp-content/uploads/2026/12/PESCARE-El-Marisco-Portada-Corregida.webp"
   },
   {
     "fecha": "2026-12-21",
