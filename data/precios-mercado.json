@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T05:02:26.415Z",
+  "updated_at": "2027-01-01T14:23:31.501Z",
   "last_checked": "2027-01-01",
   "window_days": 60,
   "title": "Informe Global de Precios",
@@ -173,7 +173,7 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
       "source_type": "auto",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "date": "2026-12-22",
       "period_start": "2026-10-23",
       "period_end": "2026-12-22",
@@ -193,8 +193,7 @@
           "max": 7.3
         }
       },
-      "retail": null,
-      "stale": true
+      "retail": null
     },
     {
       "id": "mercabarna-merluza_filete",
@@ -205,7 +204,7 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
       "source_type": "auto",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "date": "2026-12-22",
       "period_start": "2026-10-23",
       "period_end": "2026-12-22",
@@ -225,8 +224,7 @@
           "max": 8.04
         }
       },
-      "retail": null,
-      "stale": true
+      "retail": null
     },
     {
       "id": "mercasevilla-merluza_filete",
@@ -237,7 +235,7 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
       "source_type": "auto",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "date": "2026-12-22",
       "period_start": "2026-10-23",
       "period_end": "2026-12-22",
@@ -257,8 +255,7 @@
           "max": 13.76
         }
       },
-      "retail": null,
-      "stale": true
+      "retail": null
     },
     {
       "id": "rungis-merluza_filete",
@@ -301,7 +298,7 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/calamar",
       "source_type": "auto",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "date": "2026-12-22",
       "period_start": "2026-10-23",
       "period_end": "2026-12-22",
@@ -321,8 +318,7 @@
           "max": 7.14
         }
       },
-      "retail": null,
-      "stale": true
+      "retail": null
     },
     {
       "id": "mercabarna-calamar_entero",
@@ -333,7 +329,7 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/calamar",
       "source_type": "auto",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "date": "2026-12-22",
       "period_start": "2026-10-23",
       "period_end": "2026-12-22",
@@ -353,8 +349,7 @@
           "max": 7.09
         }
       },
-      "retail": null,
-      "stale": true
+      "retail": null
     },
     {
       "id": "mercasevilla-calamar_entero",
@@ -365,7 +360,7 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/calamar",
       "source_type": "auto",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "date": "2026-12-22",
       "period_start": "2026-10-23",
       "period_end": "2026-12-22",
@@ -385,8 +380,7 @@
           "max": 17.47
         }
       },
-      "retail": null,
-      "stale": true
+      "retail": null
     },
     {
       "id": "rungis-calamar_entero",
@@ -429,7 +423,7 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/langostino",
       "source_type": "auto",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "date": "2026-12-22",
       "period_start": "2026-10-23",
       "period_end": "2026-12-22",
@@ -449,8 +443,7 @@
           "max": 29.64
         }
       },
-      "retail": null,
-      "stale": true
+      "retail": null
     },
     {
       "id": "mercabarna-langostino_entero",
@@ -461,7 +454,7 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/langostino",
       "source_type": "auto",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "date": "2026-12-22",
       "period_start": "2026-10-23",
       "period_end": "2026-12-22",
@@ -481,8 +474,7 @@
           "max": 31.76
         }
       },
-      "retail": null,
-      "stale": true
+      "retail": null
     },
     {
       "id": "mercasevilla-langostino_entero",
@@ -493,7 +485,7 @@
       "source_name": "Mercasa vía Observatorio de Precios",
       "source_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/langostino",
       "source_type": "auto",
-      "checked_at": "2026-12-31",
+      "checked_at": "2027-01-01",
       "date": "2026-11-20",
       "period_start": "2026-10-23",
       "period_end": "2026-11-20",
@@ -513,8 +505,7 @@
           "max": 31.76
         }
       },
-      "retail": null,
-      "stale": true
+      "retail": null
     },
     {
       "id": "rungis-langostino_entero",
@@ -553,29 +544,29 @@
     {
       "market_id": "mercamadrid",
       "checked_at": "2027-01-01",
-      "status": null,
-      "ok": false,
+      "status": 200,
+      "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 10489,
-      "error": "fetch failed"
+      "elapsed_ms": 556,
+      "error": null
     },
     {
       "market_id": "mercabarna",
       "checked_at": "2027-01-01",
-      "status": null,
-      "ok": false,
+      "status": 200,
+      "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 10488,
-      "error": "fetch failed"
+      "elapsed_ms": 558,
+      "error": null
     },
     {
       "market_id": "mercasevilla",
       "checked_at": "2027-01-01",
-      "status": null,
-      "ok": false,
+      "status": 200,
+      "ok": true,
       "final_url": "https://observatorioprecios.es/mercados-alimentos-pescado-congelado/merluza",
-      "elapsed_ms": 10487,
-      "error": "fetch failed"
+      "elapsed_ms": 574,
+      "error": null
     },
     {
       "market_id": "rungis",
@@ -583,7 +574,7 @@
       "status": 503,
       "ok": false,
       "final_url": "https://rnm.franceagrimer.fr/prix?M0121%3AMARCHE",
-      "elapsed_ms": 1507,
+      "elapsed_ms": 1033,
       "error": null
     },
     {
@@ -592,7 +583,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://ceagesp.gov.br/cotacoes/",
-      "elapsed_ms": 1750,
+      "elapsed_ms": 1176,
       "error": null
     },
     {
@@ -601,7 +592,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://sogemispa.it/bollettini-report-prezzi",
-      "elapsed_ms": 1660,
+      "elapsed_ms": 1332,
       "error": null
     },
     {
@@ -610,7 +601,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.shijou.metro.tokyo.lg.jp/",
-      "elapsed_ms": 1220,
+      "elapsed_ms": 781,
       "error": null
     },
     {
@@ -619,7 +610,7 @@
       "status": 200,
       "ok": true,
       "final_url": "https://www.tridge.com/?from=guard",
-      "elapsed_ms": 1581,
+      "elapsed_ms": 2491,
       "error": null
     }
   ],
@@ -630,8 +621,8 @@
     "retail_quotes": 0,
     "exact_quotes": 0,
     "reference_quotes": 12,
-    "stale_quotes": 12,
-    "sources_ok": 4,
+    "stale_quotes": 3,
+    "sources_ok": 7,
     "sources_total": 8
   },
   "notices": [
