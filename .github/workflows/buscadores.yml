@@ -44,4 +44,3 @@ jobs:
           BRANCH="${GITHUB_REF_NAME:-recuperado-proyecto-social}"
           git pull --rebase origin "$BRANCH"
           git push origin "HEAD:$BRANCH"
-
