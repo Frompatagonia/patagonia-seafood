@@ -1,100 +1,131 @@
 #!/usr/bin/env node
 /**
- * PROYECTO SOCIAL - BUSCADORES VIRALES (entrypoint) — VERSION WEB ABIERTA
- * SIN API de Instagram / SIN Meta / SIN App Review.
+ * PROYECTO SOCIAL - BUSCADORES VIRALES (entrypoint) - SOLO INSTAGRAM GRAPH API
+ * From Patagonia Seafood
  *
- * Busca tendencias web de recetas y pescados en internet abierto
- * (Google News RSS + Bing News RSS) por las 10 ciudades y términos del proyecto.
- * NO publica nada. Guarda los resultados en JSON.
+ * Ejecuta los dos buscadores:
+ *   - lib/buscador-virales-48h.js    -> procesarBusquedasVirales48h()
+ *   - lib/buscador-reels-virales.js  -> procesarTodasLasBusquedas()
+ * Sin fallback web. No publica nada: solo busca y guarda resultado-buscadores.json.
  *
- * Uso: node "proyecto social/ROBOT/buscar-virales.js"  (desde la raiz del repo)
+ * Uso: node 'proyecto social/ROBOT/buscar-virales.js'  (desde la raiz del repo)
+ *
+ * Variables de entorno: INSTAGRAM_ACCESS_TOKEN, INSTAGRAM_USER_ID
  */
 import { writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const DIR = join(process.cwd(), 'proyecto social', 'ROBOT');
 const OUT = join(DIR, 'resultado-buscadores.json');
-const HOY = new Date().toISOString().slice(0, 10);
 
 const resultado = {
   fecha: new Date().toISOString(),
-  modo: 'web abierto (Google News RSS + Bing News RSS) - SIN API de Instagram / SIN Meta',
-  virales_48h: { ok: false, busquedas: 0, top_impacto: 0, errores: 0, sin_hashtags: 0, error: null },
-  reels_ciudad_pescado: { ok: false, busquedas: 0, reels_encontrados: 0, top3: 0, errores: 0, error: null },
+  modo: 'Instagram Graph API (top_media) - sin fallback web',
+  virales_48h: {
+    ok: false, busquedas: 0, ok_count: 0, errores: 0, sin_hashtags: 0,
+    total_top_impacto: 0, top_impacto: [], busquedas_realizadas: [], error: null,
+  },
+  reels_ciudad_pescado: {
+    ok: false, busquedas: 0, ok_count: 0, errores: 0, sin_hashtags: 0,
+    reels_encontrados: 0, detalle: [], error: null,
+  },
   import_errors: {},
 };
 
 const guardar = () => writeFileSync(OUT, JSON.stringify(resultado, null, 2) + '\n', 'utf-8');
 
-let mod = null;
+/**
+ * Resumen honesto de un buscador.
+ * ok === true SOLO si al menos una busqueda quedo en estado 'OK'.
+ * Si ok_count es 0 -> ok false, con el primer mensaje textual de error
+ * (o el texto de que ninguna busqueda dio OK).
+ */
+function resumir(nombre, lista) {
+  const busquedas = Array.isArray(lista) ? lista : [];
+  const errores = busquedas.filter((b) => b && b.estado === 'ERROR');
+  const oks = busquedas.filter((b) => b && b.estado === 'OK').length;
+  const sinHashtags = busquedas.filter((b) => b && b.estado === 'SIN_HASHTAGS').length;
+
+  if (oks > 0) {
+    return { ok: true, busquedas: busquedas.length, ok_count: oks, errores: errores.length, sin_hashtags: sinHashtags, error: null };
+  }
+  const primerError = errores.length > 0 ? String(errores[0].mensaje || '') : '';
+  return {
+    ok: false,
+    busquedas: busquedas.length,
+    ok_count: 0,
+    errores: errores.length,
+    sin_hashtags: sinHashtags,
+    error: primerError || `[${nombre}] ninguna busqueda dio OK (${busquedas.length} busquedas: ${errores.length} ERROR / ${sinHashtags} SIN_HASHTAGS)`,
+  };
+}
+
+let mod48h = null;
 try {
-  mod = await import('./lib/buscador-web.js');
-  if (typeof mod.procesarTendencias48h !== 'function') throw new Error('procesarTendencias48h no esta exportada');
+  mod48h = await import('./lib/buscador-virales-48h.js');
+  if (typeof mod48h.procesarBusquedasVirales48h !== 'function') {
+    throw new Error('procesarBusquedasVirales48h no esta exportada');
+  }
 } catch (e) {
-  resultado.import_errors['buscador-web.js'] = String((e && e.message) || e);
-  resultado.virales_48h.error = 'IMPORT: ' + String((e && e.stack) || e);
-  resultado.reels_ciudad_pescado.error = 'IMPORT: ' + String((e && e.stack) || e);
-  console.error('[BUSCADORES] import ERROR:', resultado.import_errors['buscador-web.js']);
+  resultado.import_errors['buscador-virales-48h.js'] = String((e && e.message) || e);
+  resultado.virales_48h.error = 'IMPORT: ' + String((e && e.message) || e);
+  console.error('[BUSCADORES] import ERROR (buscador-virales-48h.js):', resultado.import_errors['buscador-virales-48h.js']);
+}
+
+let modCiudad = null;
+try {
+  modCiudad = await import('./lib/buscador-reels-virales.js');
+  if (typeof modCiudad.procesarTodasLasBusquedas !== 'function') {
+    throw new Error('procesarTodasLasBusquedas no esta exportada');
+  }
+} catch (e) {
+  resultado.import_errors['buscador-reels-virales.js'] = String((e && e.message) || e);
+  resultado.reels_ciudad_pescado.error = 'IMPORT: ' + String((e && e.message) || e);
+  console.error('[BUSCADORES] import ERROR (buscador-reels-virales.js):', resultado.import_errors['buscador-reels-virales.js']);
+}
+guardar();
+
+// -------- 1) Virales 48h (21 terminos generales) --------
+if (mod48h) {
+  try {
+    const payload = await mod48h.procesarBusquedasVirales48h();
+    const lista = (payload && payload.busquedas_realizadas) || [];
+    const top = (payload && payload.top_impacto) || [];
+    resultado.virales_48h = {
+      ...resumir('virales_48h', lista),
+      top_impacto: top,
+      total_top_impacto: top.length,
+      busquedas_realizadas: lista,
+    };
+    console.log('[BUSCADORES] 48h:', resultado.virales_48h.ok_count, 'OK /', resultado.virales_48h.busquedas, 'busquedas - top_impacto:', resultado.virales_48h.total_top_impacto);
+  } catch (err) {
+    resultado.virales_48h = { ...resultado.virales_48h, ok: false, error: String((err && err.message) || err) };
+    console.error('[BUSCADORES] 48h ERROR:', resultado.virales_48h.error);
+  }
   guardar();
 }
 
-if (mod) {
-  // -------- 1) Tendencias generales (12 terminos) --------
+// -------- 2) Ciudad y pescado (10 ciudades) --------
+if (modCiudad) {
   try {
-    const r = await mod.procesarTendencias48h();
-    const errores = r.consultas.reduce((a, c) => a + c.errores.length, 0);
-    const primerError = r.consultas.flatMap((c) => c.errores)[0] || null;
-    resultado.virales_48h = {
-      ok: true,
-      busquedas: r.consultas.length,
-      top_impacto: r.total,
-      errores,
-      sin_hashtags: 0,
-      primer_error: primerError,
-      error: null,
-    };
-    writeFileSync(
-      join(DIR, `reels-virales-web-48h-${HOY}.json`),
-      JSON.stringify({ fecha_generacion: new Date().toISOString(), tipo: 'web-48h', total: r.total, consultas: r.consultas, resultados: r.items }, null, 2) + '\n',
-      'utf-8'
-    );
-    console.log('[BUSCADORES] 48h web OK. Resultados:', r.total, 'consultas:', r.consultas.length);
-  } catch (err) {
-    resultado.virales_48h.error = String((err && err.stack) || err);
-    console.error('[BUSCADORES] 48h web ERROR:', resultado.virales_48h.error);
-  }
-  guardar();
-
-  // -------- 2) Tendencias por ciudad y pescado (10 ciudades) --------
-  try {
-    const r = await mod.procesarTendenciasCiudades();
-    const errores = r.por_ciudad.reduce((a, c) => a + c.terminos.reduce((x, t) => x + t.errores.length, 0), 0);
-    const conResultados = r.por_ciudad.filter((c) => c.resultados > 0).length;
+    const detalle = await modCiudad.procesarTodasLasBusquedas();
+    const lista = Array.isArray(detalle) ? detalle : [];
     resultado.reels_ciudad_pescado = {
-      ok: true,
-      busquedas: r.por_ciudad.reduce((a, c) => a + c.terminos.length, 0),
-      reels_encontrados: r.total,
-      top3: conResultados,
-      errores,
-      primer_error: r.por_ciudad.flatMap((c) => c.terminos).flatMap((t) => t.errores)[0] || null,
-      error: null,
+      ...resumir('reels_ciudad_pescado', lista),
+      reels_encontrados: lista.reduce((a, r) => a + ((r && r.reels_encontrados) || 0), 0),
+      detalle: lista,
     };
-    writeFileSync(
-      join(DIR, `reels-virales-web-ciudad-pescado-${HOY}.json`),
-      JSON.stringify({ fecha_generacion: new Date().toISOString(), tipo: 'web-ciudad-pescado', total: r.total, por_ciudad: r.por_ciudad }, null, 2) + '\n',
-      'utf-8'
-    );
-    console.log('[BUSCADORES] Ciudad/pescado web OK. Resultados:', r.total, 'ciudades con resultados:', conResultados);
+    console.log('[BUSCADORES] Ciudad/pescado:', resultado.reels_ciudad_pescado.ok_count, 'OK /', resultado.reels_ciudad_pescado.busquedas, 'busquedas - reels:', resultado.reels_ciudad_pescado.reels_encontrados);
   } catch (err) {
-    resultado.reels_ciudad_pescado.error = String((err && err.stack) || err);
-    console.error('[BUSCADORES] Ciudad/pescado web ERROR:', resultado.reels_ciudad_pescado.error);
+    resultado.reels_ciudad_pescado = { ...resultado.reels_ciudad_pescado, ok: false, error: String((err && err.message) || err) };
+    console.error('[BUSCADORES] Ciudad/pescado ERROR:', resultado.reels_ciudad_pescado.error);
   }
   guardar();
 }
 
 console.log('[BUSCADORES] Resultado guardado en:', OUT);
 
-if (!resultado.virales_48h.ok && !resultado.reels_ciudad_pescado.ok) {
-  console.error('[BUSCADORES] Fallaron los dos buscadores.');
+if (!resultado.virales_48h.ok || !resultado.reels_ciudad_pescado.ok) {
+  console.error('[BUSCADORES] FALLO:', resultado.virales_48h.error || resultado.reels_ciudad_pescado.error);
   process.exitCode = 1;
 }
