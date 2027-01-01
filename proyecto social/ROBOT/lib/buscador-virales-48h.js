@@ -7,8 +7,8 @@
  *
  * Flujo:
  *   1. ig_hashtag_search (user_id + q) con términos generales virales
- *   2. top_media (hashtag_id + user_id) -> obtiene reels con vistas y likes
- *   3. Filtra solo reels con vistas > 500k
+ *   2. top_media (hashtag_id + user_id) -> obtiene reels con likes y comentarios
+ *   3. Filtra solo reels con likes >= 2000
  *   4. Ordena por likes descendente (mayor impacto)
  *   5. Extrae los 10 mejores (gancho, frase, música, estructura)
  *   6. Guarda en archivo local. NO publica nada.
@@ -22,7 +22,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
 const OUTPUT_DIR = join(process.cwd(), 'proyecto social', 'ROBOT');
-const MIN_VIEWS = 500000;
+const MIN_LIKES = 2000;
 const TOP_N = 10;
 const API_VERSION = 'v21.0';
 
@@ -71,7 +71,7 @@ export async function buscarHashtagGeneral(termino, userId, token) {
  * Paso 2: Obtiene los top media de un hashtag.
  */
 export async function obtenerTopMediaGeneral(hashtagId, userId, token) {
-  const fields = 'media_url,permalink,thumbnail_url,timestamp,username,like_count,views_count,media_type,caption';
+  const fields = 'id,media_type,media_url,permalink,caption,timestamp,like_count,comments_count';
   const url = new URL(`https://graph.facebook.com/${API_VERSION}/${hashtagId}/top_media`);
   url.searchParams.append('user_id', userId);
   url.searchParams.append('fields', fields);
@@ -96,13 +96,13 @@ export async function obtenerTopMediaGeneral(hashtagId, userId, token) {
 }
 
 /**
- * Filtra solo reels con vistas > 500k y ordena por likes descendente.
+ * Filtra solo reels con likes >= 2000 y ordena por likes descendente.
  */
 export function filtrarReelsImpacto(media) {
   const reels = media.filter((m) => {
     const esReel = m.media_type === 'REEL' || m.media_type === 'VIDEO';
-    const tieneVistas = (m.views_count || 0) >= MIN_VIEWS;
-    return esReel && tieneVistas;
+    const tieneLikes = (m.like_count || 0) >= MIN_LIKES;
+    return esReel && tieneLikes;
   });
 
   return reels.sort((a, b) => (b.like_count || 0) - (a.like_count || 0));
@@ -122,6 +122,8 @@ export function extraerTopImpacto(reels) {
       url: reel.permalink || '',
       vistas: reel.views_count || 0,
       likes: reel.like_count || 0,
+      comentarios: reel.comments_count || 0,
+      fecha: reel.timestamp || '',
       username: reel.username || '',
       timestamp: reel.timestamp || '',
       gancho: lineas[0] || 'Sin gancho detectado',
