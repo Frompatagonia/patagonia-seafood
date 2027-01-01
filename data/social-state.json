@@ -1068,11 +1068,25 @@
         "at": "2027-01-01T09:05:23.644Z"
       },
       "imagen": "https://www.frompatagoniaseafood.com.ar/images/social/calamar.jpg"
+    },
+    "https://pescare.com.ar/entre-dos-nostalgias-los-hombres-que-reciben-el-ano-nuevo-en-el-mar/": {
+      "title": "Entre dos nostalgias. Los hombres que reciben el Año Nuevo en el mar",
+      "date": "2027-01-01",
+      "url": "https://pescare.com.ar/entre-dos-nostalgias-los-hombres-que-reciben-el-ano-nuevo-en-el-mar/",
+      "facebook": {
+        "id": "1208224315713852_122144598549420852",
+        "at": "2027-01-01T17:51:20.382Z"
+      },
+      "instagram": {
+        "id": "18033241106699459",
+        "at": "2027-01-01T17:51:28.146Z"
+      },
+      "imagen": "https://www.frompatagoniaseafood.com.ar/images/social/variado.jpg"
     }
   },
-  "lastNewsPostDate": "2027-01-01T09:05:23.644Z",
+  "lastNewsPostDate": "2027-01-01T17:51:28.146Z",
   "lastProductPostDate": "2026-12-31T11:47:56.156Z",
   "lastProductKey": "variado",
-  "lastNewsImageIndex": 2,
-  "updatedAt": "2027-01-01T09:05:23.644Z"
+  "lastNewsImageIndex": 3,
+  "updatedAt": "2027-01-01T17:51:28.146Z"
 }
