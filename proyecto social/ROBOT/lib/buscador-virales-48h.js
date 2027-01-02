@@ -27,9 +27,9 @@ const TOP_N = 10;
 const API_VERSION = 'v21.0';
 
 const TERMINOS_VIRALES_GENERALES = [
-  'food', 'cooking', 'recipe', 'seafood', 'fish', 'shrimp', 'calamar', 'langostino',
-  'merluza', 'gambas', 'mejillones', 'corvina', 'receta', 'chef', 'gourmet',
-  'mariscos', 'pescado', 'cocina', 'comida', 'viral', 'trending'
+  'langostino', 'merluza', 'calamar', 'gambas', 'mejillones', 'corvina', 'mariscos', 'pescado',
+  'seafood', 'shrimp', 'prawns', 'calamari', 'squid', 'hake', 'mussels', 'crevette',
+  'seafoodlover', 'recetasdemariscos'
 ];
 
 function obtenerToken() {
