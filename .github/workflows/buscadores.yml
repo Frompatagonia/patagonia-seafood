@@ -42,5 +42,5 @@ jobs:
           git add "proyecto social/ROBOT"/reels-virales-*.json || true
           git diff --staged --quiet || git commit -m "chore: resultados buscadores virales"
           BRANCH="${GITHUB_REF_NAME:-recuperado-proyecto-social}"
-          git pull --rebase origin "$BRANCH"
+          git pull --rebase --autostash origin "$BRANCH"
           git push origin "HEAD:$BRANCH"
