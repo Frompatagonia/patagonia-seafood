@@ -27,16 +27,16 @@ const TOP_N = 3;
 const API_VERSION = 'v21.0';
 
 const CIUDADES = [
-  { ciudad: 'Tokio', terminos: ['langostino Tokio', 'ebi Tokio', 'merluza Tokio', 'calamar Tokio', 'ika Tokio'] },
-  { ciudad: 'Bangkok', terminos: ['langostino Bangkok', 'shrimp Bangkok', 'merluza Bangkok', 'calamar Bangkok'] },
-  { ciudad: 'Nueva York', terminos: ['shrimp New York', 'langostino New York', 'merluza New York', 'calamar New York'] },
-  { ciudad: 'Los Ángeles', terminos: ['shrimp Los Angeles', 'langostino Los Angeles', 'merluza Los Angeles', 'calamar Los Angeles'] },
-  { ciudad: 'Madrid', terminos: ['langostino Madrid', 'merluza Madrid', 'calamar Madrid'] },
-  { ciudad: 'Roma', terminos: ['langostino Roma', 'gamberi Roma', 'merluza Roma', 'calamar Roma'] },
-  { ciudad: 'París', terminos: ['langostino París', 'crevette París', 'merluza París', 'calamar París'] },
-  { ciudad: 'Londres', terminos: ['shrimp London', 'langostino London', 'merluza London', 'calamar London'] },
-  { ciudad: 'Buenos Aires', terminos: ['langostino Buenos Aires', 'merluza Buenos Aires', 'calamar Buenos Aires'] },
-  { ciudad: 'Moscú', terminos: ['langostino Moscú', 'shrimp Moscow', 'merluza Moscú', 'calamar Moscú'] },
+  { ciudad: 'Tokio', terminos: ['ebi', 'tokyofood'] },
+  { ciudad: 'Bangkok', terminos: ['bangkokfood'] },
+  { ciudad: 'Nueva York', terminos: ['nycfood'] },
+  { ciudad: 'Los Ángeles', terminos: ['lafood'] },
+  { ciudad: 'Madrid', terminos: ['madridfood'] },
+  { ciudad: 'Roma', terminos: ['gamberi', 'romefood'] },
+  { ciudad: 'París', terminos: ['parisfood'] },
+  { ciudad: 'Londres', terminos: ['londonfood'] },
+  { ciudad: 'Buenos Aires', terminos: ['buenosairesfood'] },
+  { ciudad: 'Moscú', terminos: ['moscowfood'] },
 ];
 
 function obtenerToken() {
